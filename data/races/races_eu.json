@@ -326,7 +326,7 @@
    "other": "2024 為 Elite；2026 等級資料不一（部分來源稱 Gold）"
   },
   "next_date": "2027-02-21",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "08:30",
    "half": null
@@ -689,7 +689,7 @@
    "other": null
   },
   "next_date": "2027-04-18",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "09:00",
    "half": "09:00"
@@ -750,7 +750,7 @@
    "other": null
   },
   "next_date": "2027-05-02",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "08:00",
    "half": null
@@ -888,8 +888,8 @@
    "wmm": false,
    "other": null
   },
-  "next_date": "2027-04-11",
-  "date_status": "estimated",
+  "next_date": "2027-04-04",
+  "date_status": "confirmed",
   "start_time": {
    "full": "08:30",
    "half": null
@@ -1259,7 +1259,7 @@
    "other": "歐洲經典馬拉松系列（EMC）成員"
   },
   "next_date": "2027-05-09",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "09:30",
    "half": null
@@ -1507,7 +1507,7 @@
    "other": null
   },
   "next_date": "2027-04-25",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "09:00",
    "half": null

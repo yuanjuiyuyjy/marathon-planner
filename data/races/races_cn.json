@@ -283,8 +283,8 @@
    "other": "中國田協 A 類",
    "national": null
   },
-  "next_date": "2027-11-07",
-  "date_status": "estimated",
+  "next_date": "2027-11-21",
+  "date_status": "confirmed",
   "start_time": {
    "full": "07:00",
    "half": "07:00"
@@ -719,7 +719,7 @@
    "other": null
   },
   "next_date": "2027-03-28",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -837,7 +837,7 @@
    "other": null
   },
   "next_date": "2027-04-11",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -955,7 +955,7 @@
    "other": null
   },
   "next_date": "2027-04-18",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -1371,8 +1371,8 @@
    "national": null,
    "other": null
   },
-  "next_date": "2027-09-26",
-  "date_status": "estimated",
+  "next_date": "2027-09-19",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -1490,7 +1490,7 @@
    "other": null
   },
   "next_date": "2027-10-17",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null

@@ -787,7 +787,7 @@
    "other": "高原馬拉松（海拔約 2,240 m）；BQ 資格賽；拉美首個金標"
   },
   "next_date": "2027-08-29",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "06:00",
    "half": null
@@ -984,13 +984,13 @@
    "half"
   ],
   "labels": {
-   "wa": "Elite",
+   "wa": "Gold",
    "aims": true,
    "wmm": false,
    "other": "2027 為 25 週年；拉美最大路跑嘉年華之一"
   },
   "next_date": "2027-05-30",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null

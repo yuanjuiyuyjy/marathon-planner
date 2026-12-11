@@ -4680,8 +4680,8 @@
    "national": null,
    "other": null
   },
-  "next_date": "2027-04-11",
-  "date_status": "estimated",
+  "next_date": "2027-04-04",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -5816,7 +5816,7 @@
    "other": null
   },
   "next_date": "2027-05-02",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -6265,8 +6265,8 @@
    "national": null,
    "other": null
   },
-  "next_date": "2027-05-09",
-  "date_status": "estimated",
+  "next_date": "2027-04-11",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -7727,8 +7727,8 @@
    "national": null,
    "other": null
   },
-  "next_date": "2027-07-11",
-  "date_status": "estimated",
+  "next_date": "2027-08-22",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -7912,7 +7912,7 @@
    "other": null
   },
   "next_date": "2027-07-25",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -9998,7 +9998,7 @@
    "other": null
   },
   "next_date": "2027-10-03",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -11304,7 +11304,7 @@
    "full"
   ],
   "labels": {
-   "wa": null,
+   "wa": "Gold",
    "aims": true,
    "wmm": false,
    "national": null,

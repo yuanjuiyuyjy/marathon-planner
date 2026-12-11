@@ -1431,69 +1431,6 @@
   "notes": "週六舉行；2025 年於 11/8，舉辦月份浮動"
  },
  {
-  "id": "pingtung",
-  "name_zh": "屏東馬拉松",
-  "name_en": "Pingtung Marathon",
-  "country": "台灣",
-  "city": "屏東縣屏東市",
-  "region": "台灣",
-  "lat": 22.67,
-  "lon": 120.49,
-  "distances": [
-   "full",
-   "half"
-  ],
-  "labels": {
-   "wa": null,
-   "aims": false,
-   "wmm": false,
-   "other": "屏東縣政府主辦",
-   "national": null
-  },
-  "next_date": "2027-11-14",
-  "date_status": "estimated",
-  "start_time": {
-   "full": "06:00",
-   "half": null
-  },
-  "cutoff": {
-   "full": null,
-   "half": null
-  },
-  "past_dates": [
-   "2023-11-19",
-   "2024-12-22",
-   "2025-12-14",
-   "2026-11-08"
-  ],
-  "registration": {
-   "open": null,
-   "close": null,
-   "method": "先搶先贏",
-   "fee": null,
-   "note": null
-  },
-  "website": "https://ctrun.tw/PT1108",
-  "course": {
-   "elevation_gain_m": null,
-   "elevation_range_m": null,
-   "flat_score": 4.5,
-   "type": "城郊單圈",
-   "desc": "縣立體育館出發，市區街道＋彩虹自行車道，平坦",
-   "records": null
-  },
-  "travel": {
-   "airport": "高鐵左營站／台鐵屏東站",
-   "direct_from_tpe": null,
-   "flight_hours": null,
-   "airlines": null,
-   "transport": "高鐵左營轉台鐵至屏東約 30 分",
-   "est_flight_twd": "約 NT$3,200（高鐵＋台鐵來回，估計）"
-  },
-  "articles": [],
-  "notes": "約 3,000 人中型賽；大鵬灣、柴山盃未查得 2025–26 全/半馬資料"
- },
- {
   "id": "hsinchu",
   "name_zh": "新竹市馬拉松",
   "name_en": "Hsinchu City Marathon",
