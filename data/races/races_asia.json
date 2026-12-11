@@ -1,0 +1,1712 @@
+[
+ {
+  "id": "seoul",
+  "name_zh": "首爾馬拉松（東亞馬拉松）",
+  "name_en": "Seoul Marathon",
+  "country": "韓國",
+  "city": "首爾",
+  "region": "東亞",
+  "lat": 37.57,
+  "lon": 126.98,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": false,
+   "other": "韓國唯一白金標；需 5 小時內全馬成績",
+   "national": null
+  },
+  "next_date": "2027-03-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "07:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "5h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-19",
+   "2024-03-17",
+   "2025-03-16",
+   "2026-03-15"
+  ],
+  "registration": {
+   "open": "約 2026 年 7 月初（已過）",
+   "close": "額滿即止",
+   "method": "先搶先贏",
+   "fee": "海外約 USD 100–120（估計）",
+   "note": "海外報名需上傳近兩年 5 小時內全馬或 2:12 內半馬成績；2026 屆數分鐘內額滿"
+  },
+  "website": "https://en.seoul-marathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "點對點",
+   "desc": "光化門→蠶室奧運主場館，大致平坦，34–36K 蠶室大橋有坡",
+   "records": "男 2:04:22（2026）；女 2:18:04（2022）"
+  },
+  "travel": {
+   "airport": "ICN/GMP",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、星宇、大韓、韓亞、虎航、真航空、德威等",
+   "transport": "仁川機場 AREX 約 1 小時到首爾站；起點光化門廣場",
+   "est_flight_twd": "7,000–14,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "首爾馬拉松全馬心得（Dcard 跑步板）",
+    "url": "https://www.dcard.tw/f/running/p/261195177",
+    "source": "Dcard"
+   },
+   {
+    "title": "【2027首爾國際馬拉松】平坦快速賽道，跑完直接玩首爾",
+    "url": "https://www.dcard.tw/@mabali/post/261747620",
+    "source": "Dcard"
+   },
+   {
+    "title": "首爾馬拉松 第一身看亞洲歷史悠久的PB聖地",
+    "url": "https://fitz.hk/sports/running/首爾馬拉松-第一身看亞洲歷史悠久的pb聖地",
+    "source": "Fitz 運動平台"
+   }
+  ],
+  "notes": "三月中旬清晨約 5°C；5 小時嚴格關門；起跑時間為第三方資料，以官方為準"
+ },
+ {
+  "id": "daegu",
+  "name_zh": "大邱國際馬拉松",
+  "name_en": "Daegu Marathon",
+  "country": "韓國",
+  "city": "大邱",
+  "region": "東亞",
+  "lat": 35.87,
+  "lon": 128.6,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "曾申請白金標",
+   "national": null
+  },
+  "next_date": "2027-02-28",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "08:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-04-02",
+   "2024-04-07",
+   "2025-02-23",
+   "2026-02-22"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "國內全馬 70,000 韓元（2025）",
+   "note": "官方報名頁 daegumarathon.daegu.go.kr；海外報名細節未確認"
+  },
+  "website": "https://daegumarathon.daegu.go.kr",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市環線",
+   "desc": "市區平坦賽道，2025 起改至二月舉辦",
+   "records": "男 2:05:20（2025）；女 2:19:35（2026）"
+  },
+  "travel": {
+   "airport": "TAE",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "虎航、德威等（大邱）；或飛釜山/首爾再轉 KTX",
+   "transport": "大邱機場距市區約 15–20 分鐘車程；亦可首爾搭 KTX 約 1 小時 50 分",
+   "est_flight_twd": "7,000–13,000（估計）"
+  },
+  "articles": [],
+  "notes": "2025 年起移至二月底，氣溫低；關門時間為第三方資料（racecast）"
+ },
+ {
+  "id": "jtbc_seoul",
+  "name_zh": "JTBC 首爾馬拉松",
+  "name_en": "JTBC Seoul Marathon",
+  "country": "韓國",
+  "city": "首爾",
+  "region": "東亞",
+  "lat": 37.57,
+  "lon": 126.98,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": "非 WA label（第三方稱無現行標籤）",
+   "national": null
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "5h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-05",
+   "2024-11-03",
+   "2025-11-02",
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": "約 2027 年 4 月",
+   "close": "約 4 月中（2026 為 4/13–4/15）",
+   "method": "抽籤",
+   "fee": "全馬 150,000 韓元（2026）",
+   "note": "依 PB 分級抽籤；海外可經 World's Marathons 報名"
+  },
+  "website": "https://marathon.jtbc.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "光化門→奧林匹克公園，大致平坦，四座漢江橋小起伏",
+   "records": "男 2:05:29（2019）"
+  },
+  "travel": {
+   "airport": "ICN/GMP",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、星宇、大韓、韓亞、虎航等",
+   "transport": "AREX 約 1 小時至首爾站；起點光化門",
+   "est_flight_twd": "7,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "JTBC 首爾馬拉松 2025 報名介紹",
+    "url": "https://www.dcard.tw/@mabali/post/258571222",
+    "source": "Dcard"
+   }
+  ],
+  "notes": "通常 11 月第一個週日；關門 5 小時或 6 小時資料不一，以官方為準"
+ },
+ {
+  "id": "chuncheon",
+  "name_zh": "春川馬拉松",
+  "name_en": "Chuncheon Marathon",
+  "country": "韓國",
+  "city": "春川",
+  "region": "東亞",
+  "lat": 37.87,
+  "lon": 127.72,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "朝鮮日報主辦，楓葉季湖畔賽道",
+   "national": null
+  },
+  "next_date": "2027-10-24",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-29",
+   "2024-10-27",
+   "2025-10-26",
+   "2026-10-25"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "十月最後一個週日舉行；海外報名方式未確認"
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "湖畔環線",
+   "desc": "前半沿義岩湖風景佳，後半內陸道路，25–30K 有爬坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "ICN",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、星宇、大韓、韓亞、虎航等",
+   "transport": "首爾搭 ITX-青春號約 1 小時至春川",
+   "est_flight_twd": "7,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "Chuncheon Marathon course guide",
+    "url": "https://runningwikii.com/entry/chuncheon-marathon-course-guide/",
+    "source": "runningwikii"
+   }
+  ],
+  "notes": "日期依往年十月最後週日推估；楓葉季秋涼"
+ },
+ {
+  "id": "gyeongju",
+  "name_zh": "慶州國際馬拉松",
+  "name_en": "Gyeongju International Marathon",
+  "country": "韓國",
+  "city": "慶州",
+  "region": "東亞",
+  "lat": 35.84,
+  "lon": 129.21,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": null,
+   "wmm": false,
+   "other": "東亞日報主辦",
+   "national": null
+  },
+  "next_date": "2027-10-16",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "5h",
+   "half": null
+  },
+  "past_dates": [
+   "2026-10-17"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "報名費與方式未確認"
+  },
+  "website": "https://gyeongjumarathon.com",
+  "course": {
+   "elevation_gain_m": 145,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市環線",
+   "desc": "古都市區環線，2011 後移除陡坡，大致平坦（爬升為估計）",
+   "records": "男 2:06:46（2012）"
+  },
+  "travel": {
+   "airport": "PUS/TAE",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "華航、長榮、虎航、釜山航空等（釜山）",
+   "transport": "釜山機場轉巴士或 KTX 至慶州約 1 小時",
+   "est_flight_twd": "6,000–12,000（估計）"
+  },
+  "articles": [],
+  "notes": "十月中舉行（2026 為週六）；2027 日期未公布"
+ },
+ {
+  "id": "hongkong",
+  "name_zh": "渣打香港馬拉松",
+  "name_en": "Standard Chartered Hong Kong Marathon",
+  "country": "中國香港",
+  "city": "香港",
+  "region": "東亞",
+  "lat": 22.3,
+  "lon": 114.17,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-01-17",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-02-12",
+   "2024-01-21",
+   "2025-02-09",
+   "2026-01-18"
+  ],
+  "registration": {
+   "open": "2026-09-11",
+   "close": "2026-09-20",
+   "method": "抽籤",
+   "fee": "本地全馬 HK$600；海外約 USD 90（2026）",
+   "note": "2027 屆公開報名已截止"
+  },
+  "website": "https://www.hkmarathon.com",
+  "course": {
+   "elevation_gain_m": 300,
+   "elevation_range_m": null,
+   "flat_score": 2.5,
+   "type": "點對點",
+   "desc": "尖沙咀起跑，三隧三橋，起伏多、路窄",
+   "records": "男 2:09:20（2019）；女 2:26:13（2019）"
+  },
+  "travel": {
+   "airport": "HKG",
+   "direct_from_tpe": true,
+   "flight_hours": 1.75,
+   "airlines": "華航、長榮、國泰、星宇、香港快運等",
+   "transport": "機場快線 24 分鐘至九龍站；起點尖沙咀彌敦道",
+   "est_flight_twd": "5,000–10,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "吉隆坡渣打馬拉松（與香港渣馬比較）",
+    "url": "https://fitz.hk/?p=47573",
+    "source": "Fitz 運動平台"
+   },
+   {
+    "title": "除了跑道和獎牌，香港渣馬你有什麼？",
+    "url": "https://www.hk01.com/article/2647/除了跑道和獎牌-香港渣馬你有什麼",
+    "source": "香港01"
+   }
+  ],
+  "notes": "隧道橋樑多不易 PB；起跑時間 2027 未公布（以 2026 為準）"
+ },
+ {
+  "id": "macau",
+  "name_zh": "澳門銀河國際馬拉松",
+  "name_en": "Macao Galaxy Entertainment International Marathon",
+  "country": "中國澳門",
+  "city": "澳門",
+  "region": "東亞",
+  "lat": 22.16,
+  "lon": 113.56,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-03",
+   "2024-12-01",
+   "2025-12-07",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": "約 2027 年 10 月",
+   "close": "額滿即止",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.macaomarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "多圈",
+   "desc": "奧林匹克體育中心起終點，經澳門半島、氹仔、路環，多座跨海大橋",
+   "records": null
+  },
+  "travel": {
+   "airport": "MFM",
+   "direct_from_tpe": true,
+   "flight_hours": 1.5,
+   "airlines": "長榮、華航、澳門航空、虎航等",
+   "transport": "機場至奧林匹克體育中心約 10 分鐘車程",
+   "est_flight_twd": "5,000–10,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "關於銀河馬，我想説的是……",
+    "url": "https://fitz.hk/?p=14460",
+    "source": "Fitz 運動平台"
+   }
+  ],
+  "notes": "12 月第一個週日；起跑時間為舊資料"
+ },
+ {
+  "id": "singapore",
+  "name_zh": "新加坡國際馬拉松",
+  "name_en": "Singapore International Marathon",
+  "country": "新加坡",
+  "city": "新加坡",
+  "region": "東南亞南亞",
+  "lat": 1.29,
+  "lon": 103.86,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "東南亞唯一金標",
+   "national": null
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "04:30",
+   "half": "04:30"
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": "3h45m"
+  },
+  "past_dates": [
+   "2023-12-03",
+   "2024-12-01",
+   "2025-12-07",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": "約 2027 年 4 月底",
+   "close": "約 10 月底",
+   "method": "先搶先贏",
+   "fee": "國際全馬 S$208（2026）",
+   "note": "全馬與半馬分兩天舉行"
+  },
+  "website": "https://singaporeinternationalmarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "F1 維修站起跑→國家體育場，大致平坦",
+   "records": "男 2:11:25（2009）；女 2:28:54（2019）"
+  },
+  "travel": {
+   "airport": "SIN",
+   "direct_from_tpe": true,
+   "flight_hours": 4.5,
+   "airlines": "華航、長榮、新航、星宇、酷航等",
+   "transport": "地鐵約 40 分鐘至市區；賽日地鐵凌晨加開",
+   "est_flight_twd": "8,000–15,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "Running The Singapore Marathon",
+    "url": "https://brenontheroad.com/running-the-singapore-marathon/",
+    "source": "Bren On The Road"
+   },
+   {
+    "title": "Singapore Marathon 2026 weekend guide",
+    "url": "https://littlebigreddot.com/singapore-international-marathon-2026-guide/",
+    "source": "Little Big Red Dot"
+   }
+  ],
+  "notes": "高溫高濕，凌晨起跑；2026 起更名 BYD 新加坡國際馬拉松"
+ },
+ {
+  "id": "kualalumpur",
+  "name_zh": "吉隆坡渣打馬拉松",
+  "name_en": "Standard Chartered Kuala Lumpur Marathon",
+  "country": "馬來西亞",
+  "city": "吉隆坡",
+  "region": "東南亞南亞",
+  "lat": 3.15,
+  "lon": 101.69,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-10-03",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "03:30",
+   "half": "04:45"
+  },
+  "cutoff": {
+   "full": "7h15m",
+   "half": null
+  },
+  "past_dates": [
+   "2026-10-04"
+  ],
+  "registration": {
+   "open": "約 2027 年 3 月初",
+   "close": "國際名額約 7 月底",
+   "method": "先搶先贏",
+   "fee": "國際全馬 RM430（2026）",
+   "note": "國際名額約 4,000"
+  },
+  "website": "https://www.kl-marathon.com",
+  "course": {
+   "elevation_gain_m": 150,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "城市單圈",
+   "desc": "獨立廣場起跑、默迪卡體育場終點；25–37K DUKE 高速公路起伏",
+   "records": "男 2:11:04（2022）"
+  },
+  "travel": {
+   "airport": "KUL",
+   "direct_from_tpe": true,
+   "flight_hours": 4.5,
+   "airlines": "華航、長榮、馬航、亞航等",
+   "transport": "KLIA Express 約 30 分鐘至 KL Sentral",
+   "est_flight_twd": "7,000–13,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "吉隆坡渣打馬拉松",
+    "url": "https://fitz.hk/?p=47573",
+    "source": "Fitz 運動平台"
+   }
+  ],
+  "notes": "凌晨 3:30 起跑避熱"
+ },
+ {
+  "id": "penang",
+  "name_zh": "檳城大橋國際馬拉松",
+  "name_en": "Penang Bridge International Marathon",
+  "country": "馬來西亞",
+  "city": "檳城",
+  "region": "東南亞南亞",
+  "lat": 5.23,
+  "lon": 100.44,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2026-12-13",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "01:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [],
+  "registration": {
+   "open": "2026-03",
+   "close": "2026-10-11",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "2026 屆全馬報名已截止"
+  },
+  "website": "https://www.penangmarathon.gov.my",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "折返",
+   "desc": "Batu Kawan 起跑，跑上檳城第二大橋，橋面有坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "PEN",
+   "direct_from_tpe": false,
+   "flight_hours": 6.0,
+   "airlines": "經吉隆坡/新加坡轉機",
+   "transport": "檳城機場至 Batu Kawan 約 30 分鐘車程",
+   "est_flight_twd": "9,000–16,000（估計）"
+  },
+  "articles": [],
+  "notes": "深夜起跑；起跑時間第三方資料有 00:00 與 01:30 兩說"
+ },
+ {
+  "id": "bangkok",
+  "name_zh": "曼谷驚奇泰國馬拉松",
+  "name_en": "Amazing Thailand Marathon Bangkok",
+  "country": "泰國",
+  "city": "曼谷",
+  "region": "東南亞南亞",
+  "lat": 13.75,
+  "lon": 100.49,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-11-28",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "02:00",
+   "half": "04:00"
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-29"
+  ],
+  "registration": {
+   "open": "約 2027 年 6–7 月",
+   "close": "額滿即止",
+   "method": "先搶先贏",
+   "fee": "國際全馬約 1,500–1,800 泰銖",
+   "note": "半馬與全馬分兩天"
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "大皇宮旁 Sanam Luang 起跑，拉瑪八世橋與高架道路，大致平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "BKK/DMK",
+   "direct_from_tpe": true,
+   "flight_hours": 3.75,
+   "airlines": "華航、長榮、泰航、星宇、虎航、亞航等",
+   "transport": "機場快線約 30 分鐘到市區",
+   "est_flight_twd": "6,000–12,000（估計）"
+  },
+  "articles": [],
+  "notes": "凌晨 2 點起跑；另有一月的經典曼谷馬拉松（不同賽事）"
+ },
+ {
+  "id": "buriram",
+  "name_zh": "武里南馬拉松",
+  "name_en": "Buriram Marathon",
+  "country": "泰國",
+  "city": "武里南",
+  "region": "東南亞南亞",
+  "lat": 14.97,
+  "lon": 103.09,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": "泰國唯一金標；夜跑",
+   "national": null
+  },
+  "next_date": "2027-01-23",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "18:30",
+   "half": "20:00"
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": "4h"
+  },
+  "past_dates": [],
+  "registration": {
+   "open": "2026 年 7 月中",
+   "close": "額滿即止",
+   "method": "先搶先贏",
+   "fee": "國際全馬約 1,500 泰銖（另 6% 手續費）",
+   "note": null
+  },
+  "website": "https://www.burirammarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市單圈",
+   "desc": "大致平坦，7–8K 考拉東山爬坡、32–42K 緩上坡",
+   "records": "男 2:10:23（2020）；女 2:37:52（2020）"
+  },
+  "travel": {
+   "airport": "BFV",
+   "direct_from_tpe": false,
+   "flight_hours": 5.0,
+   "airlines": "經曼谷轉國內線（亞航、泰獅航）",
+   "transport": "曼谷轉機約 1 小時至武里南，或巴士約 5 小時",
+   "est_flight_twd": "8,000–14,000（估計）"
+  },
+  "articles": [],
+  "notes": "傍晚起跑夜間賽"
+ },
+ {
+  "id": "hcmc",
+  "name_zh": "胡志明市國際馬拉松",
+  "name_en": "Techcombank Ho Chi Minh City International Marathon",
+  "country": "越南",
+  "city": "胡志明市",
+  "region": "東南亞南亞",
+  "lat": 10.78,
+  "lon": 106.7,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": null,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-01-17",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "03:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2026-01-11"
+  ],
+  "registration": {
+   "open": "2026-06-23",
+   "close": "2026-10-15",
+   "method": "先搶先贏",
+   "fee": "國際全馬 VND 1,250,000–2,450,000（依階段）",
+   "note": null
+  },
+  "website": "https://hcmcmarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "市區平坦，跨河橋樑小起伏",
+   "records": null
+  },
+  "travel": {
+   "airport": "SGN",
+   "direct_from_tpe": true,
+   "flight_hours": 3.5,
+   "airlines": "華航、長榮、越航、星宇、越捷等",
+   "transport": "新山一機場至第一郡約 30 分鐘車程",
+   "est_flight_twd": "6,000–11,000（估計）"
+  },
+  "articles": [],
+  "notes": "凌晨 3 點起跑；WA label 狀態未確認"
+ },
+ {
+  "id": "mumbai",
+  "name_zh": "塔塔孟買馬拉松",
+  "name_en": "Tata Mumbai Marathon",
+  "country": "印度",
+  "city": "孟買",
+  "region": "東南亞南亞",
+  "lat": 18.94,
+  "lon": 72.84,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-01-17",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "05:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h30m",
+   "half": null
+  },
+  "past_dates": [
+   "2023-01-15",
+   "2024-01-21",
+   "2025-01-19",
+   "2026-01-18"
+  ],
+  "registration": {
+   "open": "2026 年",
+   "close": "2026-11-05",
+   "method": "先搶先贏",
+   "fee": "海外全馬 USD 90",
+   "note": "報名已截止，可走慈善名額"
+  },
+  "website": "https://tatamumbaimarathon.procam.in",
+  "course": {
+   "elevation_gain_m": 80,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "CSMT 起終點，海濱大道與 Bandra-Worli 跨海大橋，Peddar Road 有坡",
+   "records": "男 2:07:32（2023）；女 2:24:15（2023）"
+  },
+  "travel": {
+   "airport": "BOM",
+   "direct_from_tpe": false,
+   "flight_hours": 10.0,
+   "airlines": "經曼谷/新加坡/香港轉機",
+   "transport": "機場至南孟買約 1 小時車程",
+   "est_flight_twd": "15,000–28,000（估計）"
+  },
+  "articles": [],
+  "notes": "一月清晨溫暖潮濕；需辦印度簽證"
+ },
+ {
+  "id": "newdelhi",
+  "name_zh": "新德里馬拉松",
+  "name_en": "Cognizant New Delhi Marathon",
+  "country": "印度",
+  "city": "新德里",
+  "region": "東南亞南亞",
+  "lat": 28.62,
+  "lon": 77.21,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-02-28",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2021-03-07",
+   "2023-02-26",
+   "2024-02-25",
+   "2025-02-23",
+   "2026-02-22"
+  ],
+  "registration": {
+   "open": "已開放（2026-12 查詢時）",
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "₹3,000+GST+₹1,000 慈善起（印度國內價；國際價未公布）",
+   "note": "報名平台 mysamay.in；主辦 NEB Sports"
+  },
+  "website": "https://newdelhimarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市單圈",
+   "desc": "JLN 體育場（Jawaharlal Nehru Stadium）起終點，新德里市區道路；官網無文字版路線，平坦度為估計",
+   "records": null
+  },
+  "travel": {
+   "airport": "DEL",
+   "direct_from_tpe": null,
+   "flight_hours": 6.5,
+   "airlines": "轉機為主（新航經新加坡、泰航經曼谷、國泰經香港等）；直飛班次請另查",
+   "transport": "機場→JLN 體育場車程約 40–60 分鐘，可搭 Airport Express 地鐵轉乘",
+   "est_flight_twd": "18,000–35,000（來回經濟艙，轉機，估計）"
+  },
+  "articles": [],
+  "notes": "2 月底新德里清晨涼爽但空污偏重，留意 AQI；需辦印度電子簽證"
+ },
+ {
+  "id": "gunsan",
+  "name_zh": "群山新萬金馬拉松",
+  "name_en": "Gunsan Saemangeum Marathon",
+  "country": "韓國",
+  "city": "群山",
+  "region": "東亞",
+  "lat": 35.98,
+  "lon": 126.71,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-04-04",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-04-05"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "官網已掛出 2027 群山新萬金馬拉松，但僅有海報圖片，細節待公布"
+  },
+  "website": "http://www.gunsanmarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": "ICN",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、大韓、韓亞、星宇、虎航、德威、易斯達等直飛仁川",
+   "transport": "仁川機場→群山搭機場巴士約 3–3.5 小時；或首爾龍山搭 KTX 到益山再轉車",
+   "est_flight_twd": "7,000–14,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "4 月初群山氣溫約 5–15°C，適合跑 PB；官網資訊以韓文為主"
+ },
+ {
+  "id": "score_my",
+  "name_zh": "SCORE 馬拉松（吉隆坡）",
+  "name_en": "SCORE Marathon",
+  "country": "馬來西亞",
+  "city": "吉隆坡",
+  "region": "東南亞南亞",
+  "lat": 3.14,
+  "lon": 101.69,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-06-12",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h15m",
+   "half": "4h"
+  },
+  "past_dates": [
+   "2024-07-21",
+   "2025-07-13",
+   "2026-07-18",
+   "2026-07-19"
+  ],
+  "registration": {
+   "open": null,
+   "close": "2026 屆至 2026-04-20 截止或額滿",
+   "method": "先搶先贏",
+   "fee": "馬幣計價，分大馬/非大馬價（官網費用表為圖片）",
+   "note": "另設 High Performance 組需成績證明；為 Abbott WMM 資格賽"
+  },
+  "website": "https://scoremarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "城市單圈",
+   "desc": "布城（Putrajaya）湖畔與寬敞大道，有多座橋樑帶來起伏（平坦度為估計）",
+   "records": null
+  },
+  "travel": {
+   "airport": "KUL",
+   "direct_from_tpe": true,
+   "flight_hours": 4.5,
+   "airlines": "華航、長榮、馬航、亞航X、星宇等直飛吉隆坡",
+   "transport": "KLIA→布城開車約 30–40 分鐘，或搭 KLIA Transit 至 Putrajaya & Cyberjaya 站",
+   "est_flight_twd": "8,000–15,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "赤道高溫高濕，全馬通常凌晨開跑；2027 屆移至 6 月；2027 屆為 6/12–13 兩天，全馬可能在 6/13（週日），以官網為準"
+ },
+ {
+  "id": "yala",
+  "name_zh": "惹拉馬拉松",
+  "name_en": "Yala Marathon",
+  "country": "泰國",
+  "city": "惹拉",
+  "region": "東南亞南亞",
+  "lat": 6.54,
+  "lon": 101.28,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-07-25",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-07-26"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.yalamarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": "HDY（合艾）",
+   "direct_from_tpe": false,
+   "flight_hours": 5.5,
+   "airlines": "經曼谷轉機（泰航、泰亞航、泰越捷、泰獅航等國內線）",
+   "transport": "合艾機場→惹拉陸路約 2–2.5 小時",
+   "est_flight_twd": "12,000–20,000（來回含轉機，估計）"
+  },
+  "articles": [],
+  "notes": "惹拉位於泰南深南部，外交部常列旅遊警示，出發前務必確認安全狀況"
+ },
+ {
+  "id": "asics_meta_th",
+  "name_zh": "ASICS META:Time:Trials 泰國",
+  "name_en": "ASICS META : Time : Trials Thailand",
+  "country": "泰國",
+  "city": "泰國",
+  "region": "東南亞南亞",
+  "lat": 13.75,
+  "lon": 100.5,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-08-15",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-08-16"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": "ASICS META:Time:Trials 為以 PB 為目標、配速員帶跑的計時賽系列，細節未能從官網確認",
+   "records": null
+  },
+  "travel": {
+   "airport": "BKK",
+   "direct_from_tpe": true,
+   "flight_hours": 3.75,
+   "airlines": "華航、長榮、泰航、星宇、虎航、泰越捷等直飛曼谷",
+   "transport": "實際舉辦地點未確認，待官方公布",
+   "est_flight_twd": "8,000–15,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "資料極少；此類計時賽多有參賽資格或邀請制，報名前請確認官方資訊"
+ },
+ {
+  "id": "songkhla",
+  "name_zh": "宋卡馬拉松",
+  "name_en": "Songkhla Marathon",
+  "country": "泰國",
+  "city": "宋卡",
+  "region": "東南亞南亞",
+  "lat": 7.2,
+  "lon": 100.6,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-08-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2024-08-24",
+   "2024-08-25",
+   "2025-08-24",
+   "2026-08-22",
+   "2026-08-23"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆經 race.thai.run 報名；週六為 Fun Run，週日為全馬/半馬"
+  },
+  "website": "https://www.songkhlamarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市單圈",
+   "desc": "起終點在宋卡 Chalathat 路（Tinsulanonda 運動場黑椅廣場），沿海岸景觀路線；平坦度為估計",
+   "records": null
+  },
+  "travel": {
+   "airport": "HDY（合艾）",
+   "direct_from_tpe": false,
+   "flight_hours": 5.5,
+   "airlines": "經曼谷轉機（泰航、泰亞航、泰越捷、泰獅航等國內線）",
+   "transport": "合艾機場→宋卡市區車程約 40–50 分鐘",
+   "est_flight_twd": "12,000–20,000（來回含轉機，估計）"
+  },
+  "articles": [],
+  "notes": "8 月泰南悶熱潮濕；比賽在週日，週六為 Fun Run"
+ },
+ {
+  "id": "hyderabad",
+  "name_zh": "海德拉巴馬拉松",
+  "name_en": "NMDC Hyderabad Marathon",
+  "country": "印度",
+  "city": "海德拉巴",
+  "region": "東南亞南亞",
+  "lat": 17.38,
+  "lon": 78.46,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-08-28",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-08-28",
+   "2023-08-27",
+   "2024-08-25",
+   "2025-08-24",
+   "2026-08-30"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": "https://nmdchyderabadmarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 2.5,
+   "type": "城市單圈",
+   "desc": "AIMS 報導稱其為「印度最難的馬拉松」，德干高原市區起伏明顯（數值待查）",
+   "records": null
+  },
+  "travel": {
+   "airport": "HYD",
+   "direct_from_tpe": false,
+   "flight_hours": 8,
+   "airlines": "轉機為主（新航經新加坡、泰航經曼谷、國泰經香港等）",
+   "transport": "機場→市區車程約 45–60 分鐘",
+   "est_flight_twd": "18,000–35,000（來回經濟艙，轉機，估計）"
+  },
+  "articles": [],
+  "notes": "8 月季風期常下雨、坡多，不適合拚 PB；需辦印度電子簽證"
+ },
+ {
+  "id": "korat",
+  "name_zh": "呵叻馬拉松",
+  "name_en": "Korat Marathon",
+  "country": "泰國",
+  "city": "呵叻",
+  "region": "東南亞南亞",
+  "lat": 14.97,
+  "lon": 102.1,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "03:00",
+   "half": "04:00"
+  },
+  "cutoff": {
+   "full": "6h30m",
+   "half": "4h"
+  },
+  "past_dates": [
+   "2025-11-16",
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": "2026 屆為 2026-05-09",
+   "close": "2026 屆為 2026-10-08 或額滿",
+   "method": "先搶先贏",
+   "fee": "全馬 ฿1,200–1,600、半馬 ฿1,000–1,300（依報名時段，未含 VAT 與手續費）",
+   "note": "報名平台 run.checkrace.com"
+  },
+  "website": "https://www.koratmarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "起點呵叻市區陶蘇蘭麗紀念碑（Ya Mo），終點 Bung Ta Lua 水上公園，全程封路；平坦度為估計",
+   "records": null
+  },
+  "travel": {
+   "airport": "BKK",
+   "direct_from_tpe": true,
+   "flight_hours": 3.75,
+   "airlines": "華航、長榮、泰航、星宇、虎航、泰越捷等直飛曼谷",
+   "transport": "曼谷→呵叻開車約 3 小時，或搭火車/巴士約 3–4 小時",
+   "est_flight_twd": "8,000–15,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "凌晨 3 點起跑，需前一晚住呵叻市區；官網已預告 2027 屆 11/6–7"
+ },
+ {
+  "id": "bangsaen42",
+  "name_zh": "邦盛 42 春武里馬拉松",
+  "name_en": "Bangsaen42 Chonburi Marathon",
+  "country": "泰國",
+  "city": "春武里邦盛",
+  "region": "東南亞南亞",
+  "lat": 13.27,
+  "lon": 100.93,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2025-11-09",
+   "2026-11-15"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "官網設有 Bangsaen Series 資格成績（Qualifying Time）頁面，報名前請確認資格要求"
+  },
+  "website": "https://www.bangsaen42.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "AIMS 描述為沿海岸道路、經過在地地標的平坦快速賽道",
+   "records": null
+  },
+  "travel": {
+   "airport": "BKK",
+   "direct_from_tpe": true,
+   "flight_hours": 3.75,
+   "airlines": "華航、長榮、泰航、星宇、虎航、泰越捷等直飛曼谷",
+   "transport": "蘇凡納布機場→邦盛開車約 1–1.5 小時",
+   "est_flight_twd": "8,000–15,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "泰國最具代表性的 PB 賽道之一，名額搶手；11 月仍偏熱"
+ },
+ {
+  "id": "halong",
+  "name_zh": "下龍灣遺產馬拉松",
+  "name_en": "Halong Bay Heritage",
+  "country": "越南",
+  "city": "下龍灣",
+  "region": "東南亞南亞",
+  "lat": 20.95,
+  "lon": 107.07,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-21",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2025-11-23",
+   "2026-11-22"
+  ],
+  "registration": {
+   "open": null,
+   "close": "2026 屆末期報名 2026-09-01–10-15 或額滿",
+   "method": "先搶先贏",
+   "fee": "2025 標準期：全馬 2,125,000 VND、半馬 1,875,000 VND",
+   "note": "團報 5 人以上 95 折、10 人以上 9 折，最高 8 折"
+  },
+  "website": "https://halongmarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "沿下龍市海岸道路，經過下龍灣景點；AIMS 描述為筆直平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "HAN（或雲屯 VDO）",
+   "direct_from_tpe": true,
+   "flight_hours": 3,
+   "airlines": "華航、長榮、越航、越捷、星宇等直飛河內",
+   "transport": "河內→下龍灣走高速公路約 2.5 小時；雲屯機場→下龍約 1 小時",
+   "est_flight_twd": "7,000–14,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "11 月下龍灣氣候涼爽乾燥，可順遊海灣"
+ },
+ {
+  "id": "ahmedabad",
+  "name_zh": "艾哈邁達巴德馬拉松",
+  "name_en": "Adani Ahmedabad Marathon",
+  "country": "印度",
+  "city": "艾哈邁達巴德",
+  "region": "東南亞南亞",
+  "lat": 23.03,
+  "lon": 72.59,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-28",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-29"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": "AMD",
+   "direct_from_tpe": false,
+   "flight_hours": 9,
+   "airlines": "轉機為主（新航經新加坡、泰航經曼谷、國泰經香港等）",
+   "transport": "機場→市區約 30 分鐘",
+   "est_flight_twd": "18,000–35,000（來回經濟艙，轉機，估計）"
+  },
+  "articles": [],
+  "notes": "官網（AIMS 列 ahmedabadmarathon.com）擋自動連線，細節請自行上官網確認；需辦印度電子簽證"
+ },
+ {
+  "id": "kolkata",
+  "name_zh": "加爾各答馬拉松",
+  "name_en": "JBG Kolkata Marathon",
+  "country": "印度",
+  "city": "加爾各答",
+  "region": "東南亞南亞",
+  "lat": 22.56,
+  "lon": 88.36,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-28",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2025-11-30",
+   "2026-11-29"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 年起首度開辦全馬（另有菁英全馬組）"
+  },
+  "website": "https://www.jbgkolkatamarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "以 Maidan 的 Red Road 為核心，經市中心與 Salt Lake、濕地一帶；官方稱快速平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "CCU",
+   "direct_from_tpe": false,
+   "flight_hours": 6,
+   "airlines": "轉機為主（新航經新加坡、泰航經曼谷、國泰經香港等）",
+   "transport": "機場→Maidan 車程約 45–60 分鐘",
+   "est_flight_twd": "18,000–35,000（來回經濟艙，轉機，估計）"
+  },
+  "articles": [],
+  "notes": "2026 年才升級為全馬，前幾屆為 10K；11 月底氣候較涼爽，需印度簽證"
+ },
+ {
+  "id": "pune",
+  "name_zh": "浦那馬拉松",
+  "name_en": "Bajaj Pune Marathon",
+  "country": "印度",
+  "city": "浦那",
+  "region": "東南亞南亞",
+  "lat": 18.52,
+  "lon": 73.86,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2026-12-13",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "經 registrations.indiarunning.com 報名；主辦 Sakal 與 India Running"
+  },
+  "website": "https://bajajpunemarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": "PNQ",
+   "direct_from_tpe": false,
+   "flight_hours": 9,
+   "airlines": "轉機為主（新航經新加坡、泰航經曼谷、國泰經香港等），再轉印度國內線至浦那（或經孟買陸路約 3 小時）",
+   "transport": "浦那機場→市區約 30 分鐘",
+   "est_flight_twd": "18,000–35,000（來回經濟艙，轉機，估計）"
+  },
+  "articles": [],
+  "notes": "與老牌 Pune International Marathon 是不同賽事，報名時注意別搞混"
+ }
+]

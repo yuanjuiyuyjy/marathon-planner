@@ -1,0 +1,1741 @@
+[
+ {
+  "id": "berlin",
+  "name_zh": "柏林馬拉松",
+  "name_en": "BMW/Generali Berlin Marathon",
+  "country": "德國",
+  "city": "柏林",
+  "region": "歐洲",
+  "lat": 52.52,
+  "lon": 13.37,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": true,
+   "other": "六大馬；2027 起冠名改為 Generali"
+  },
+  "next_date": "2027-09-26",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:15",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h15",
+   "half": null
+  },
+  "past_dates": [
+   "2022-09-25",
+   "2023-09-24",
+   "2024-09-29",
+   "2025-09-21",
+   "2026-09-27"
+  ],
+  "registration": {
+   "open": "2026-10-01",
+   "close": "2026-11-12",
+   "method": "抽籤",
+   "fee": "€215（中籤才扣款）",
+   "note": "2027 抽籤 12/3 公布；另有官方旅行社名額"
+  },
+  "website": "https://www.bmw-berlin-marathon.com/en/",
+  "course": {
+   "elevation_gain_m": 70,
+   "elevation_range_m": 20,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "全程平坦筆直，世界紀錄賽道；起跑區較擠",
+   "records": "男 2:01:09（2022）"
+  },
+  "travel": {
+   "airport": "BER",
+   "direct_from_tpe": false,
+   "flight_hours": 17,
+   "airlines": "華航/長榮飛法蘭克福、慕尼黑或維也納轉機；土航經伊斯坦堡",
+   "transport": "BER 機場快線約 30 分鐘到市區；起終點近布蘭登堡門/國會大廈",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "2025史上最熱柏林馬拉松開箱",
+    "url": "https://running.biji.co/index.php?act=detail&id=57720&q=review",
+    "source": "運動筆記"
+   },
+   {
+    "title": "柏林馬拉松-我的首站世界六大馬拉松",
+    "url": "https://running.biji.co/index.php?act=detail&id=46343&q=review",
+    "source": "運動筆記"
+   },
+   {
+    "title": "【跑步】馬拉松女孩成功挑戰柏林馬拉松(破PB)心得分享(下)",
+    "url": "https://swingliting.pixnet.net/blog/posts/9454645100",
+    "source": "痞客邦"
+   }
+  ],
+  "notes": "九月底偶有高溫（2025 偏熱）；抽籤 10–11 月"
+ },
+ {
+  "id": "london",
+  "name_zh": "倫敦馬拉松",
+  "name_en": "TCS London Marathon",
+  "country": "英國",
+  "city": "倫敦",
+  "region": "歐洲",
+  "lat": 51.47,
+  "lon": 0.01,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": true,
+   "other": "六大馬；2027 為一次性兩日賽（The Double，24–25 日，約 10 萬人）"
+  },
+  "next_date": "2027-04-24",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "10:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "8h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-10-02",
+   "2023-04-23",
+   "2024-04-21",
+   "2025-04-27",
+   "2026-04-26"
+  ],
+  "registration": {
+   "open": "約 2026 年 4 月下旬（賽後一週）",
+   "close": "約 2026 年 5 月初",
+   "method": "混合",
+   "fee": "英國抽籤約 £80；海外多經旅行社/慈善名額",
+   "note": "海外跑者抽籤中籤率極低，常見管道為官方國際旅行社或慈善名額"
+  },
+  "website": "https://www.londonmarathonevents.co.uk/london-marathon",
+  "course": {
+   "elevation_gain_m": 120,
+   "elevation_range_m": 40,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "格林威治出發沿泰晤士河至白金漢宮 The Mall，前段微下坡，彎多較擠",
+   "records": "男 2:01:25（2023）"
+  },
+  "travel": {
+   "airport": "LHR",
+   "direct_from_tpe": true,
+   "flight_hours": 14.5,
+   "airlines": "長榮、華航直飛",
+   "transport": "Heathrow Express 15 分鐘到 Paddington；起點 Greenwich/Blackheath 搭 DLR/火車",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "[心得] 2018 史上最熱倫敦馬拉松",
+    "url": "https://www.ptt.cc/bbs/Road_Running/M.1525440692.A.19F.html",
+    "source": "PTT Road_Running"
+   },
+   {
+    "title": "2025倫敦馬拉松：情傷女跑者的42公里重生之路",
+    "url": "https://running.biji.co/index.php?q=review&act=detail&id=57446",
+    "source": "運動筆記"
+   },
+   {
+    "title": "[心得] 倫敦馬拉松-參賽資格入手心得",
+    "url": "https://www.ptt.cc/bbs/Road_Running/M.1519221225.A.672.html",
+    "source": "PTT Road_Running"
+   }
+  ],
+  "notes": "2027 兩日賽，next_date 填首日；海外名額難抽，多靠旅行社"
+ },
+ {
+  "id": "valencia",
+  "name_zh": "瓦倫西亞馬拉松",
+  "name_en": "Maratón Valencia Trinidad Alfonso Zurich",
+  "country": "西班牙",
+  "city": "瓦倫西亞",
+  "region": "歐洲",
+  "lat": 39.46,
+  "lon": -0.35,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": false,
+   "other": "全球最速賽道之一；2026 起改抽籤"
+  },
+  "next_date": "2027-12-05",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "08:15",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-12-04",
+   "2023-12-03",
+   "2024-12-01",
+   "2025-12-07",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": "2026-12-15",
+   "close": "2026-12-21",
+   "method": "抽籤",
+   "fee": "報名抽籤免費（中籤後付報名費，金額官網未以文字列出）",
+   "note": "2026 參賽者忠誠期 12/10–12/14；1 月抽籤，中籤 7 日內付款"
+  },
+  "website": "https://www.valenciaciudaddelrunning.com/en/marathon/",
+  "course": {
+   "elevation_gain_m": 40,
+   "elevation_range_m": 15,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "極平坦、轉彎少、近海平面，12 月涼爽，PB 首選",
+   "records": "男 2:01:48（2023）；女 2:14:00（2025）"
+  },
+  "travel": {
+   "airport": "VLC",
+   "direct_from_tpe": false,
+   "flight_hours": 18,
+   "airlines": "經伊斯坦堡（土航）、杜拜/杜哈或歐洲樞紐轉機",
+   "transport": "機場地鐵約 25 分鐘到市區；起終點在藝術科學城",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "【賽事】最速賽道！跟著真男人征戰瓦倫西亞馬拉松 雪王高慶豐全馬3:20完賽",
+    "url": "https://running.biji.co/index.php?act=info&id=109746&q=news",
+    "source": "運動筆記"
+   },
+   {
+    "title": "【賽事】為什麼非跑不可？體驗快速賽道魅力－瓦倫西亞半馬、全馬",
+    "url": "https://running.biji.co/index.php?act=info&id=113069&q=news",
+    "source": "運動筆記"
+   },
+   {
+    "title": "Valencia Marathon, 7th December 2025",
+    "url": "https://www.claremontroadrunners.co.uk/2025/12/19/valencia-marathon-7th-december-2025/",
+    "source": "Claremont Road Runners"
+   }
+  ],
+  "notes": "抽籤報名 12/15–12/21（2027 屆）；偶有回暖日需防曬"
+ },
+ {
+  "id": "amsterdam",
+  "name_zh": "阿姆斯特丹馬拉松",
+  "name_en": "TCS Amsterdam Marathon",
+  "country": "荷蘭",
+  "city": "阿姆斯特丹",
+  "region": "歐洲",
+  "lat": 52.34,
+  "lon": 4.85,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-10-17",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "09:30",
+   "half": "12:45"
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-10-16",
+   "2023-10-15",
+   "2024-10-20",
+   "2025-10-19",
+   "2026-10-18"
+  ],
+  "registration": {
+   "open": "約 2026 年底–2027 年初",
+   "close": "額滿為止",
+   "method": "先搶先贏",
+   "fee": "約 €100–150（依階段）",
+   "note": null
+  },
+  "website": "https://www.tcsamsterdammarathon.eu/",
+  "course": {
+   "elevation_gain_m": 50,
+   "elevation_range_m": 15,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "奧林匹克體育場起終點，沿 Amstel 河，平坦；需注意電車軌道與天候",
+   "records": "男 2:03:39（2021）"
+  },
+  "travel": {
+   "airport": "AMS",
+   "direct_from_tpe": true,
+   "flight_hours": 14,
+   "airlines": "華航直飛",
+   "transport": "史基浦機場火車約 15–20 分鐘到市區；起終點奧林匹克體育場",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "[心得] 阿姆斯特丹馬拉松-在冰火五重天中，玩賽",
+    "url": "https://www.ptt.cc/bbs/Road_Running/M.1698854572.A.162.html",
+    "source": "PTT Road_Running"
+   },
+   {
+    "title": "［馬拉松世界］在風車的故鄉跑一場馬拉松 #2018 阿姆斯特丹馬拉松",
+    "url": "https://litating.pixnet.net/blog/posts/17310435322",
+    "source": "痞客邦"
+   }
+  ],
+  "notes": "通常為十月第三個週日（日期推估，有資料寫 10/31 待確認）；十月天候多變"
+ },
+ {
+  "id": "seville",
+  "name_zh": "塞維亞馬拉松",
+  "name_en": "Zurich Maratón de Sevilla",
+  "country": "西班牙",
+  "city": "塞維亞",
+  "region": "歐洲",
+  "lat": 37.42,
+  "lon": -6.0,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "2024 為 Elite；2026 等級資料不一（部分來源稱 Gold）"
+  },
+  "next_date": "2027-02-21",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-02-19",
+   "2024-02-25",
+   "2025-02-23",
+   "2026-02-15"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.zurichmaratonsevilla.es/",
+  "course": {
+   "elevation_gain_m": 76,
+   "elevation_range_m": 15,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "西班牙最平坦賽道之一，路寬彎少，二月涼爽，歐洲最速賽道之一",
+   "records": null
+  },
+  "travel": {
+   "airport": "SVQ",
+   "direct_from_tpe": false,
+   "flight_hours": 19,
+   "airlines": "經伊斯坦堡、馬德里或歐洲樞紐轉機",
+   "transport": "機場巴士約 35 分鐘到市區；起終點 La Cartuja 體育場",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "I ran the Seville marathon with ASICS – here's 5 things I learnt from my first marathon",
+    "url": "https://www.t3.com/active/running/i-ran-the-seville-marathon-with-asics-heres-5-things-i-learnt-from-my-first-marathon",
+    "source": "T3"
+   },
+   {
+    "title": "Seville Marathon 2023 — The race",
+    "url": "https://medium.com/@kristianjones814/seville-marathon-2023-the-race-3d0a47d5dc36",
+    "source": "Medium"
+   }
+  ],
+  "notes": "2027 日期依多個賽事行事曆（2/21），官方待確認；午後偏暖"
+ },
+ {
+  "id": "rotterdam",
+  "name_zh": "鹿特丹馬拉松",
+  "name_en": "NN Marathon Rotterdam",
+  "country": "荷蘭",
+  "city": "鹿特丹",
+  "region": "歐洲",
+  "lat": 51.92,
+  "lon": 4.48,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-04-11",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "10:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-04-10",
+   "2023-04-16",
+   "2024-04-14",
+   "2025-04-13",
+   "2026-04-12"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://nnmarathonrotterdam.nl/en/",
+  "course": {
+   "elevation_gain_m": 30,
+   "elevation_range_m": 15,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "平坦快速，起終點 Coolsingel，兩度跨越伊拉斯謨斯橋",
+   "records": "男 2:03:36（2021）"
+  },
+  "travel": {
+   "airport": "AMS（或 RTM）",
+   "direct_from_tpe": false,
+   "flight_hours": 15.5,
+   "airlines": "華航直飛阿姆斯特丹後轉火車",
+   "transport": "史基浦機場火車約 30 分鐘到鹿特丹中央車站，步行 10 分鐘到起點",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "2017 NN Marathon Rotterdam-- 獵牙逐鹿之旅",
+    "url": "https://running.biji.co/index.php?act=detail&id=31230&q=review",
+    "source": "運動筆記"
+   },
+   {
+    "title": "慢慢來，比較快 ─ 2021鹿特丹馬拉松",
+    "url": "https://running.biji.co/index.php?q=review&act=detail&id=43236",
+    "source": "運動筆記"
+   }
+  ],
+  "notes": "四月中；可能有風"
+ },
+ {
+  "id": "paris",
+  "name_zh": "巴黎馬拉松",
+  "name_en": "Schneider Electric Marathon de Paris",
+  "country": "法國",
+  "city": "巴黎",
+  "region": "歐洲",
+  "lat": 48.87,
+  "lon": 2.3,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "2027 為第 50 屆；2024 為 Elite、2026 列 Gold"
+  },
+  "next_date": "2027-04-04",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "08:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-04-02",
+   "2024-04-07",
+   "2025-04-13",
+   "2026-04-12"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "約 €110–150（依階段）",
+   "note": null
+  },
+  "website": "https://www.schneiderelectricparismarathon.com/",
+  "course": {
+   "elevation_gain_m": 130,
+   "elevation_range_m": 40,
+   "flat_score": 4,
+   "type": "城市單圈",
+   "desc": "香榭麗舍起跑，經羅浮宮、塞納河隧道與兩座森林公園，小起伏多",
+   "records": "男 2:04:21（2021）"
+  },
+  "travel": {
+   "airport": "CDG",
+   "direct_from_tpe": true,
+   "flight_hours": 14,
+   "airlines": "長榮直飛",
+   "transport": "RER B 約 35 分鐘到市區；起點香榭麗舍大道/凱旋門",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "一生一定要跑一次的巴黎馬拉松！",
+    "url": "https://running.biji.co/index.php?q=review&act=detail&id=36783",
+    "source": "運動筆記"
+   },
+   {
+    "title": "2023巴黎馬拉松4-比賽日",
+    "url": "https://running.biji.co/index.php?q=review&act=detail&id=45829",
+    "source": "運動筆記"
+   },
+   {
+    "title": "巴黎馬拉松慶祝結婚15週年",
+    "url": "https://running.biji.co/index.php?act=detail&id=45644&q=review",
+    "source": "運動筆記"
+   }
+  ],
+  "notes": "2027 為第 50 屆（4/4，另有來源寫 4/11）；四月初清晨偏冷"
+ },
+ {
+  "id": "barcelona",
+  "name_zh": "巴塞隆納馬拉松",
+  "name_en": "Zurich Marató de Barcelona",
+  "country": "西班牙",
+  "city": "巴塞隆納",
+  "region": "歐洲",
+  "lat": 41.37,
+  "lon": 2.15,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-03-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-19",
+   "2024-03-10",
+   "2025-03-16",
+   "2026-03-15"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "約 €80–120（依階段）",
+   "note": null
+  },
+  "website": "https://www.zurichmaratobarcelona.es/",
+  "course": {
+   "elevation_gain_m": 150,
+   "elevation_range_m": 40,
+   "flat_score": 4,
+   "type": "城市單圈",
+   "desc": "西班牙廣場起終點，經聖家堂、海濱，前段小起伏後段平",
+   "records": null
+  },
+  "travel": {
+   "airport": "BCN",
+   "direct_from_tpe": false,
+   "flight_hours": 17,
+   "airlines": "經伊斯坦堡（土航）、杜拜/杜哈或歐洲樞紐轉機",
+   "transport": "機場 Aerobus 約 35 分鐘到市區；起點西班牙廣場",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "巴塞隆納與羅馬─雙城馬拉松｜李安娜的馬拉松沙龍",
+    "url": "https://vocus.cc/article/6ae46344fd897800019ba5cb",
+    "source": "方格子"
+   }
+  ],
+  "notes": "三月中氣候涼爽；被低估的快賽道"
+ },
+ {
+  "id": "frankfurt",
+  "name_zh": "法蘭克福馬拉松",
+  "name_en": "Mainova Frankfurt Marathon",
+  "country": "德國",
+  "city": "法蘭克福",
+  "region": "歐洲",
+  "lat": 50.11,
+  "lon": 8.65,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "2024 為 Elite；歐洲經典馬拉松系列（EMC）成員"
+  },
+  "next_date": "2027-10-31",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "10:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-10-30",
+   "2023-10-29",
+   "2024-10-27",
+   "2025-10-26",
+   "2026-10-25"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.frankfurt-marathon.com/",
+  "course": {
+   "elevation_gain_m": 40,
+   "elevation_range_m": 15,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "平坦，終點在 Festhalle 室內紅毯，德國最老城市馬",
+   "records": "男 2:03:42（2011）"
+  },
+  "travel": {
+   "airport": "FRA",
+   "direct_from_tpe": true,
+   "flight_hours": 13.5,
+   "airlines": "華航、星宇直飛",
+   "transport": "機場 S-Bahn 約 15 分鐘到市區；起終點展覽中心 Messe",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "歐洲雙城市馬拉松Part2 Frankfurt Marathon",
+    "url": "https://running.biji.co/index.php?q=review&act=detail&id=38481",
+    "source": "運動筆記"
+   },
+   {
+    "title": "招魂進行式:我的法蘭克福馬拉松",
+    "url": "https://running.biji.co/index.php?q=news&act=info&id=4633",
+    "source": "運動筆記"
+   }
+  ],
+  "notes": "十月底最後週日；直飛最方便的歐洲大賽之一"
+ },
+ {
+  "id": "vienna",
+  "name_zh": "維也納城市馬拉松",
+  "name_en": "Vienna City Marathon",
+  "country": "奧地利",
+  "city": "維也納",
+  "region": "歐洲",
+  "lat": 48.23,
+  "lon": 16.41,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-04-18",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "09:00",
+   "half": "09:00"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-04-23",
+   "2024-04-21",
+   "2025-04-06",
+   "2026-04-19"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.vienna-marathon.com/",
+  "course": {
+   "elevation_gain_m": 100,
+   "elevation_range_m": 30,
+   "flat_score": 4,
+   "type": "城市單圈",
+   "desc": "聯合國城/帝國大橋起跑，經美泉宮、環城大道，終點英雄廣場",
+   "records": null
+  },
+  "travel": {
+   "airport": "VIE",
+   "direct_from_tpe": true,
+   "flight_hours": 13.5,
+   "airlines": "長榮、華航直飛",
+   "transport": "CAT 機場快線 16 分鐘到市區；起點 Reichsbrücke",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "四月；直飛方便"
+ },
+ {
+  "id": "prague",
+  "name_zh": "布拉格馬拉松",
+  "name_en": "Vodafone Prague Marathon",
+  "country": "捷克",
+  "city": "布拉格",
+  "region": "歐洲",
+  "lat": 50.09,
+  "lon": 14.42,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-05-02",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-05-07",
+   "2024-05-05",
+   "2025-05-04",
+   "2026-05-03"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "約 €80–130（依階段）",
+   "note": null
+  },
+  "website": "https://www.runczech.com/en/events/prague-marathon/",
+  "course": {
+   "elevation_gain_m": 100,
+   "elevation_range_m": 30,
+   "flat_score": 4,
+   "type": "城市多圈",
+   "desc": "舊城廣場起終點，過查理大橋與伏爾塔瓦河岸，部分石板路",
+   "records": null
+  },
+  "travel": {
+   "airport": "PRG",
+   "direct_from_tpe": true,
+   "flight_hours": 13,
+   "airlines": "華航直飛",
+   "transport": "機場巴士+地鐵約 40 分鐘到舊城；起點舊城廣場",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "征服全世界最美麗賽道- 布拉格馬拉松",
+    "url": "https://running.biji.co/index.php?q=review&act=detail&id=37076",
+    "source": "運動筆記"
+   },
+   {
+    "title": "【海外賽事】那畫面太美我不敢看 布拉格馬拉松",
+    "url": "https://running.biji.co/index.php?q=news&act=info&id=101480",
+    "source": "運動筆記"
+   }
+  ],
+  "notes": "五月初；石板路注意腳步，關門 7 小時"
+ },
+ {
+  "id": "rome",
+  "name_zh": "羅馬馬拉松",
+  "name_en": "Acea Run Rome The Marathon",
+  "country": "義大利",
+  "city": "羅馬",
+  "region": "歐洲",
+  "lat": 41.89,
+  "lon": 12.49,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-03-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-19",
+   "2024-03-17",
+   "2025-03-16",
+   "2026-03-22"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.runromethemarathon.com/",
+  "course": {
+   "elevation_gain_m": 150,
+   "elevation_range_m": 40,
+   "flat_score": 3.5,
+   "type": "城市單圈",
+   "desc": "競技場旁起終點，穿越古蹟，石板路多、轉彎多",
+   "records": null
+  },
+  "travel": {
+   "airport": "FCO",
+   "direct_from_tpe": true,
+   "flight_hours": 14,
+   "airlines": "華航直飛",
+   "transport": "Leonardo Express 32 分鐘到 Termini；起點帝國廣場大道",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "巴塞隆納與羅馬─雙城馬拉松｜李安娜的馬拉松沙龍",
+    "url": "https://vocus.cc/article/6ae46344fd897800019ba5cb",
+    "source": "方格子"
+   }
+  ],
+  "notes": "石板路多不易 PB，以觀光為主"
+ },
+ {
+  "id": "milan",
+  "name_zh": "米蘭馬拉松",
+  "name_en": "Wizz Air Milano Marathon",
+  "country": "義大利",
+  "city": "米蘭",
+  "region": "歐洲",
+  "lat": 45.47,
+  "lon": 9.18,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-04-11",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-04-02",
+   "2024-04-07",
+   "2025-04-06",
+   "2026-04-12"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.milanomarathon.it/",
+  "course": {
+   "elevation_gain_m": 30,
+   "elevation_range_m": 15,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "平坦市區賽道，另有接力組",
+   "records": null
+  },
+  "travel": {
+   "airport": "MXP",
+   "direct_from_tpe": true,
+   "flight_hours": 14,
+   "airlines": "長榮直飛",
+   "transport": "Malpensa Express 約 50 分鐘到市區",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "日期依往年四月推估"
+ },
+ {
+  "id": "hamburg",
+  "name_zh": "漢堡馬拉松",
+  "name_en": "Haspa Marathon Hamburg",
+  "country": "德國",
+  "city": "漢堡",
+  "region": "歐洲",
+  "lat": 53.56,
+  "lon": 9.97,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "2024 WA 名單未見，等級待確認"
+  },
+  "next_date": "2027-04-25",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "09:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-04-23",
+   "2024-04-28",
+   "2025-04-27",
+   "2026-04-26"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.haspa-marathon-hamburg.de/",
+  "course": {
+   "elevation_gain_m": 60,
+   "elevation_range_m": 25,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "德國最大春季馬，平坦快速，沿外阿爾斯特湖",
+   "records": null
+  },
+  "travel": {
+   "airport": "HAM",
+   "direct_from_tpe": false,
+   "flight_hours": 16,
+   "airlines": "經法蘭克福/慕尼黑/阿姆斯特丹轉機",
+   "transport": "機場 S-Bahn 25 分鐘到市區；起終點展覽中心 Messe",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "日期依往年四月底推估"
+ },
+ {
+  "id": "munich",
+  "name_zh": "慕尼黑馬拉松",
+  "name_en": "Marathon München",
+  "country": "德國",
+  "city": "慕尼黑",
+  "region": "歐洲",
+  "lat": 48.17,
+  "lon": 11.55,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": "WA 2026 Label 行事曆賽事（等級未確認）"
+  },
+  "next_date": "2027-10-10",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "10:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-08",
+   "2024-10-13",
+   "2025-10-12",
+   "2026-10-11"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.muenchenmarathon.de/",
+  "course": {
+   "elevation_gain_m": 60,
+   "elevation_range_m": 25,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "終點進入奧林匹克體育場，大致平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "MUC",
+   "direct_from_tpe": null,
+   "flight_hours": 15,
+   "airlines": "直飛有無待確認；可經法蘭克福/維也納轉機",
+   "transport": "機場 S-Bahn 約 40 分鐘到市區",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "十月中；直飛狀況待確認"
+ },
+ {
+  "id": "athens",
+  "name_zh": "雅典經典馬拉松",
+  "name_en": "Athens Marathon. The Authentic",
+  "country": "希臘",
+  "city": "雅典",
+  "region": "歐洲",
+  "lat": 38.15,
+  "lon": 23.96,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": "原始馬拉松路線；AIMS 創始賽事"
+  },
+  "next_date": "2027-11-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "8h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-11-13",
+   "2023-11-12",
+   "2024-11-10",
+   "2025-11-09",
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.athensauthenticmarathon.gr/",
+  "course": {
+   "elevation_gain_m": 250,
+   "elevation_range_m": 230,
+   "flat_score": 2,
+   "type": "點對點",
+   "desc": "從馬拉松鎮到帕那辛奈克體育場，10–31km 長上坡，後段下坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "ATH",
+   "direct_from_tpe": false,
+   "flight_hours": 16,
+   "airlines": "經伊斯坦堡（土航）、杜拜/杜哈或歐洲樞紐轉機",
+   "transport": "機場地鐵約 40 分鐘到市區；起點需搭接駁車到馬拉松鎮",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "賽道困難不易 PB，但具歷史意義；2026 屆為 11/8"
+ },
+ {
+  "id": "lisbon",
+  "name_zh": "里斯本馬拉松",
+  "name_en": "EDP Lisbon Marathon",
+  "country": "葡萄牙",
+  "city": "里斯本",
+  "region": "歐洲",
+  "lat": 38.7,
+  "lon": -9.4,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-10-10",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-15",
+   "2024-10-13",
+   "2025-10-12",
+   "2026-10-10"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.maratonaclubedeportugal.com/",
+  "course": {
+   "elevation_gain_m": 50,
+   "elevation_range_m": 30,
+   "flat_score": 4.5,
+   "type": "點對點",
+   "desc": "卡斯凱什沿海岸跑回里斯本，大致平坦但可能逆風",
+   "records": null
+  },
+  "travel": {
+   "airport": "LIS",
+   "direct_from_tpe": false,
+   "flight_hours": 18,
+   "airlines": "經伊斯坦堡（土航）、杜拜/杜哈或歐洲樞紐轉機",
+   "transport": "機場地鐵約 25 分鐘到市區；起點卡斯凱什需搭火車",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "沿海可能有風"
+ },
+ {
+  "id": "dublin",
+  "name_zh": "都柏林馬拉松",
+  "name_en": "Irish Life Dublin Marathon",
+  "country": "愛爾蘭",
+  "city": "都柏林",
+  "region": "歐洲",
+  "lat": 53.34,
+  "lon": -6.25,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "歐洲經典馬拉松系列（EMC）成員"
+  },
+  "next_date": "2027-10-31",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:45",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-10-30",
+   "2023-10-29",
+   "2024-10-27",
+   "2025-10-26",
+   "2026-10-25"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "抽籤",
+   "fee": null,
+   "note": "近年改抽籤制"
+  },
+  "website": "https://www.irishlifedublinmarathon.ie/",
+  "course": {
+   "elevation_gain_m": 150,
+   "elevation_range_m": 50,
+   "flat_score": 3.5,
+   "type": "城市單圈",
+   "desc": "起終點市中心 Merrion Square，經鳳凰公園，中段起伏",
+   "records": null
+  },
+  "travel": {
+   "airport": "DUB",
+   "direct_from_tpe": false,
+   "flight_hours": 17,
+   "airlines": "經伊斯坦堡/杜拜/倫敦等轉機",
+   "transport": "機場巴士約 30 分鐘到市區",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "十月底；天候濕冷多風"
+ },
+ {
+  "id": "copenhagen",
+  "name_zh": "哥本哈根馬拉松",
+  "name_en": "Copenhagen Marathon",
+  "country": "丹麥",
+  "city": "哥本哈根",
+  "region": "歐洲",
+  "lat": 55.67,
+  "lon": 12.57,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": "歐洲經典馬拉松系列（EMC）成員"
+  },
+  "next_date": "2027-05-09",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "09:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-05-14",
+   "2024-05-12",
+   "2025-05-11",
+   "2026-05-10"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://copenhagenmarathon.dk/en/",
+  "course": {
+   "elevation_gain_m": 40,
+   "elevation_range_m": 15,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "平坦市區與運河沿線",
+   "records": null
+  },
+  "travel": {
+   "airport": "CPH",
+   "direct_from_tpe": false,
+   "flight_hours": 16,
+   "airlines": "經伊斯坦堡/阿姆斯特丹/法蘭克福等轉機",
+   "transport": "機場地鐵約 15 分鐘到市區",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "五月中；日期依往年推估"
+ },
+ {
+  "id": "ljubljana",
+  "name_zh": "盧布爾雅那馬拉松",
+  "name_en": "NLB Ljubljana Marathon",
+  "country": "斯洛維尼亞",
+  "city": "盧布爾雅那",
+  "region": "歐洲",
+  "lat": 46.05,
+  "lon": 14.5,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "2026 Gold（官方公告）"
+  },
+  "next_date": "2027-10-17",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-10-23",
+   "2023-10-22",
+   "2024-10-27",
+   "2025-10-26",
+   "2026-10-18"
+  ],
+  "registration": {
+   "open": "已開放",
+   "close": "依階段",
+   "method": "先搶先贏",
+   "fee": "€59（2026-12-31 前早鳥）",
+   "note": null
+  },
+  "website": "https://ljubljanskimaraton.si/en/",
+  "course": {
+   "elevation_gain_m": 70,
+   "elevation_range_m": 30,
+   "flat_score": 4.5,
+   "type": "城市多圈",
+   "desc": "市區兩圈，大致平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "LJU",
+   "direct_from_tpe": false,
+   "flight_hours": 17,
+   "airlines": "經維也納/伊斯坦堡/法蘭克福等轉機（或直飛維也納後轉車）",
+   "transport": "機場巴士約 45 分鐘到市區",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "第 31 屆 2027-10-16/17 週末"
+ },
+ {
+  "id": "istanbul",
+  "name_zh": "伊斯坦堡馬拉松",
+  "name_en": "Türkiye İş Bankası Istanbul Marathon",
+  "country": "土耳其",
+  "city": "伊斯坦堡",
+  "region": "歐洲",
+  "lat": 41.04,
+  "lon": 29.04,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "唯一跨歐亞洲際馬拉松"
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-11-06",
+   "2023-11-05",
+   "2024-11-03",
+   "2025-11-02",
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://maraton.istanbul/",
+  "course": {
+   "elevation_gain_m": 200,
+   "elevation_range_m": 80,
+   "flat_score": 3,
+   "type": "點對點",
+   "desc": "亞洲側起跑跨博斯普魯斯大橋到歐洲側，後段多起伏",
+   "records": null
+  },
+  "travel": {
+   "airport": "IST",
+   "direct_from_tpe": true,
+   "flight_hours": 13,
+   "airlines": "土耳其航空直飛",
+   "transport": "IST 機場地鐵/巴士約 1 小時到市區；起點在 7·15 烈士大橋亞洲側",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "十一月第一個週日左右；城市地理上跨歐亞"
+ },
+ {
+  "id": "malaga",
+  "name_zh": "馬拉加馬拉松",
+  "name_en": "Generali Maratón de Málaga",
+  "country": "西班牙",
+  "city": "馬拉加",
+  "region": "歐洲",
+  "lat": 36.72,
+  "lon": -4.42,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-11-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-10",
+   "2024-12-15",
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.generalimaratonmalaga.com/",
+  "course": {
+   "elevation_gain_m": 40,
+   "elevation_range_m": 15,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "沿海平坦賽道",
+   "records": null
+  },
+  "travel": {
+   "airport": "AGP",
+   "direct_from_tpe": false,
+   "flight_hours": 19,
+   "airlines": "經伊斯坦堡/馬德里等轉機",
+   "transport": "機場火車約 15 分鐘到市區",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "2026 年由 12 月提前到 11 月，往年日期部分不確定"
+ },
+ {
+  "id": "madrid",
+  "name_zh": "馬德里馬拉松",
+  "name_en": "Zurich Rock 'n' Roll Running Series Madrid",
+  "country": "西班牙",
+  "city": "馬德里",
+  "region": "歐洲",
+  "lat": 40.43,
+  "lon": -3.69,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-04-25",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-04-23",
+   "2024-04-28",
+   "2025-04-27",
+   "2026-04-26"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.rocknrollmadrid.com/",
+  "course": {
+   "elevation_gain_m": 250,
+   "elevation_range_m": 100,
+   "flat_score": 2.5,
+   "type": "城市單圈",
+   "desc": "市區起伏明顯，後段上坡，不易 PB",
+   "records": null
+  },
+  "travel": {
+   "airport": "MAD",
+   "direct_from_tpe": false,
+   "flight_hours": 17,
+   "airlines": "經伊斯坦堡/杜拜/杜哈等轉機",
+   "transport": "機場地鐵約 40 分鐘到市區",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Lessons from My First Marathon in Madrid",
+    "url": "https://www.ciee.org/go-abroad/work/teach-english-abroad/blog/lessons-my-first-marathon-madrid",
+    "source": "CIEE"
+   }
+  ],
+  "notes": "四月底；海拔約 650m 起伏大"
+ },
+ {
+  "id": "stockholm",
+  "name_zh": "斯德哥爾摩馬拉松",
+  "name_en": "adidas Stockholm Marathon",
+  "country": "瑞典",
+  "city": "斯德哥爾摩",
+  "region": "歐洲",
+  "lat": 59.35,
+  "lon": 18.08,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": "歐洲經典馬拉松系列（EMC）成員"
+  },
+  "next_date": "2027-05-29",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "12:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-06-03",
+   "2024-06-01",
+   "2025-05-31",
+   "2026-05-30"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.stockholmmarathon.se/",
+  "course": {
+   "elevation_gain_m": 150,
+   "elevation_range_m": 40,
+   "flat_score": 3.5,
+   "type": "城市多圈",
+   "desc": "終點 1912 奧運體育場，兩圈，中午起跑，Västerbron 橋坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "ARN",
+   "direct_from_tpe": false,
+   "flight_hours": 16,
+   "airlines": "經伊斯坦堡/阿姆斯特丹/法蘭克福等轉機",
+   "transport": "Arlanda Express 20 分鐘到市區",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "週六中午起跑，初夏可能偏熱"
+ },
+ {
+  "id": "warsaw",
+  "name_zh": "華沙馬拉松",
+  "name_en": "Warsaw Marathon",
+  "country": "波蘭",
+  "city": "華沙",
+  "region": "歐洲",
+  "lat": 52.24,
+  "lon": 21.01,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-09-26",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-09-24",
+   "2024-09-29",
+   "2025-09-28",
+   "2026-09-27"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.maratonwarszawski.com/",
+  "course": {
+   "elevation_gain_m": 60,
+   "elevation_range_m": 25,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "大致平坦的市區賽道",
+   "records": null
+  },
+  "travel": {
+   "airport": "WAW",
+   "direct_from_tpe": false,
+   "flight_hours": 16,
+   "airlines": "經伊斯坦堡/法蘭克福/維也納等轉機",
+   "transport": "機場火車約 25 分鐘到市區",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "九月底，與柏林同日"
+ },
+ {
+  "id": "venice",
+  "name_zh": "威尼斯馬拉松",
+  "name_en": "Venicemarathon",
+  "country": "義大利",
+  "city": "威尼斯",
+  "region": "歐洲",
+  "lat": 45.41,
+  "lon": 12.01,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-10-24",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-22",
+   "2024-10-27",
+   "2025-10-26",
+   "2026-10-25"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.venicemarathon.it/",
+  "course": {
+   "elevation_gain_m": 50,
+   "elevation_range_m": 20,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "Stra 沿布倫塔河別墅區跑向威尼斯，後段長堤與十餘座橋",
+   "records": null
+  },
+  "travel": {
+   "airport": "VCE",
+   "direct_from_tpe": false,
+   "flight_hours": 16,
+   "airlines": "經伊斯坦堡或羅馬/米蘭轉機（或直飛米蘭/羅馬後轉火車）",
+   "transport": "機場巴士約 20 分鐘到羅馬廣場",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "後段橋多、潟湖長堤易有風"
+ }
+]

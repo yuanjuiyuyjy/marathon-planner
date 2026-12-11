@@ -1,0 +1,235 @@
+[
+ {
+  "wa": "NanJing Pukou Marathon",
+  "id": "nanjing_pukou",
+  "name_zh": "南京浦口馬拉松",
+  "city": "南京",
+  "region": "中國",
+  "geo": "Nanjing"
+ },
+ {
+  "wa": "Bank of China Wuhan Marathon",
+  "id": "wuhan",
+  "name_zh": "武漢馬拉松",
+  "city": "武漢",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Shijiazhuang Marathon",
+  "id": "shijiazhuang",
+  "name_zh": "石家莊馬拉松",
+  "city": "石家莊",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Yancheng Marathon",
+  "id": "yancheng",
+  "name_zh": "鹽城馬拉松",
+  "city": "鹽城",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Huai'an Marathon",
+  "id": "huaian",
+  "name_zh": "淮安馬拉松",
+  "city": "淮安",
+  "region": "中國",
+  "geo": "Huai'an"
+ },
+ {
+  "wa": "Yangling Marathon",
+  "id": "yangling",
+  "name_zh": "楊凌馬拉松",
+  "city": "楊凌",
+  "region": "中國",
+  "geo": "Yangling"
+ },
+ {
+  "wa": "Haier Qingdao Marathon",
+  "id": "qingdao",
+  "name_zh": "青島馬拉松",
+  "city": "青島",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Miyun Marathon",
+  "id": "miyun",
+  "name_zh": "密雲馬拉松",
+  "city": "北京密雲",
+  "region": "中國",
+  "geo": "Miyun"
+ },
+ {
+  "wa": "The 36th Dalian Marathon",
+  "id": "dalian",
+  "name_zh": "大連國際馬拉松",
+  "city": "大連",
+  "region": "中國",
+  "geo": null,
+  "aims": "Dalian International Marathon"
+ },
+ {
+  "wa": "Jilin City Marathon",
+  "id": "jilin",
+  "name_zh": "吉林市馬拉松",
+  "city": "吉林",
+  "region": "中國",
+  "geo": "Jilin City"
+ },
+ {
+  "wa": "Guiyang Marathon",
+  "id": "guiyang",
+  "name_zh": "貴陽馬拉松",
+  "city": "貴陽",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Shenyang Marathon",
+  "id": "shenyang",
+  "name_zh": "瀋陽馬拉松",
+  "city": "瀋陽",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Harbin Marathon",
+  "id": "harbin",
+  "name_zh": "哈爾濱馬拉松",
+  "city": "哈爾濱",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Taiyuan Marathon",
+  "id": "taiyuan",
+  "name_zh": "太原馬拉松",
+  "city": "太原",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Xi'an Marathon",
+  "id": "xian",
+  "name_zh": "西安馬拉松",
+  "city": "西安",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Yellow River Estuary Dongying Marathon",
+  "id": "dongying",
+  "name_zh": "黃河口東營馬拉松",
+  "city": "東營",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Chengdu Marathon",
+  "id": "chengdu",
+  "name_zh": "成都馬拉松",
+  "city": "成都",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Yichang Marathon",
+  "id": "yichang",
+  "name_zh": "宜昌馬拉松",
+  "city": "宜昌",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Xichang Lake Qionghai Wetlands Marathon",
+  "id": "xichang",
+  "name_zh": "西昌邛海濕地馬拉松",
+  "city": "西昌",
+  "region": "中國",
+  "geo": "Xichang"
+ },
+ {
+  "wa": "Gaochun Marathon",
+  "id": "gaochun",
+  "name_zh": "高淳馬拉松",
+  "city": "南京高淳",
+  "region": "中國",
+  "geo": "Gaochun"
+ },
+ {
+  "wa": "Xinyu fairy lake marathon",
+  "id": "xinyu",
+  "name_zh": "新余仙女湖馬拉松",
+  "city": "新余",
+  "region": "中國",
+  "geo": "Xinyu"
+ },
+ {
+  "wa": "Guilin Marathon",
+  "id": "guilin",
+  "name_zh": "桂林馬拉松",
+  "city": "桂林",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Nanchang Marathon",
+  "id": "nanchang",
+  "name_zh": "南昌馬拉松",
+  "city": "南昌",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "China-Asean Marathon",
+  "id": "china_asean",
+  "name_zh": "中國—東盟馬拉松",
+  "city": "南寧",
+  "region": "中國",
+  "geo": "Nanning"
+ },
+ {
+  "wa": "Nanjing Marathon",
+  "id": "nanjing",
+  "name_zh": "南京馬拉松",
+  "city": "南京",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Guang'an Marathon",
+  "id": "guangan",
+  "name_zh": "廣安馬拉松",
+  "city": "廣安",
+  "region": "中國",
+  "geo": "Guang'an"
+ },
+ {
+  "wa": "SCO Kunming Marathon",
+  "id": "kunming",
+  "name_zh": "昆明馬拉松",
+  "city": "昆明",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Nanning Marathon",
+  "id": "nanning",
+  "name_zh": "南寧馬拉松",
+  "city": "南寧",
+  "region": "中國",
+  "geo": null
+ },
+ {
+  "wa": "Fuzhou Marathona",
+  "id": "fuzhou",
+  "name_zh": "福州馬拉松",
+  "city": "福州",
+  "region": "中國",
+  "geo": null
+ }
+]

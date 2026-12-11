@@ -1,0 +1,35 @@
+{
+ "jtbc_seoul": {
+  "wa": "none",
+  "aims": "none"
+ },
+ "yangmingshan": {
+  "aims": "none"
+ },
+ "seoul": {
+  "wa": "Seoul Marathon",
+  "aims": "Seoul Marathon"
+ },
+ "bangkok": {
+  "wa": "Amazing Thailand Marathon Bangkok - Official Bangkok Capital City Marathon",
+  "aims": "Bangkok Marathon"
+ },
+ "hcmc": {
+  "wa": "Techcombank Ho Chi Minh International Marathon - 5km"
+ },
+ "nagano": {
+  "aims": "Nagano Marathon"
+ },
+ "tainan_gudu": {
+  "aims": "Tainan Half Marathon"
+ },
+ "chimei_tainan": {
+  "aims": "Tainan International Marathon"
+ },
+ "taipei_starlight": {
+  "aims": "none"
+ },
+ "chongqing": {
+  "trust_aims_date": true
+ }
+}

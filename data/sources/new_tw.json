@@ -1,0 +1,26 @@
+[
+ {
+  "aims": "Hsinchu City Marathon",
+  "id": "hsinchu",
+  "name_zh": "新竹市馬拉松",
+  "city": "新竹",
+  "region": "台灣",
+  "geo": "Hsinchu",
+  "distances": [
+   "full",
+   "half"
+  ]
+ },
+ {
+  "aims": "Zengwen Reservoir Marathon",
+  "id": "zengwen",
+  "name_zh": "曾文水庫馬拉松",
+  "city": "臺南",
+  "region": "台灣",
+  "geo": "Danei",
+  "distances": [
+   "full",
+   "half"
+  ]
+ }
+]

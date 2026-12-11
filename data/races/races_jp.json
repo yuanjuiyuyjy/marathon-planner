@@ -1,0 +1,1684 @@
+[
+ {
+  "id": "tokyo",
+  "name_zh": "東京馬拉松",
+  "name_en": "Tokyo Marathon",
+  "country": "日本",
+  "city": "東京",
+  "region": "日本",
+  "lat": 35.69,
+  "lon": 139.69,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": true,
+   "other": "六大馬拉松；第 20 回紀念大會",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.marathon.tokyo/about/outline/"
+   }
+  },
+  "next_date": "2027-03-07",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:10",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-05",
+   "2024-03-03",
+   "2025-03-02",
+   "2026-03-01"
+  ],
+  "registration": {
+   "open": "2026-08（海外抽籤）",
+   "close": "2026-08-28（國內一般）",
+   "method": "抽籤",
+   "fee": "海外 US$230",
+   "note": "2027 屆已截止；海外可走官方合作旅行社套裝；定員 40,000"
+  },
+  "website": "https://www.marathon.tokyo/",
+  "course": {
+   "elevation_gain_m": 42,
+   "elevation_range_m": 40,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "都廳起跑、東京車站前終點，幾乎全平，佃大橋（30–35K）是最明顯爬坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "NRT/HND",
+   "direct_from_tpe": true,
+   "flight_hours": 3.5,
+   "airlines": "華航、長榮、星宇、虎航、樂桃等",
+   "transport": "機場→市區京成/利木津巴士約 1 小時；起跑新宿都廳",
+   "est_flight_twd": "8,000–15,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "東京馬拉松2.0",
+    "url": "https://vocus.cc/article/69fd9842fd8978000191f2f4",
+    "source": "方格子"
+   },
+   {
+    "title": "東京馬拉松朝聖指南：賽道分析、旅行規劃與訓練建議",
+    "url": "https://ctyeh.com/articles/797",
+    "source": "ctyeh.com"
+   },
+   {
+    "title": "借鏡東京馬拉松｜一場路跑賽事體驗城市文化",
+    "url": "https://smiletaiwan.cw.com.tw/article/9063",
+    "source": "Smile Taiwan"
+   },
+   {
+    "title": "東京馬拉松 2027：報到、住哪、交通管制與親友在哪看",
+    "url": "https://watabi.org/articles/tokyo-marathon-2027",
+    "source": "WaTabi"
+   }
+  ],
+  "notes": "三月初，後段易升溫；報到僅 3/4–3/6 本人持護照"
+ },
+ {
+  "id": "osaka",
+  "name_zh": "大阪馬拉松",
+  "name_en": "Osaka Marathon",
+  "country": "日本",
+  "city": "大阪",
+  "region": "日本",
+  "lat": 34.68,
+  "lon": 135.52,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "MGC 系列；WMM 年齡分組排名賽",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.osaka-marathon.com/"
+   }
+  },
+  "next_date": "2027-02-28",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:15",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-02-26",
+   "2024-02-25",
+   "2025-02-24",
+   "2026-02-22"
+  ],
+  "registration": {
+   "open": "2026-07-27",
+   "close": "2026-08-28",
+   "method": "抽籤",
+   "fee": "海外 US$145（另加手續費）",
+   "note": "海外抽籤未中可改慈善名額（至少約 US$630）；2027 屆已截止"
+  },
+  "website": "https://www.osaka-marathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "大阪府廳前起跑、大阪城公園終點，大致平坦，後段少數高架小坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "KIX",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、星宇、虎航、樂桃、國泰等",
+   "transport": "關西機場→難波南海電鐵約 40 分；起跑大阪府廳前（大阪城旁）",
+   "est_flight_twd": "7,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "大阪馬拉松 2027：INTEX 領物、住哪、封路與大阪城會合",
+    "url": "https://watabi.org/articles/osaka-marathon-2027",
+    "source": "WaTabi"
+   },
+   {
+    "title": "【大阪馬拉松2026】海外跑者體驗記",
+    "url": "https://www.fun-japan.jp/tw/articles/14526",
+    "source": "FUN! JAPAN"
+   },
+   {
+    "title": "01齊跑.Sandy 大阪馬拉松 紀錄我跑步初心的比賽",
+    "url": "https://www.hk01.com/跑步/329734/01齊跑-sandy-大阪馬拉松-一場紀錄我跑步初心的比賽",
+    "source": "香港01"
+   }
+  ],
+  "notes": "WA 等級依第三方報導為 Gold，官方僅稱 WA Label；二月底氣溫適中"
+ },
+ {
+  "id": "nagoya-w",
+  "name_zh": "名古屋女子馬拉松",
+  "name_en": "Nagoya Women's Marathon",
+  "country": "日本",
+  "city": "名古屋",
+  "region": "日本",
+  "lat": 35.19,
+  "lon": 136.95,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": false,
+   "other": "僅限女性；完賽禮（2027 為 Baccarat 水晶杯）",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://womens-marathon.nagoya/outline/general/"
+   }
+  },
+  "next_date": "2027-03-14",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:10",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-12",
+   "2024-03-10",
+   "2025-03-09",
+   "2026-03-08"
+  ],
+  "registration": {
+   "open": "2026-09（海外）",
+   "close": "2026-12-25",
+   "method": "先搶先贏",
+   "fee": "海外 ¥25,000＋手續費 ¥950",
+   "note": "海外名額 3,500，經 JTB AMARYS 系統；額滿即止"
+  },
+  "website": "https://womens-marathon.nagoya/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "名古屋巨蛋起終點，經名古屋城、市中心，大致平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "NGO",
+   "direct_from_tpe": true,
+   "flight_hours": 2.75,
+   "airlines": "華航、長榮、星宇、虎航等",
+   "transport": "中部機場→名古屋名鐵約 30 分；地鐵至ナゴヤドーム前矢田",
+   "est_flight_twd": "8,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "名古屋女子馬拉松 2027 怎麼報名？海外先搶不抽籤、完賽禮、領號碼布與住哪",
+    "url": "https://watabi.org/articles/nagoya-womens-marathon-2027",
+    "source": "WaTabi"
+   },
+   {
+    "title": "名古屋女子馬拉松初馬心得",
+    "url": "https://fitz.hk/?p=55844",
+    "source": "Fitz"
+   }
+  ],
+  "notes": "截至 2026-12-25 仍可報（額滿即止）；號碼布 3/12–13 本人領"
+ },
+ {
+  "id": "osaka-w",
+  "name_zh": "大阪國際女子馬拉松",
+  "name_en": "Osaka Women's Marathon",
+  "country": "日本",
+  "city": "大阪",
+  "region": "日本",
+  "lat": 34.61,
+  "lon": 135.52,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": false,
+   "other": "MGC 系列女子 G1；需資格成績（全馬 3:07 內等）",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.osaka-marathon.jp/rules_regulation/"
+   }
+  },
+  "next_date": "2027-01-31",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "12:15",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-01-29",
+   "2024-01-28",
+   "2025-01-26",
+   "2026-01-25"
+  ],
+  "registration": {
+   "open": null,
+   "close": "2026-12-08",
+   "method": "資格賽",
+   "fee": "未查到",
+   "note": "一般組需 2025/1/1 後公認紀錄全馬 3:07 內等；2027 屆已截止"
+  },
+  "website": "https://www.osaka-marathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "長居競技場起終點，市區路線大致平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "KIX",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、星宇、虎航、樂桃等",
+   "transport": "關西機場→天王寺 JR 約 50 分→地鐵長居",
+   "est_flight_twd": "7,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "【大阪国際女子マラソン2027】1/31号砲｜コース・放送・五輪選考",
+    "url": "https://tinpanblog.com/?p=87888",
+    "source": "tinpanblog"
+   }
+  ],
+  "notes": "菁英女子賽，一般跑者需資格成績；關門時間未查證"
+ },
+ {
+  "id": "kyoto",
+  "name_zh": "京都馬拉松",
+  "name_en": "Kyoto Marathon",
+  "country": "日本",
+  "city": "京都",
+  "region": "日本",
+  "lat": 35.03,
+  "lon": 135.72,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://kyoto-marathon.com/info/"
+   }
+  },
+  "next_date": "2027-02-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-02-19",
+   "2024-02-18",
+   "2025-02-16",
+   "2026-02-15"
+  ],
+  "registration": {
+   "open": "2026-07-16（國內）",
+   "close": "2026-09-30（海外）",
+   "method": "混合",
+   "fee": "海外 ¥35,000",
+   "note": "國內抽籤（2027 倍率 3.1 倍）；海外先搶先贏，已截止"
+  },
+  "website": "https://kyoto-marathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "城市單圈",
+   "desc": "西京極起跑、平安神宮終點，前半多起伏、北區有坡，經多處世界遺產",
+   "records": null
+  },
+  "travel": {
+   "airport": "KIX",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、星宇、虎航、樂桃等",
+   "transport": "關西機場→京都 JR Haruka 約 75 分；起跑西京極陸上競技場",
+   "est_flight_twd": "7,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "京都馬拉松 2027",
+    "url": "https://watabi.org/articles/kyoto-marathon-2027",
+    "source": "WaTabi"
+   },
+   {
+    "title": "京都馬拉松完賽記錄",
+    "url": "https://fitz.hk/?p=28500",
+    "source": "Fitz"
+   },
+   {
+    "title": "【樂齡學習】張千惠／耳順前的京都初馬夢",
+    "url": "https://udn.com/news/story/7272/9545928",
+    "source": "聯合新聞網"
+   }
+  ],
+  "notes": "二月京都清晨寒冷；報到僅 2/19–20 本人"
+ },
+ {
+  "id": "kobe",
+  "name_zh": "神戶馬拉松",
+  "name_en": "Kobe Marathon",
+  "country": "日本",
+  "city": "神戶",
+  "region": "日本",
+  "lat": 34.69,
+  "lon": 135.2,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": "MGC 系列；WMM 年齡分組排名賽",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://kobe-marathon.net/2026/race/essentials/"
+   }
+  },
+  "next_date": "2027-11-21",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-19",
+   "2024-11-17",
+   "2025-11-16",
+   "2026-11-15"
+  ],
+  "registration": {
+   "open": "約 2027 年 5–6 月",
+   "close": "約 2027 年 6 月",
+   "method": "抽籤",
+   "fee": null,
+   "note": "海外報名資訊每年於官方 global 頁公布"
+  },
+  "website": "https://kobe-marathon.net/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "折返",
+   "desc": "神戶市役所前起跑，西行至明石海峽大橋附近折返，終點港島；後段有高架橋坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "KIX",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、星宇、虎航、樂桃等",
+   "transport": "關西機場→三宮利木津巴士約 65 分",
+   "est_flight_twd": "7,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "初馬者看神戶馬拉松2018",
+    "url": "https://fitz.hk/sports/running/%e5%88%9d%e9%a6%ac%e8%80%85%e7%9c%8b%e7%a5%9e%e6%88%b6%e9%a6%ac%e6%8b%89%e6%9d%be2018",
+    "source": "Fitz"
+   }
+  ],
+  "notes": "2027 日期依往年「11 月第三個週日」推估；WA 等級未查到確切分級；cutoff 依記憶"
+ },
+ {
+  "id": "fukuoka",
+  "name_zh": "福岡馬拉松",
+  "name_en": "Fukuoka Marathon",
+  "country": "日本",
+  "city": "福岡",
+  "region": "日本",
+  "lat": 33.59,
+  "lon": 130.4,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": null,
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.f-marathon.jp/about"
+   }
+  },
+  "next_date": "2027-11-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-12",
+   "2024-11-10",
+   "2025-11-09",
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": "約 2027 年 4 月下旬",
+   "close": "約 2027 年 5 月下旬",
+   "method": "抽籤",
+   "fee": "¥16,000（2026 國內）",
+   "note": "2026 屆申請期 4/20–5/20，定員 13,000；海外前 500 名免抽籤（2026）"
+  },
+  "website": "https://www.f-marathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "點對點",
+   "desc": "天神起跑、沿海岸往西至糸島終點，後段有起伏",
+   "records": null
+  },
+  "travel": {
+   "airport": "FUK",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "華航、長榮、星宇、虎航等",
+   "transport": "福岡機場→天神地鐵約 11 分",
+   "est_flight_twd": "7,000–13,000（估計）"
+  },
+  "articles": [],
+  "notes": "市民賽（非福岡國際菁英賽）；2027 日期依往年 11 月第二個週日推估"
+ },
+ {
+  "id": "fukuoka-intl",
+  "name_zh": "福岡國際馬拉松",
+  "name_en": "Fukuoka International Marathon",
+  "country": "日本",
+  "city": "福岡",
+  "region": "日本",
+  "lat": 33.59,
+  "lon": 130.37,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "菁英男子賽，需資格成績；MGC 系列 2026 年未列入 WA Label 名單",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.jaaf.or.jp/competition/detail/2184/"
+   }
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-03",
+   "2024-12-01",
+   "2025-12-07",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "資格賽",
+   "fee": null,
+   "note": "需嚴格資格成績（約 2:27 內級別，依當年要項）"
+  },
+  "website": "https://www.fukuoka-international-marathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "折返",
+   "desc": "平和台陸上競技場起終點，市區＋海之中道折返，大致平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "FUK",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "華航、長榮、星宇、虎航等",
+   "transport": "福岡機場→天神地鐵約 11 分",
+   "est_flight_twd": "7,000–13,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "fukuoka hofu valencia and more weekend",
+    "url": "https://japanrunningnews.blogspot.com/2025/12/fukuoka-hofu-valencia-and-more-weekend.html",
+    "source": "Japan Running News"
+   }
+  ],
+  "notes": "2026 屆已停辦（日本陸連公告【中止】）；2027 日期調整中。菁英賽，需資格成績"
+ },
+ {
+  "id": "hokkaido",
+  "name_zh": "北海道馬拉松",
+  "name_en": "Hokkaido Marathon",
+  "country": "日本",
+  "city": "札幌",
+  "region": "日本",
+  "lat": 43.06,
+  "lon": 141.35,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": "日本唯一大型夏季全馬；MGC 系列 G2",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://hokkaido-marathon.com/overview/"
+   }
+  },
+  "next_date": "2027-08-29",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-08-27",
+   "2024-08-25",
+   "2025-08-31",
+   "2026-08-30"
+  ],
+  "registration": {
+   "open": "約 2027 年 3 月",
+   "close": "約 2027 年 4 月",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://hokkaido-marathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "大通公園起終點，新川通 13 公里長直線、北大校園，起伏不大",
+   "records": null
+  },
+  "travel": {
+   "airport": "CTS",
+   "direct_from_tpe": true,
+   "flight_hours": 3.5,
+   "airlines": "華航、長榮、星宇、虎航、樂桃等",
+   "transport": "新千歲機場→札幌 JR 快速約 40 分",
+   "est_flight_twd": "10,000–18,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "昨年は酷暑のサバイバル、今年は？完走率アップの北海道マラソン",
+    "url": "https://www.hokkaido-np.co.jp/article/1055679/",
+    "source": "北海道新聞"
+   }
+  ],
+  "notes": "八月下旬高溫（2025 年賽中最高 25.7℃），需防暑；2027 官方僅公告「8 月下旬」；WA 等級未確認分級；cutoff 依 2026 時程推算"
+ },
+ {
+  "id": "beppu",
+  "name_zh": "別府大分每日馬拉松",
+  "name_en": "Beppu-Oita Mainichi Marathon",
+  "country": "日本",
+  "city": "大分",
+  "region": "日本",
+  "lat": 33.24,
+  "lon": 131.61,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "需資格成績；MGC 系列",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.jaaf.or.jp/competition/detail/2087/"
+   }
+  },
+  "next_date": "2027-02-07",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-02-05",
+   "2024-02-04",
+   "2025-02-02",
+   "2026-02-01"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "資格賽",
+   "fee": null,
+   "note": "2027 要項未查到；歷年需公認全馬資格成績"
+  },
+  "website": "https://www.betsudai.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "折返",
+   "desc": "別府—大分海岸線折返，終點大分市陸上競技場，平坦但海風強",
+   "records": null
+  },
+  "travel": {
+   "airport": "OIT/FUK",
+   "direct_from_tpe": false,
+   "flight_hours": 2.0,
+   "airlines": "福岡直飛後轉 JR 特急約 2 小時；大分無台灣定期直航",
+   "transport": "福岡博多→大分 JR 特急音速號約 2 小時",
+   "est_flight_twd": "7,000–13,000（估計，飛福岡）"
+  },
+  "articles": [
+   {
+    "title": "beppu oita mainichi marathon top results",
+    "url": "https://japanrunningnews.blogspot.com/2026/02/beppu-oita-mainichi-marathon-top-results.html",
+    "source": "Japan Running News"
+   }
+  ],
+  "notes": "WA 名單有列但分級未確認（第三方稱 Elite）；日期來自 AIMS 行事曆；官網網址未於本次開啟驗證"
+ },
+ {
+  "id": "hofu",
+  "name_zh": "防府讀賣馬拉松",
+  "name_en": "Hofu Yomiuri Marathon",
+  "country": "日本",
+  "city": "防府",
+  "region": "日本",
+  "lat": 34.05,
+  "lon": 131.56,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "MGC 系列賽、日本代表選拔賽（菁英賽，需資格成績）",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.jaaf.or.jp/competition/detail/2075/"
+   }
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-03",
+   "2024-12-01",
+   "2025-12-07",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "資格賽",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://hofu-yomiuri.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "折返",
+   "desc": "防府市陸上競技場起終點，大致平坦、海風",
+   "records": null
+  },
+  "travel": {
+   "airport": "UBJ/FUK",
+   "direct_from_tpe": false,
+   "flight_hours": 2.0,
+   "airlines": "福岡直飛後轉新幹線至新山口",
+   "transport": "博多→新山口新幹線約 35 分，轉 JR 至防府",
+   "est_flight_twd": "7,000–13,000（估計，飛福岡）"
+  },
+  "articles": [
+   {
+    "title": "fukuoka hofu valencia and more weekend",
+    "url": "https://japanrunningnews.blogspot.com/2025/12/fukuoka-hofu-valencia-and-more-weekend.html",
+    "source": "Japan Running News"
+   }
+  ],
+  "notes": "日期依 12 月第一個週日推估；報名資格與官網未查證"
+ },
+ {
+  "id": "kumamoto",
+  "name_zh": "熊本城馬拉松",
+  "name_en": "Kumamoto Castle Marathon",
+  "country": "日本",
+  "city": "熊本",
+  "region": "日本",
+  "lat": 32.8,
+  "lon": 130.71,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": null,
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://kumamotojyo-marathon.jp/outline.php"
+   }
+  },
+  "next_date": "2027-02-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-02-19",
+   "2024-02-18",
+   "2025-02-16",
+   "2026-02-15"
+  ],
+  "registration": {
+   "open": "2026-07-28",
+   "close": "2026-09-24",
+   "method": "混合",
+   "fee": "國內 13,750 日圓（另加手續費）",
+   "note": "國內抽籤（約 23,390 人搶 13,000）；海外 300 名先搶先贏，已截止"
+  },
+  "website": "https://kumamotojyo-marathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "城市單圈",
+   "desc": "通町筋起跑，多次跨白川，最後 2 公里上坡進熊本城二之丸",
+   "records": null
+  },
+  "travel": {
+   "airport": "KMJ",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "華航、虎航等",
+   "transport": "熊本機場→市區巴士約 50 分",
+   "est_flight_twd": "8,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "熊本城馬拉松 2027",
+    "url": "https://watabi.org/articles/kumamoto-castle-marathon-2027",
+    "source": "WaTabi"
+   }
+  ],
+  "notes": "終點前上坡；報到 2/19–20 臉部辨識本人"
+ },
+ {
+  "id": "shizuoka",
+  "name_zh": "靜岡馬拉松",
+  "name_en": "Shizuoka Marathon",
+  "country": "日本",
+  "city": "靜岡",
+  "region": "日本",
+  "lat": 34.98,
+  "lon": 138.38,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": "世界陸連認證路線（WA 丈量，非 WA Label）",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.shizuoka-marathon.com/2027/info"
+   }
+  },
+  "next_date": "2027-03-14",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "08:20",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2026-03-08"
+  ],
+  "registration": {
+   "open": "2026-10-01",
+   "close": "2026-10-02（額滿）",
+   "method": "先搶先贏",
+   "fee": "國內 16,000 日圓／海外 23,000 日圓",
+   "note": "國內一天額滿；海外經 RunJapan，已截止"
+  },
+  "website": "https://www.shizuoka-marathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "靜岡市役所起跑、沿海岸國道 150 號至 JR 清水站，起伏小，晴天可望富士山",
+   "records": null
+  },
+  "travel": {
+   "airport": "FSZ/NRT",
+   "direct_from_tpe": true,
+   "flight_hours": 3.0,
+   "airlines": "華航等（靜岡機場）；或飛東京轉新幹線",
+   "transport": "靜岡機場→靜岡站巴士約 50 分",
+   "est_flight_twd": "8,000–15,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "靜岡馬拉松 2027：全馬已額滿，還剩哪些路？",
+    "url": "https://watabi.org/articles/shizuoka-marathon-2027",
+    "source": "WaTabi"
+   }
+  ],
+  "notes": "past_dates 僅確認 2026；官網網址未於本次開啟驗證"
+ },
+ {
+  "id": "kanazawa",
+  "name_zh": "金澤馬拉松",
+  "name_en": "Kanazawa Marathon",
+  "country": "日本",
+  "city": "金澤",
+  "region": "日本",
+  "lat": 36.56,
+  "lon": 136.66,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "日本陸連、World Athletics 及 AIMS 公認路線（2026 屆要項）",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.kanazawa-marathon.jp/outline/index.html"
+   }
+  },
+  "next_date": "2027-10-24",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-29",
+   "2024-10-27",
+   "2025-10-26",
+   "2026-10-25"
+  ],
+  "registration": {
+   "open": "約 2027 年 4 月",
+   "close": "約 2027 年 5 月",
+   "method": "抽籤",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.kanazawa-marathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市單圈",
+   "desc": "しいのき迎賓館前起跑、西部綠地公園終點，市區大致平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "KMQ",
+   "direct_from_tpe": true,
+   "flight_hours": 3.0,
+   "airlines": "長榮（小松）",
+   "transport": "小松機場→金澤站巴士約 40 分",
+   "est_flight_twd": "8,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "金澤馬拉松香港跑者遊記",
+    "url": "https://fitz.hk/?p=45627",
+    "source": "Fitz"
+   }
+  ],
+  "notes": "日期依 10 月第四個週日推估；2025 年雨天"
+ },
+ {
+  "id": "nagano",
+  "name_zh": "長野馬拉松",
+  "name_en": "Nagano Olympic Commemorative Marathon",
+  "country": "日本",
+  "city": "長野",
+  "region": "日本",
+  "lat": 36.68,
+  "lon": 138.2,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.naganomarathon.gr.jp/"
+   }
+  },
+  "next_date": "2027-04-18",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "08:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "5h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-04-16",
+   "2024-04-21",
+   "2025-04-20",
+   "2026-04-19"
+  ],
+  "registration": {
+   "open": "2026-09-12（海外）",
+   "close": "2026-11-29（海外）",
+   "method": "先搶先贏",
+   "fee": "¥14,300",
+   "note": "國內 10/9 額滿；海外經 JTB 系統，已截止"
+  },
+  "website": "https://www.naganomarathon.gr.jp/",
+  "course": {
+   "elevation_gain_m": 43,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "長野運動公園至長野奧運體育場，善光寺附近最高點，30K 後小起伏、千曲川堤防有風",
+   "records": null
+  },
+  "travel": {
+   "airport": "NRT/HND",
+   "direct_from_tpe": true,
+   "flight_hours": 3.5,
+   "airlines": "飛東京後轉北陸新幹線（約 1.5 小時）",
+   "transport": "東京→長野新幹線約 80–100 分",
+   "est_flight_twd": "8,000–15,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "長野馬拉松 2027",
+    "url": "https://watabi.org/articles/nagano-marathon-2027",
+    "source": "WaTabi"
+   },
+   {
+    "title": "Full Marathon No. 41: Nagano Marathon",
+    "url": "https://vincentkhor.blogspot.com/2026/05/full-marathon-no-41-nagano-marathon.html",
+    "source": "Vincent Khor blog"
+   }
+  ],
+  "notes": "關門僅 5 小時；櫻花季住宿難訂"
+ },
+ {
+  "id": "toyama",
+  "name_zh": "富山馬拉松",
+  "name_en": "Toyama Marathon",
+  "country": "日本",
+  "city": "高岡／富山",
+  "region": "日本",
+  "lat": 36.75,
+  "lon": 137.02,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": null,
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.toyamamarathon.com/about/"
+   }
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-29",
+   "2024-11-03",
+   "2025-11-02",
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": "約 2027 年 4 月",
+   "close": "約 2027 年 5 月",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "官方表示報名約 4 月開始"
+  },
+  "website": "https://www.toyamamarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "點對點",
+   "desc": "高岡市役所起跑至富岩運河環水公園，19.6–22.5K 跑新湊大橋（斜張橋），後段田園直線",
+   "records": null
+  },
+  "travel": {
+   "airport": "TOY",
+   "direct_from_tpe": true,
+   "flight_hours": 3.0,
+   "airlines": "華航（富山）",
+   "transport": "富山機場→富山站巴士約 25 分；起跑高岡",
+   "est_flight_twd": "8,000–14,000（估計）"
+  },
+  "articles": [],
+  "notes": "2027 日期依 11 月第一個週日推估；惡劣天候改備用路線；2023–2025 往年日期依記憶"
+ },
+ {
+  "id": "okayama",
+  "name_zh": "岡山馬拉松",
+  "name_en": "Okayama Marathon",
+  "country": "日本",
+  "city": "岡山",
+  "region": "日本",
+  "lat": 34.68,
+  "lon": 133.91,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": null,
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.okayamamarathon.jp/"
+   }
+  },
+  "next_date": "2027-11-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:45",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-12",
+   "2024-11-10",
+   "2025-11-09",
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "抽籤",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.okayamamarathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市單圈",
+   "desc": "岡山縣綜合運動公園起終點，經岡山城、後樂園，岡南大橋有上坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "OKJ",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "虎航（岡山）",
+   "transport": "岡山機場→岡山站巴士約 30 分",
+   "est_flight_twd": "7,000–13,000（估計）"
+  },
+  "articles": [],
+  "notes": "日期依 11 月第二個週日推估"
+ },
+ {
+  "id": "nara",
+  "name_zh": "奈良馬拉松",
+  "name_en": "Nara Marathon",
+  "country": "日本",
+  "city": "奈良",
+  "region": "日本",
+  "lat": 34.69,
+  "lon": 135.83,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.nara-marathon.jp/guidelines.html"
+   }
+  },
+  "next_date": "2026-12-13",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-10",
+   "2024-12-08",
+   "2025-12-14"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "抽籤",
+   "fee": null,
+   "note": "2026 屆即將舉行，報名已結束"
+  },
+  "website": "https://www.nara-marathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 2,
+   "type": "折返",
+   "desc": "鴻池陸上競技場起終點，天理方向折返，起伏多（手錶記錄爬升約 510m）",
+   "records": null
+  },
+  "travel": {
+   "airport": "KIX",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、星宇、虎航、樂桃等",
+   "transport": "關西機場→奈良利木津巴士約 90 分",
+   "est_flight_twd": "7,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "奈良馬拉松完賽（首馬）",
+    "url": "https://blog.udn.com/rong3827/4714042",
+    "source": "udn 部落格"
+   },
+   {
+    "title": "ちょっと奈良マラソンへ",
+    "url": "https://yamap.com/activities/36465800/article",
+    "source": "YAMAP"
+   }
+  ],
+  "notes": "賽道起伏大，不適合 PB；起跑時間來自第三方網站"
+ },
+ {
+  "id": "naha",
+  "name_zh": "那霸馬拉松",
+  "name_en": "NAHA Marathon",
+  "country": "日本",
+  "city": "那霸",
+  "region": "日本",
+  "lat": 26.2,
+  "lon": 127.67,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": "台灣跑者最熱門日本賽之一",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.naha-marathon.jp/info"
+   }
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h15m",
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-03",
+   "2024-12-01",
+   "2025-12-07",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": "約 2027 年 7 月 1 日",
+   "close": "約 2027 年 7 月 31 日",
+   "method": "先搶先贏",
+   "fee": "¥11,000（2026）",
+   "note": "2026 屆定員 30,000"
+  },
+  "website": "https://www.naha-marathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 2.5,
+   "type": "城市單圈",
+   "desc": "奧武山公園起終點，5–25K 上坡集中、南部繞行，氣溫高",
+   "records": null
+  },
+  "travel": {
+   "airport": "OKA",
+   "direct_from_tpe": true,
+   "flight_hours": 1.5,
+   "airlines": "華航、長榮、星宇、虎航、樂桃等",
+   "transport": "那霸機場→奧武山單軌電車約 10 分",
+   "est_flight_twd": "5,000–10,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "那霸馬拉松心得（PTT Road_Running）",
+    "url": "https://www.ptt.cc/bbs/Road_Running/M.1765211858.A.77D.html",
+    "source": "PTT"
+   },
+   {
+    "title": "最直接了解沖繩文化的方法 跑那霸馬拉松",
+    "url": "https://www.hk01.com/article/58182/最直接了解沖繩文化的方法-跑那霸馬拉松-加藤嘉一-香港01-博評",
+    "source": "香港01"
+   }
+  ],
+  "notes": "12 月仍熱且坡多；沿途台灣攤位補給；日期依 12 月第一個週日推估"
+ },
+ {
+  "id": "ibusuki",
+  "name_zh": "指宿菜之花馬拉松",
+  "name_en": "Ibusuki Nanohana Marathon",
+  "country": "日本",
+  "city": "指宿",
+  "region": "日本",
+  "lat": 31.24,
+  "lon": 130.64,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": "美食補給、限時 8 小時",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://ibusuki-nanohana.com/essentials/"
+   }
+  },
+  "next_date": "2027-01-10",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "8h",
+   "half": null
+  },
+  "past_dates": [
+   "2024-01-14",
+   "2025-01-12",
+   "2026-01-11"
+  ],
+  "registration": {
+   "open": "約 2026 年 8 月",
+   "close": "約 2026 年 10 月中",
+   "method": "先搶先贏",
+   "fee": "11,000 日圓",
+   "note": "2027 屆報名應已截止"
+  },
+  "website": "https://ibusuki-nanohana.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 2,
+   "type": "城市單圈",
+   "desc": "繞池田湖、望開聞岳，起伏明顯",
+   "records": null
+  },
+  "travel": {
+   "airport": "KOJ",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "華航、長榮（鹿兒島）",
+   "transport": "鹿兒島中央→指宿 JR 約 1 小時",
+   "est_flight_twd": "8,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "Twice the Time, Twice the Joy: Memories of the Ibusuki Nanohana Marathon",
+    "url": "https://www.thesfmarathon.com/blog/2026/04/05/memories-of-the-ibusuki-nanohana-marathon/",
+    "source": "SF Marathon Blog"
+   }
+  ],
+  "notes": "日期與起跑時間來自第三方，待官方確認；官網未查證"
+ },
+ {
+  "id": "shonan",
+  "name_zh": "湘南國際馬拉松",
+  "name_en": "Shonan International Marathon",
+  "country": "日本",
+  "city": "大磯",
+  "region": "日本",
+  "lat": 35.31,
+  "lon": 139.32,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": "自備水杯環保賽 自 2015 年起為日本陸連非公認路線（成績不列公認紀錄）",
+   "national": null
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h30m",
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-03",
+   "2024-12-01",
+   "2025-12-07",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": "約 2027 年 4 月",
+   "close": "額滿即止",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "國內約 20 天額滿；有國外在住者枠"
+  },
+  "website": "https://shonan-kokusai.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "折返",
+   "desc": "大磯王子飯店起終點，沿相模灣海岸至江之島附近折返，幾乎平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "HND",
+   "direct_from_tpe": true,
+   "flight_hours": 3.5,
+   "airlines": "華航、長榮、星宇、虎航等",
+   "transport": "羽田→大磯 JR 約 1.5 小時",
+   "est_flight_twd": "8,000–15,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "【湘南国際マラソン】悲願のサブ5&自己新記録更新",
+    "url": "https://yamap.com/activities/44848288/article",
+    "source": "YAMAP"
+   }
+  ],
+  "notes": "需自備水杯；日期依 12 月第一個週日推估；官網網址未於本次開啟驗證"
+ },
+ {
+  "id": "kagoshima",
+  "name_zh": "鹿兒島馬拉松",
+  "name_en": "Kagoshima Marathon",
+  "country": "日本",
+  "city": "鹿兒島",
+  "region": "日本",
+  "lat": 31.59,
+  "lon": 130.56,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": "西鄉隆盛紀念大會",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://www.kagoshima-marathon.jp/about/"
+   }
+  },
+  "next_date": "2027-03-07",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "08:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2024-03-03",
+   "2025-03-02",
+   "2026-03-01"
+  ],
+  "registration": {
+   "open": "2026-08-07",
+   "close": "2026-10-31",
+   "method": "先搶先贏",
+   "fee": "海外 ¥20,000",
+   "note": "海外經 RunJapan，已截止；號碼布僅 3/6 領"
+  },
+  "website": "https://www.kagoshima-marathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": 30,
+   "flat_score": 4.5,
+   "type": "折返",
+   "desc": "海豚港舊址起跑、沿錦江灣至姶良重富折返、市役所終點，平坦可望櫻島",
+   "records": null
+  },
+  "travel": {
+   "airport": "KOJ",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "華航、長榮（鹿兒島）",
+   "transport": "鹿兒島機場→天文館巴士約 50 分",
+   "est_flight_twd": "8,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "鹿兒島馬拉松 2027",
+    "url": "https://watabi.org/articles/kagoshima-marathon-2027",
+    "source": "WaTabi"
+   }
+  ],
+  "notes": "官網網址未於本次開啟驗證；高低差僅約 30m"
+ },
+ {
+  "id": "kitakyushu",
+  "name_zh": "北九州馬拉松",
+  "name_en": "Kitakyushu Marathon",
+  "country": "日本",
+  "city": "北九州",
+  "region": "日本",
+  "lat": 33.88,
+  "lon": 130.88,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "日本陸連及 AIMS 公認路線",
+   "national": {
+    "org": "JAAF",
+    "name": "日本陸連公認",
+    "src": "https://kitakyushu-marathon.jp/about/"
+   }
+  },
+  "next_date": "2027-02-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "5h40m",
+   "half": null
+  },
+  "past_dates": [
+   "2024-02-18",
+   "2025-02-16",
+   "2026-02-15"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "抽籤",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://kitakyushu-marathon.jp/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "點對點",
+   "desc": "小倉城一帶市區，經門司、八幡，後段有橋樑起伏",
+   "records": null
+  },
+  "travel": {
+   "airport": "FUK/KKJ",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "飛福岡後轉新幹線（約 15 分至小倉）",
+   "transport": "博多→小倉新幹線約 15 分",
+   "est_flight_twd": "7,000–13,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "北九州馬拉松 2027",
+    "url": "https://watabi.org/articles/kitakyushu-marathon-2027",
+    "source": "WaTabi"
+   }
+  ],
+  "notes": "日期來自 AIMS 行事曆；賽道描述與報名資訊未完整查證"
+ }
+]

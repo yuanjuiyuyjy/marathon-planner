@@ -1,0 +1,2389 @@
+[
+ {
+  "name": "40. OPTIMA Dreikönigslauf in Schwäbisch Hall",
+  "venue": "Schwäbisch Hall (GER)",
+  "country": "GER",
+  "date": "2026-01-06",
+  "level": "Label"
+ },
+ {
+  "name": "10K Valencia Ibercaja by Kiprun",
+  "venue": "Valencia (ESP)",
+  "country": "ESP",
+  "date": "2026-01-11",
+  "level": "Label"
+ },
+ {
+  "name": "Aramco Houston Half Marathon",
+  "venue": "Houston, TX (USA)",
+  "country": "USA",
+  "date": "2026-01-11",
+  "level": "Gold"
+ },
+ {
+  "name": "C&D Xiamen Marathon",
+  "venue": "Xiamen (CHN)",
+  "country": "CHN",
+  "date": "2026-01-11",
+  "level": "Platinum"
+ },
+ {
+  "name": "Chevron Houston Marathon",
+  "venue": "Houston, TX (USA)",
+  "country": "USA",
+  "date": "2026-01-11",
+  "level": "Gold"
+ },
+ {
+  "name": "Doha Marathon by Ooredoo",
+  "venue": "Doha (QAT)",
+  "country": "QAT",
+  "date": "2026-01-16",
+  "level": "Gold"
+ },
+ {
+  "name": "34ª Mitja Marató Internacional Vila de Santa Pola",
+  "venue": "Santa Pola (ESP)",
+  "country": "ESP",
+  "date": "2026-01-18",
+  "level": "Label"
+ },
+ {
+  "name": "Chang'an Automobile Chongqing Marathon",
+  "venue": "Chongqing (CHN)",
+  "country": "CHN",
+  "date": "2026-01-18",
+  "level": "Gold"
+ },
+ {
+  "name": "Standard Chartered Hong Kong Marathon",
+  "venue": "Hong Kong (HKG)",
+  "country": "HKG",
+  "date": "2026-01-18",
+  "level": "Gold"
+ },
+ {
+  "name": "Tata Mumbai Marathon",
+  "venue": "Mumbai (IND)",
+  "country": "IND",
+  "date": "2026-01-18",
+  "level": "Gold"
+ },
+ {
+  "name": "Semi Marathon International de Djibouti Telecom",
+  "venue": "Djibouti (DJI)",
+  "country": "DJI",
+  "date": "2026-01-23",
+  "level": "Label"
+ },
+ {
+  "name": "Buriram Marathon Presented by Chang Mineral",
+  "venue": "Buri Ram (THA)",
+  "country": "THA",
+  "date": "2026-01-24",
+  "level": "Label"
+ },
+ {
+  "name": "AXA Raheny 5",
+  "venue": "Dublin (IRL)",
+  "country": "IRL",
+  "date": "2026-01-25",
+  "level": "Label"
+ },
+ {
+  "name": "Marrakesh International Marathon",
+  "venue": "Marrakech (MAR)",
+  "country": "MAR",
+  "date": "2026-01-25",
+  "level": "Label"
+ },
+ {
+  "name": "Medio Maraton Sevilla",
+  "venue": "Sevilla (ESP)",
+  "country": "ESP",
+  "date": "2026-01-25",
+  "level": "Label"
+ },
+ {
+  "name": "Osaka Women's Marathon",
+  "venue": "Osaka (JPN)",
+  "country": "JPN",
+  "date": "2026-01-25",
+  "level": "Platinum"
+ },
+ {
+  "name": "Riyadh Half Marathon",
+  "venue": "Riyadh (KSA)",
+  "country": "KSA",
+  "date": "2026-01-31",
+  "level": "Elite"
+ },
+ {
+  "name": "Riyadh Marathon",
+  "venue": "Riyadh (KSA)",
+  "country": "KSA",
+  "date": "2026-01-31",
+  "level": "Elite"
+ },
+ {
+  "name": "74th Beppu-Oita Mainichi Marathon",
+  "venue": "Oita (JPN)",
+  "country": "JPN",
+  "date": "2026-02-01",
+  "level": "Elite"
+ },
+ {
+  "name": "78th Kagawa Marugame International Half Marathon",
+  "venue": "Marugame (JPN)",
+  "country": "JPN",
+  "date": "2026-02-01",
+  "level": "Elite"
+ },
+ {
+  "name": "Dubai Marathon",
+  "venue": "Dubai (UAE)",
+  "country": "UAE",
+  "date": "2026-02-01",
+  "level": "Label"
+ },
+ {
+  "name": "Meia Maratona de Cascais",
+  "venue": "Cascais (POR)",
+  "country": "POR",
+  "date": "2026-02-01",
+  "level": "Label"
+ },
+ {
+  "name": "TotalEnergies 10k Murcia Costa Cálida",
+  "venue": "Murcia (ESP)",
+  "country": "ESP",
+  "date": "2026-02-01",
+  "level": "Label"
+ },
+ {
+  "name": "TotalEnergies Maratón Murcia Costa Cálida",
+  "venue": "Murcia (ESP)",
+  "country": "ESP",
+  "date": "2026-02-01",
+  "level": "Label"
+ },
+ {
+  "name": "TotalEnergies Media Maratón Murcia Costa Cálida",
+  "venue": "Murcia (ESP)",
+  "country": "ESP",
+  "date": "2026-02-01",
+  "level": "Label"
+ },
+ {
+  "name": "10K Gimnastica de Ulla",
+  "venue": "San Sebastián (ESP)",
+  "country": "ESP",
+  "date": "2026-02-08",
+  "level": "Label"
+ },
+ {
+  "name": "Burj2Burj Half Marathon",
+  "venue": "Dubai (UAE)",
+  "country": "UAE",
+  "date": "2026-02-08",
+  "level": "Gold"
+ },
+ {
+  "name": "5K Breakfast Run Zurich Maratón Sevilla",
+  "venue": "Sevilla (ESP)",
+  "country": "ESP",
+  "date": "2026-02-14",
+  "level": "Label"
+ },
+ {
+  "name": "Access Bank Lagos City Marathon",
+  "venue": "Lagos (NGR)",
+  "country": "NGR",
+  "date": "2026-02-14",
+  "level": "Gold"
+ },
+ {
+  "name": "Ras Al Khaimah Half Marathon",
+  "venue": "Ras Al Khaimah (UAE)",
+  "country": "UAE",
+  "date": "2026-02-14",
+  "level": "Gold"
+ },
+ {
+  "name": "Hyundai Mitja Marató de Barcelona by Brooks",
+  "venue": "Barcelona (ESP)",
+  "country": "ESP",
+  "date": "2026-02-15",
+  "level": "Gold"
+ },
+ {
+  "name": "Scenic Half Marathon Pranburi",
+  "venue": "Prachuap Khiri Khan (THA)",
+  "country": "THA",
+  "date": "2026-02-15",
+  "level": "Label"
+ },
+ {
+  "name": "Semi Marathon International",
+  "venue": "Tamesna (MAR)",
+  "country": "MAR",
+  "date": "2026-02-15",
+  "level": "Label"
+ },
+ {
+  "name": "Zurich Maratón Sevilla",
+  "venue": "Sevilla (ESP)",
+  "country": "ESP",
+  "date": "2026-02-15",
+  "level": "Elite"
+ },
+ {
+  "name": "10K Facsa Castellón",
+  "venue": "Castellón (ESP)",
+  "country": "ESP",
+  "date": "2026-02-22",
+  "level": "Label"
+ },
+ {
+  "name": "Coelmo Napoli City Half Marathon",
+  "venue": "Napoli (ITA)",
+  "country": "ITA",
+  "date": "2026-02-22",
+  "level": "Label"
+ },
+ {
+  "name": "Cognizant New Delhi Marathon",
+  "venue": "New Delhi (IND)",
+  "country": "IND",
+  "date": "2026-02-22",
+  "level": "Label"
+ },
+ {
+  "name": "Daegu Marathon",
+  "venue": "Daegu (KOR)",
+  "country": "KOR",
+  "date": "2026-02-22",
+  "level": "Gold"
+ },
+ {
+  "name": "Maratón BP Castellón",
+  "venue": "Castellón (ESP)",
+  "country": "ESP",
+  "date": "2026-02-22",
+  "level": "Label"
+ },
+ {
+  "name": "Osaka Marathon",
+  "venue": "Osaka (JPN)",
+  "country": "JPN",
+  "date": "2026-02-22",
+  "level": "Gold"
+ },
+ {
+  "name": "XL Medio Maratón Internacional Guadalajara Electrolit",
+  "venue": "Guadalajara (MEX)",
+  "country": "MEX",
+  "date": "2026-02-22",
+  "level": "Platinum"
+ },
+ {
+  "name": "Tel Aviv Bank Leumi Marathon",
+  "venue": "Tel Aviv (ISR)",
+  "country": "ISR",
+  "date": "2026-02-27",
+  "level": "Label"
+ },
+ {
+  "name": "Eurospin RomaOstia Half Marathon",
+  "venue": "Roma (ITA)",
+  "country": "ITA",
+  "date": "2026-03-01",
+  "level": "Label"
+ },
+ {
+  "name": "Publix Atlanta Half Marathon",
+  "venue": "Home Depot Backyard, Atlanta, GA (USA)",
+  "country": "USA",
+  "date": "2026-03-01",
+  "level": "Label"
+ },
+ {
+  "name": "Tokyo Marathon",
+  "venue": "Tokyo (JPN)",
+  "country": "JPN",
+  "date": "2026-03-01",
+  "level": "Platinum"
+ },
+ {
+  "name": "XVIII Medio Maraton a Coruña 21",
+  "venue": "La Coruña (ESP)",
+  "country": "ESP",
+  "date": "2026-03-01",
+  "level": "Label"
+ },
+ {
+  "name": "EDP Lisbon Half Marathon",
+  "venue": "Lisboa (POR)",
+  "country": "POR",
+  "date": "2026-03-08",
+  "level": "Elite"
+ },
+ {
+  "name": "HOKA Semi de Paris",
+  "venue": "Paris (FRA)",
+  "country": "FRA",
+  "date": "2026-03-08",
+  "level": "Label"
+ },
+ {
+  "name": "Nagoya Women's Marathon",
+  "venue": "Nagoya (JPN)",
+  "country": "JPN",
+  "date": "2026-03-08",
+  "level": "Platinum"
+ },
+ {
+  "name": "NanJing Pukou Marathon",
+  "venue": "Pukou, Nanjing (CHN)",
+  "country": "CHN",
+  "date": "2026-03-08",
+  "level": "Label"
+ },
+ {
+  "name": "Recordowa Dziesiatka",
+  "venue": "Tor regatowy Malta, Poznan (POL)",
+  "country": "POL",
+  "date": "2026-03-08",
+  "level": "Label"
+ },
+ {
+  "name": "Meishan Renshou Half Marathon",
+  "venue": "Meishan (CHN)",
+  "country": "CHN",
+  "date": "2026-03-15",
+  "level": "Platinum"
+ },
+ {
+  "name": "New Taipei City Wan Jin Shi Marathon",
+  "venue": "New Taipei City (TPE)",
+  "country": "TPE",
+  "date": "2026-03-15",
+  "level": "Gold"
+ },
+ {
+  "name": "Sands China Macao International 10K",
+  "venue": "Macao (MAC)",
+  "country": "MAC",
+  "date": "2026-03-15",
+  "level": "Label"
+ },
+ {
+  "name": "Seoul Marathon",
+  "venue": "Seoul (KOR)",
+  "country": "KOR",
+  "date": "2026-03-15",
+  "level": "Platinum"
+ },
+ {
+  "name": "Shanghai Half Marathon",
+  "venue": "Shanghai (CHN)",
+  "country": "CHN",
+  "date": "2026-03-15",
+  "level": "Gold"
+ },
+ {
+  "name": "TotalEnergies Medio Maratón de Málaga",
+  "venue": "Málaga (ESP)",
+  "country": "ESP",
+  "date": "2026-03-15",
+  "level": "Label"
+ },
+ {
+  "name": "United Airlines NYC Half",
+  "venue": "New York, NY (USA)",
+  "country": "USA",
+  "date": "2026-03-15",
+  "level": "Label"
+ },
+ {
+  "name": "Zurich Marató de Barcelona",
+  "venue": "Barcelona (ESP)",
+  "country": "ESP",
+  "date": "2026-03-15",
+  "level": "Elite"
+ },
+ {
+  "name": "33 Azkoitia-Azpeitia international Half marathon, Diego Garcia Memorial",
+  "venue": "Azpeitia (ESP)",
+  "country": "ESP",
+  "date": "2026-03-21",
+  "level": "Label"
+ },
+ {
+  "name": "20th Warsaw Half Marathon",
+  "venue": "Warszawa (POL)",
+  "country": "POL",
+  "date": "2026-03-22",
+  "level": "Elite"
+ },
+ {
+  "name": "Acea Run Rome The Marathon",
+  "venue": "Roma (ITA)",
+  "country": "ITA",
+  "date": "2026-03-22",
+  "level": "Elite"
+ },
+ {
+  "name": "Bank of China Wuhan Marathon",
+  "venue": "Wuhan (CHN)",
+  "country": "CHN",
+  "date": "2026-03-22",
+  "level": "Elite"
+ },
+ {
+  "name": "Maratón Cúcuta Metropolitana",
+  "venue": "San José de Cúcuta (COL)",
+  "country": "COL",
+  "date": "2026-03-22",
+  "level": "Label"
+ },
+ {
+  "name": "Movistar Madrid Medio Maratón",
+  "venue": "Madrid (ESP)",
+  "country": "ESP",
+  "date": "2026-03-22",
+  "level": "Label"
+ },
+ {
+  "name": "Wuxi Marathon",
+  "venue": "Wuxi (CHN)",
+  "country": "CHN",
+  "date": "2026-03-22",
+  "level": "Gold"
+ },
+ {
+  "name": "Generali Prague Half Marathon",
+  "venue": "Praha (CZE)",
+  "country": "CZE",
+  "date": "2026-03-28",
+  "level": "Elite"
+ },
+ {
+  "name": "Generali Berliner Halbmarathon",
+  "venue": "Berlin (GER)",
+  "country": "GER",
+  "date": "2026-03-29",
+  "level": "Elite"
+ },
+ {
+  "name": "Shijiazhuang Marathon",
+  "venue": "Shijiazhuang (CHN)",
+  "country": "CHN",
+  "date": "2026-03-29",
+  "level": "Label"
+ },
+ {
+  "name": "Yancheng Marathon",
+  "venue": "Yancheng (CHN)",
+  "country": "CHN",
+  "date": "2026-03-29",
+  "level": "Label"
+ },
+ {
+  "name": "Yangzhou Half Marathon",
+  "venue": "Yangzhou (CHN)",
+  "country": "CHN",
+  "date": "2026-03-29",
+  "level": "Platinum"
+ },
+ {
+  "name": "Gunsan Saemangeum Marathon",
+  "venue": "Gunsan (KOR)",
+  "country": "KOR",
+  "date": "2026-04-05",
+  "level": "Label"
+ },
+ {
+  "name": "Tashkent Marathon",
+  "venue": "Tashkent (UZB)",
+  "country": "UZB",
+  "date": "2026-04-05",
+  "level": "Label"
+ },
+ {
+  "name": "30ª Maratona Internacional de Sao Paulo",
+  "venue": "São Paulo (BRA)",
+  "country": "BRA",
+  "date": "2026-04-12",
+  "level": "Label"
+ },
+ {
+  "name": "Beijing Half Marathon",
+  "venue": "Beijing (CHN)",
+  "country": "CHN",
+  "date": "2026-04-12",
+  "level": "Label"
+ },
+ {
+  "name": "ČSOB Bratislava Marathon",
+  "venue": "Bratislava (SVK)",
+  "country": "SVK",
+  "date": "2026-04-12",
+  "level": "Label"
+ },
+ {
+  "name": "DOZ Maraton Łódź",
+  "venue": "Łódź (POL)",
+  "country": "POL",
+  "date": "2026-04-12",
+  "level": "Label"
+ },
+ {
+  "name": "Enschede Marathon",
+  "venue": "Enschede (NED)",
+  "country": "NED",
+  "date": "2026-04-12",
+  "level": "Label"
+ },
+ {
+  "name": "Hannover Marathon",
+  "venue": "Friedrichswall, Hannover (GER)",
+  "country": "GER",
+  "date": "2026-04-12",
+  "level": "Label"
+ },
+ {
+  "name": "Huai'an Marathon",
+  "venue": "Huai'an (CHN)",
+  "country": "CHN",
+  "date": "2026-04-12",
+  "level": "Label"
+ },
+ {
+  "name": "Nanjing Xianlin Half Marathon",
+  "venue": "Nanjing (CHN)",
+  "country": "CHN",
+  "date": "2026-04-12",
+  "level": "Elite"
+ },
+ {
+  "name": "NN Marathon Rotterdam",
+  "venue": "Rotterdam (NED)",
+  "country": "NED",
+  "date": "2026-04-12",
+  "level": "Gold"
+ },
+ {
+  "name": "Schneider Electric Marathon de Paris",
+  "venue": "Paris (FRA)",
+  "country": "FRA",
+  "date": "2026-04-12",
+  "level": "Gold"
+ },
+ {
+  "name": "Wizz Air Milano Marathon",
+  "venue": "Milano (ITA)",
+  "country": "ITA",
+  "date": "2026-04-12",
+  "level": "Label"
+ },
+ {
+  "name": "Yangling Marathon",
+  "venue": "Yangling (CHN)",
+  "country": "CHN",
+  "date": "2026-04-12",
+  "level": "Label"
+ },
+ {
+  "name": "10 km en Ruta Villa de Laredo",
+  "venue": "Laredo (ESP)",
+  "country": "ESP",
+  "date": "2026-04-18",
+  "level": "Label"
+ },
+ {
+  "name": "B.A.A. Invitational Mile",
+  "venue": "Boston, MA (USA)",
+  "country": "USA",
+  "date": "2026-04-18",
+  "level": "Label"
+ },
+ {
+  "name": "Boston 5K",
+  "venue": "Boston, MA (USA)",
+  "country": "USA",
+  "date": "2026-04-18",
+  "level": "Label"
+ },
+ {
+  "name": "39th Powerade Belgrade Marathon",
+  "venue": "Beograd (SRB)",
+  "country": "SRB",
+  "date": "2026-04-19",
+  "level": "Label"
+ },
+ {
+  "name": "Haier Qingdao Marathon",
+  "venue": "Qingdao (CHN)",
+  "country": "CHN",
+  "date": "2026-04-19",
+  "level": "Elite"
+ },
+ {
+  "name": "Istanbul Half Marathon",
+  "venue": "Istanbul (TUR)",
+  "country": "TUR",
+  "date": "2026-04-19",
+  "level": "Gold"
+ },
+ {
+  "name": "Vienna City Marathon",
+  "venue": "Wien (AUT)",
+  "country": "AUT",
+  "date": "2026-04-19",
+  "level": "Elite"
+ },
+ {
+  "name": "Boston Marathon",
+  "venue": "Boston, MA (USA)",
+  "country": "USA",
+  "date": "2026-04-20",
+  "level": "Platinum"
+ },
+ {
+  "name": "Bucharest International Half Marathon by Constantina Dita presented by Decathlon",
+  "venue": "Bucureşti (ROU)",
+  "country": "ROU",
+  "date": "2026-04-26",
+  "level": "Label"
+ },
+ {
+  "name": "Europe Marathon",
+  "venue": "Aveiro (POR)",
+  "country": "POR",
+  "date": "2026-04-26",
+  "level": "Label"
+ },
+ {
+  "name": "Gifu Half Marathon",
+  "venue": "Gifu (JPN)",
+  "country": "JPN",
+  "date": "2026-04-26",
+  "level": "Gold"
+ },
+ {
+  "name": "Miyun Marathon",
+  "venue": "Beijing (CHN)",
+  "country": "CHN",
+  "date": "2026-04-26",
+  "level": "Elite"
+ },
+ {
+  "name": "TCS London Marathon",
+  "venue": "London (GBR)",
+  "country": "GBR",
+  "date": "2026-04-26",
+  "level": "Platinum"
+ },
+ {
+  "name": "TCS World 10K Bengaluru",
+  "venue": "Bengaluru (IND)",
+  "country": "IND",
+  "date": "2026-04-26",
+  "level": "Gold"
+ },
+ {
+  "name": "The 36th Dalian Marathon",
+  "venue": "Dalian (CHN)",
+  "country": "CHN",
+  "date": "2026-04-26",
+  "level": "Elite"
+ },
+ {
+  "name": "Zurich Rock 'n' Roll Running Series Madrid Half Marathon",
+  "venue": "Madrid (ESP)",
+  "country": "ESP",
+  "date": "2026-04-26",
+  "level": "Label"
+ },
+ {
+  "name": "Zurich Rock 'n' Roll Running Series Madrid Maraton",
+  "venue": "Madrid (ESP)",
+  "country": "ESP",
+  "date": "2026-04-26",
+  "level": "Label"
+ },
+ {
+  "name": "International Road Race - 29-th Trofeo Opitergium 5km Female",
+  "venue": "Oderzo (ITA)",
+  "country": "ITA",
+  "date": "2026-05-01",
+  "level": "Label"
+ },
+ {
+  "name": "Issyk-Kul SCO Run the Silk Road marathon",
+  "venue": "Cholpon-Ata (KGZ)",
+  "country": "KGZ",
+  "date": "2026-05-02",
+  "level": "Label"
+ },
+ {
+  "name": "Durban International Marathon",
+  "venue": "Durban (RSA)",
+  "country": "RSA",
+  "date": "2026-05-03",
+  "level": "Label"
+ },
+ {
+  "name": "Maraton de Cali",
+  "venue": "Cali (COL)",
+  "country": "COL",
+  "date": "2026-05-03",
+  "level": "Elite"
+ },
+ {
+  "name": "Meia Maratona Internacional de Florianópolis Oakberry",
+  "venue": "Florianópolis (BRA)",
+  "country": "BRA",
+  "date": "2026-05-03",
+  "level": "Label"
+ },
+ {
+  "name": "Phoenix Energy Belfast City Marathon",
+  "venue": "Belfast (GBR)",
+  "country": "GBR",
+  "date": "2026-05-03",
+  "level": "Label"
+ },
+ {
+  "name": "Stramilano Half Marathon",
+  "venue": "Milano (ITA)",
+  "country": "ITA",
+  "date": "2026-05-03",
+  "level": "Label"
+ },
+ {
+  "name": "UPMC Health Plan Pittsburgh Half Marathon",
+  "venue": "Pittsburgh, PA (USA)",
+  "country": "USA",
+  "date": "2026-05-03",
+  "level": "Label"
+ },
+ {
+  "name": "Vodafone Prague Marathon",
+  "venue": "Praha (CZE)",
+  "country": "CZE",
+  "date": "2026-05-03",
+  "level": "Elite"
+ },
+ {
+  "name": "Copenhagen Marathon",
+  "venue": "Copenhagen (DEN)",
+  "country": "DEN",
+  "date": "2026-05-10",
+  "level": "Label"
+ },
+ {
+  "name": "Generali Genève Marathon",
+  "venue": "Genève (SUI)",
+  "country": "SUI",
+  "date": "2026-05-10",
+  "level": "Label"
+ },
+ {
+  "name": "HATYAi21",
+  "venue": "Songkhla (THA)",
+  "country": "THA",
+  "date": "2026-05-10",
+  "level": "Label"
+ },
+ {
+  "name": "Marathon International de Rabat",
+  "venue": "Rabat (MAR)",
+  "country": "MAR",
+  "date": "2026-05-10",
+  "level": "Elite"
+ },
+ {
+  "name": "Mattoni Half Marathon Karlovy Vary",
+  "venue": "Karlovy Vary (CZE)",
+  "country": "CZE",
+  "date": "2026-05-16",
+  "level": "Label"
+ },
+ {
+  "name": "Rimi Riga Marathon - DPD Mile",
+  "venue": "Riga (LAT)",
+  "country": "LAT",
+  "date": "2026-05-16",
+  "level": "Label"
+ },
+ {
+  "name": "Rimi Riga Half Marathon",
+  "venue": "Riga (LAT)",
+  "country": "LAT",
+  "date": "2026-05-17",
+  "level": "Label"
+ },
+ {
+  "name": "Rimi Riga Marathon",
+  "venue": "Riga (LAT)",
+  "country": "LAT",
+  "date": "2026-05-17",
+  "level": "Label"
+ },
+ {
+  "name": "Rimi Riga Marathon - 10km",
+  "venue": "Riga (LAT)",
+  "country": "LAT",
+  "date": "2026-05-17",
+  "level": "Label"
+ },
+ {
+  "name": "Telkomsel Digiland Run Half Marathon & 10km",
+  "venue": "Jakarta (INA)",
+  "country": "INA",
+  "date": "2026-05-17",
+  "level": "Label"
+ },
+ {
+  "name": "Wecasablanca International Challenge",
+  "venue": "Casablanca (MAR)",
+  "country": "MAR",
+  "date": "2026-05-17",
+  "level": "Label"
+ },
+ {
+  "name": "Cape Town City Marathon",
+  "venue": "Green Point Stadium, Cape Town (RSA)",
+  "country": "RSA",
+  "date": "2026-05-24",
+  "level": "Elite"
+ },
+ {
+  "name": "Lanzhou Marathon",
+  "venue": "Lanzhou (CHN)",
+  "country": "CHN",
+  "date": "2026-05-24",
+  "level": "Gold"
+ },
+ {
+  "name": "Lima Marathon",
+  "venue": "Lima (PER)",
+  "country": "PER",
+  "date": "2026-05-24",
+  "level": "Elite"
+ },
+ {
+  "name": "Tartan Ottawa International Marathon",
+  "venue": "Ottawa (CAN)",
+  "country": "CAN",
+  "date": "2026-05-24",
+  "level": "Elite"
+ },
+ {
+  "name": "BOLDERBoulder",
+  "venue": "Boulder, CO (USA)",
+  "country": "USA",
+  "date": "2026-05-25",
+  "level": "Label"
+ },
+ {
+  "name": "adidas Stockholm Marathon",
+  "venue": "Stockholm (SWE)",
+  "country": "SWE",
+  "date": "2026-05-30",
+  "level": "Label"
+ },
+ {
+  "name": "Mattoni Half Marathon České Budějovice",
+  "venue": "České Budějovice (CZE)",
+  "country": "CZE",
+  "date": "2026-05-30",
+  "level": "Label"
+ },
+ {
+  "name": "Okpekpe 10KM Road Race",
+  "venue": "Okpekpe (NGR)",
+  "country": "NGR",
+  "date": "2026-05-30",
+  "level": "Gold"
+ },
+ {
+  "name": "10K SP challenge",
+  "venue": "São Paulo (BRA)",
+  "country": "BRA",
+  "date": "2026-05-31",
+  "level": "Label"
+ },
+ {
+  "name": "41º Maratona Internacional de Porto Alegre",
+  "venue": "Porto Alegre (BRA)",
+  "country": "BRA",
+  "date": "2026-05-31",
+  "level": "Label"
+ },
+ {
+  "name": "Great Manchester Run",
+  "venue": "Manchester (GBR)",
+  "country": "GBR",
+  "date": "2026-05-31",
+  "level": "Elite"
+ },
+ {
+  "name": "Jilin City Marathon",
+  "venue": "Jilin (CHN)",
+  "country": "CHN",
+  "date": "2026-05-31",
+  "level": "Elite"
+ },
+ {
+  "name": "Madrid Vintage Run by Total Energies",
+  "venue": "Madrid (ESP)",
+  "country": "ESP",
+  "date": "2026-05-31",
+  "level": "Label"
+ },
+ {
+  "name": "McGrath Launceston Running Festival - Peppers Silo Half Marathon",
+  "venue": "Riverbend Park, Launceston (AUS)",
+  "country": "AUS",
+  "date": "2026-05-31",
+  "level": "Elite"
+ },
+ {
+  "name": "Mastercard New York Mini 10K - Women's Race",
+  "venue": "New York, NY (USA)",
+  "country": "USA",
+  "date": "2026-06-06",
+  "level": "Label"
+ },
+ {
+  "name": "Bank of America Chicago 13.1",
+  "venue": "Chicago, IL (USA)",
+  "country": "USA",
+  "date": "2026-06-07",
+  "level": "Label"
+ },
+ {
+  "name": "Maratona da Cidade do Rio de Janeiro",
+  "venue": "Rio de Janeiro (BRA)",
+  "country": "BRA",
+  "date": "2026-06-07",
+  "level": "Elite"
+ },
+ {
+  "name": "Scenic Half Marathon Chanthaburi",
+  "venue": "Chanthaburi (THA)",
+  "country": "THA",
+  "date": "2026-06-07",
+  "level": "Label"
+ },
+ {
+  "name": "Karlovački cener 10K - Karlovac 10K",
+  "venue": "Karlovac (CRO)",
+  "country": "CRO",
+  "date": "2026-06-12",
+  "level": "Label"
+ },
+ {
+  "name": "Corrida International de Langueux",
+  "venue": "Langueux (FRA)",
+  "country": "FRA",
+  "date": "2026-06-13",
+  "level": "Label"
+ },
+ {
+  "name": "Mattoni Half Marathon Olomouc",
+  "venue": "Olomouc (CZE)",
+  "country": "CZE",
+  "date": "2026-06-13",
+  "level": "Label"
+ },
+ {
+  "name": "BTN Jakarta International Marathon",
+  "venue": "Jakarta (INA)",
+  "country": "INA",
+  "date": "2026-06-14",
+  "level": "Elite"
+ },
+ {
+  "name": "Guiyang Marathon",
+  "venue": "Guiyang (CHN)",
+  "country": "CHN",
+  "date": "2026-06-14",
+  "level": "Elite"
+ },
+ {
+  "name": "Kigali International Peace Marathon",
+  "venue": "Kigali (RWA)",
+  "country": "RWA",
+  "date": "2026-06-14",
+  "level": "Elite"
+ },
+ {
+  "name": "B.A.A. 10K",
+  "venue": "Boston, MA (USA)",
+  "country": "USA",
+  "date": "2026-06-21",
+  "level": "Label"
+ },
+ {
+  "name": "10KM Port Gentil",
+  "venue": "Port Gentil (GAB)",
+  "country": "GAB",
+  "date": "2026-06-28",
+  "level": "Gold"
+ },
+ {
+  "name": "Guizhou Zhenning Huangguoshu Half Marathon",
+  "venue": "Zhenning (CHN)",
+  "country": "CHN",
+  "date": "2026-06-28",
+  "level": "Elite"
+ },
+ {
+  "name": "tRUNsylvania International 10K Cluj",
+  "venue": "Cluj-Napoca (ROU)",
+  "country": "ROU",
+  "date": "2026-06-28",
+  "level": "Label"
+ },
+ {
+  "name": "Gold Coast Half Marathon",
+  "venue": "Gold Coast (AUS)",
+  "country": "AUS",
+  "date": "2026-07-04",
+  "level": "Label"
+ },
+ {
+  "name": "Northside Hospital Peachtree Road Race",
+  "venue": "Atlanta, GA (USA)",
+  "country": "USA",
+  "date": "2026-07-04",
+  "level": "Label"
+ },
+ {
+  "name": "ASICS Gold Coast Marathon",
+  "venue": "Gold Coast (AUS)",
+  "country": "AUS",
+  "date": "2026-07-05",
+  "level": "Label"
+ },
+ {
+  "name": "New Balance 42k Porto Alegre",
+  "venue": "Porto Alegre (BRA)",
+  "country": "BRA",
+  "date": "2026-07-12",
+  "level": "Elite"
+ },
+ {
+  "name": "New Balance 42k Porto Alegre - Half Marathon",
+  "venue": "Porto Alegre (BRA)",
+  "country": "BRA",
+  "date": "2026-07-12",
+  "level": "Label"
+ },
+ {
+  "name": "SCORE Marathon",
+  "venue": "Putrajaya (MAS)",
+  "country": "MAS",
+  "date": "2026-07-19",
+  "level": "Label"
+ },
+ {
+  "name": "Giro Podistico Internazionale di Castelbuono",
+  "venue": "Castelbuono (ITA)",
+  "country": "ITA",
+  "date": "2026-07-26",
+  "level": "Label"
+ },
+ {
+  "name": "Media Maraton de Bogota",
+  "venue": "Bogotá (COL)",
+  "country": "COL",
+  "date": "2026-07-26",
+  "level": "Elite"
+ },
+ {
+  "name": "SP City Marathon",
+  "venue": "São Paulo (BRA)",
+  "country": "BRA",
+  "date": "2026-07-26",
+  "level": "Label"
+ },
+ {
+  "name": "Yala Marathon",
+  "venue": "Yala (THA)",
+  "country": "THA",
+  "date": "2026-07-26",
+  "level": "Label"
+ },
+ {
+  "name": "TD Beach to Beacon 10K Road Race",
+  "venue": "1000 Shore Road, Cape Elizabeth, ME (USA)",
+  "country": "USA",
+  "date": "2026-08-01",
+  "level": "Elite"
+ },
+ {
+  "name": "Scenic Half Marathon Rayong",
+  "venue": "Rayong (THA)",
+  "country": "THA",
+  "date": "2026-08-02",
+  "level": "Label"
+ },
+ {
+  "name": "Sunshine Coast Marathon Festival",
+  "venue": "Sunshine Coast (AUS)",
+  "country": "AUS",
+  "date": "2026-08-02",
+  "level": "Label"
+ },
+ {
+  "name": "Sunshine Coast Marathon Festival",
+  "venue": "Alexandra Headland, Sunshine Coast (AUS)",
+  "country": "AUS",
+  "date": "2026-08-02",
+  "level": "Label"
+ },
+ {
+  "name": "La Carrera del Pacifico Cali 10K",
+  "venue": "Cali (COL)",
+  "country": "COL",
+  "date": "2026-08-09",
+  "level": "Label"
+ },
+ {
+  "name": "28ª Meia Maratona Internacional do Rio de Janeiro",
+  "venue": "Rio de Janeiro (BRA)",
+  "country": "BRA",
+  "date": "2026-08-16",
+  "level": "Label"
+ },
+ {
+  "name": "ASICS Falmouth Road Race",
+  "venue": "Falmouth High School, Falmouth, MA (USA)",
+  "country": "USA",
+  "date": "2026-08-16",
+  "level": "Label"
+ },
+ {
+  "name": "ASICS META : Time : Trials Thailand",
+  "venue": "Bangkok (THA)",
+  "country": "THA",
+  "date": "2026-08-16",
+  "level": "Label"
+ },
+ {
+  "name": "Tusker Lite Mount Rwenzori Marathon",
+  "venue": "Kasese (UGA)",
+  "country": "UGA",
+  "date": "2026-08-22",
+  "level": "Label"
+ },
+ {
+  "name": "Antrim Coast 5k",
+  "venue": "Larne (GBR)",
+  "country": "GBR",
+  "date": "2026-08-23",
+  "level": "Label"
+ },
+ {
+  "name": "Antrim Coast Half Marathon",
+  "venue": "Larne (GBR)",
+  "country": "GBR",
+  "date": "2026-08-23",
+  "level": "Elite"
+ },
+ {
+  "name": "Lima Half Marathon",
+  "venue": "Lima (PER)",
+  "country": "PER",
+  "date": "2026-08-23",
+  "level": "Label"
+ },
+ {
+  "name": "Maybank Marathon",
+  "venue": "Bali (INA)",
+  "country": "INA",
+  "date": "2026-08-23",
+  "level": "Elite"
+ },
+ {
+  "name": "Media Maratón Ciudad de Buenos Aires",
+  "venue": "Buenos Aires (ARG)",
+  "country": "ARG",
+  "date": "2026-08-23",
+  "level": "Label"
+ },
+ {
+  "name": "Songkhla Marathon",
+  "venue": "Songkhla (THA)",
+  "country": "THA",
+  "date": "2026-08-23",
+  "level": "Label"
+ },
+ {
+  "name": "XXII 10 km Internacional Guadalajara Bomberos",
+  "venue": "Guadalajara (MEX)",
+  "country": "MEX",
+  "date": "2026-08-23",
+  "level": "Label"
+ },
+ {
+  "name": "adidas Stockholm Half Marathon",
+  "venue": "Stockholm (SWE)",
+  "country": "SWE",
+  "date": "2026-08-29",
+  "level": "Label"
+ },
+ {
+  "name": "Hokkaido Marathon",
+  "venue": "Sapporo (JPN)",
+  "country": "JPN",
+  "date": "2026-08-30",
+  "level": "Label"
+ },
+ {
+  "name": "Maratona Internacional de Floripa Fibra",
+  "venue": "Florianópolis (BRA)",
+  "country": "BRA",
+  "date": "2026-08-30",
+  "level": "Label"
+ },
+ {
+  "name": "Mexico City Marathon Telcel",
+  "venue": "Ciudad de México (MEX)",
+  "country": "MEX",
+  "date": "2026-08-30",
+  "level": "Gold"
+ },
+ {
+  "name": "NMDC Hyderabad Marathon",
+  "venue": "Hyderabad (IND)",
+  "country": "IND",
+  "date": "2026-08-30",
+  "level": "Label"
+ },
+ {
+  "name": "TCS Sydney Marathon Presented by ASICS",
+  "venue": "Sydney (AUS)",
+  "country": "AUS",
+  "date": "2026-08-30",
+  "level": "Platinum"
+ },
+ {
+  "name": "11. Wizz Air Warsaw Praski Night Half Marathon",
+  "venue": "Warszawa (POL)",
+  "country": "POL",
+  "date": "2026-09-05",
+  "level": "Label"
+ },
+ {
+  "name": "Prague 10K Night Race",
+  "venue": "Praha (CZE)",
+  "country": "CZE",
+  "date": "2026-09-05",
+  "level": "Label"
+ },
+ {
+  "name": "Telekom Night Run Bratislava",
+  "venue": "Bratislava (SVK)",
+  "country": "SVK",
+  "date": "2026-09-05",
+  "level": "Label"
+ },
+ {
+  "name": "Dresden HALF",
+  "venue": "Dresden (GER)",
+  "country": "GER",
+  "date": "2026-09-06",
+  "level": "Label"
+ },
+ {
+  "name": "New Balance Kö Meile",
+  "venue": "Düsseldorf (GER)",
+  "country": "GER",
+  "date": "2026-09-06",
+  "level": "Label"
+ },
+ {
+  "name": "Shenyang Marathon",
+  "venue": "Shenyang (CHN)",
+  "country": "CHN",
+  "date": "2026-09-06",
+  "level": "Elite"
+ },
+ {
+  "name": "Brose Night Run Prievidza",
+  "venue": "Prievidza (SVK)",
+  "country": "SVK",
+  "date": "2026-09-12",
+  "level": "Label"
+ },
+ {
+  "name": "Tallinn Half Marathon",
+  "venue": "Tallinn (EST)",
+  "country": "EST",
+  "date": "2026-09-12",
+  "level": "Label"
+ },
+ {
+  "name": "Bangsaen10",
+  "venue": "Chon Buri (THA)",
+  "country": "THA",
+  "date": "2026-09-13",
+  "level": "Elite"
+ },
+ {
+  "name": "Harbin Marathon",
+  "venue": "Harbin (CHN)",
+  "country": "CHN",
+  "date": "2026-09-13",
+  "level": "Elite"
+ },
+ {
+  "name": "Hyundai Porto Half Marathon",
+  "venue": "Porto (POR)",
+  "country": "POR",
+  "date": "2026-09-13",
+  "level": "Label"
+ },
+ {
+  "name": "Izmir Half Marathon",
+  "venue": "Izmir (TUR)",
+  "country": "TUR",
+  "date": "2026-09-13",
+  "level": "Label"
+ },
+ {
+  "name": "New Balance 5th Avenue Mile",
+  "venue": "New York, NY (USA)",
+  "country": "USA",
+  "date": "2026-09-13",
+  "level": "Label"
+ },
+ {
+  "name": "Scenic Half Marathon Krabi",
+  "venue": "Krabi (THA)",
+  "country": "THA",
+  "date": "2026-09-13",
+  "level": "Label"
+ },
+ {
+  "name": "Swedbank Vilnius Marathon",
+  "venue": "Vilnius (LTU)",
+  "country": "LTU",
+  "date": "2026-09-13",
+  "level": "Label"
+ },
+ {
+  "name": "Tallinn Marathon",
+  "venue": "Tallinn (EST)",
+  "country": "EST",
+  "date": "2026-09-13",
+  "level": "Label"
+ },
+ {
+  "name": "Mattoni Half Marathon Ústí nad Labem",
+  "venue": "Ústí nad Labem (CZE)",
+  "country": "CZE",
+  "date": "2026-09-19",
+  "level": "Label"
+ },
+ {
+  "name": "Maratón Ciudad de Buenos Aires",
+  "venue": "Buenos Aires (ARG)",
+  "country": "ARG",
+  "date": "2026-09-20",
+  "level": "Label"
+ },
+ {
+  "name": "Meia Maratona do Sol Sicredi",
+  "venue": "Natal (BRA)",
+  "country": "BRA",
+  "date": "2026-09-20",
+  "level": "Label"
+ },
+ {
+  "name": "Absa Marathon",
+  "venue": "Lusaka (ZAM)",
+  "country": "ZAM",
+  "date": "2026-09-26",
+  "level": "Label"
+ },
+ {
+  "name": "48th Warsaw Marathon",
+  "venue": "Warszawa (POL)",
+  "country": "POL",
+  "date": "2026-09-27",
+  "level": "Elite"
+ },
+ {
+  "name": "BMW Berlin Marathon",
+  "venue": "Berlin (GER)",
+  "country": "GER",
+  "date": "2026-09-27",
+  "level": "Platinum"
+ },
+ {
+  "name": "Garoto 10 Miles - 35ª Dez Milhas Garoto",
+  "venue": "Vitoria (BRA)",
+  "country": "BRA",
+  "date": "2026-09-27",
+  "level": "Label"
+ },
+ {
+  "name": "Heart to Heart 5k Presented by BCH",
+  "venue": "Boulder, CO (USA)",
+  "country": "USA",
+  "date": "2026-09-27",
+  "level": "Label"
+ },
+ {
+  "name": "Maratona Salvador",
+  "venue": "Salvador (BRA)",
+  "country": "BRA",
+  "date": "2026-09-27",
+  "level": "Label"
+ },
+ {
+  "name": "Taiyuan Marathon",
+  "venue": "Taiyuan (CHN)",
+  "country": "CHN",
+  "date": "2026-09-27",
+  "level": "Gold"
+ },
+ {
+  "name": "Amman Marathon",
+  "venue": "Amman (JOR)",
+  "country": "JOR",
+  "date": "2026-10-02",
+  "level": "Label"
+ },
+ {
+  "name": "TC 10K",
+  "venue": "Minneapolis, MN (USA)",
+  "country": "USA",
+  "date": "2026-10-03",
+  "level": "Label"
+ },
+ {
+  "name": "Cardiff Half Marathon",
+  "venue": "Cardiff (GBR)",
+  "country": "GBR",
+  "date": "2026-10-04",
+  "level": "Elite"
+ },
+ {
+  "name": "Generali Köln Half Marathon",
+  "venue": "Köln (GER)",
+  "country": "GER",
+  "date": "2026-10-04",
+  "level": "Label"
+ },
+ {
+  "name": "Generali Köln Marathon",
+  "venue": "Köln (GER)",
+  "country": "GER",
+  "date": "2026-10-04",
+  "level": "Label"
+ },
+ {
+  "name": "Košice Peace Marathon",
+  "venue": "Košice (SVK)",
+  "country": "SVK",
+  "date": "2026-10-04",
+  "level": "Label"
+ },
+ {
+  "name": "Kuala Lumpur Standard Chartered Marathon",
+  "venue": "Kuala Lumpur (MAS)",
+  "country": "MAS",
+  "date": "2026-10-04",
+  "level": "Elite"
+ },
+ {
+  "name": "Medtronic Twin Cities Marathon",
+  "venue": "Minneapolis, MN (USA)",
+  "country": "USA",
+  "date": "2026-10-04",
+  "level": "Label"
+ },
+ {
+  "name": "tRUNsylvania International 10K Brasov",
+  "venue": "Brasov (ROU)",
+  "country": "ROU",
+  "date": "2026-10-04",
+  "level": "Elite"
+ },
+ {
+  "name": "Canadian 5 km Road Championship",
+  "venue": "Montréal (CAN)",
+  "country": "CAN",
+  "date": "2026-10-10",
+  "level": "Label"
+ },
+ {
+  "name": "EDP Lisbon Marathon",
+  "venue": "Lisboa (POR)",
+  "country": "POR",
+  "date": "2026-10-10",
+  "level": "Elite"
+ },
+ {
+  "name": "34th Zagreb Powerade Marathon",
+  "venue": "Zagreb (CRO)",
+  "country": "CRO",
+  "date": "2026-10-11",
+  "level": "Label"
+ },
+ {
+  "name": "Bank of America Chicago Marathon",
+  "venue": "Chicago, IL (USA)",
+  "country": "USA",
+  "date": "2026-10-11",
+  "level": "Platinum"
+ },
+ {
+  "name": "Harmonie Mutuelle 20km de Paris",
+  "venue": "Paris (FRA)",
+  "country": "FRA",
+  "date": "2026-10-11",
+  "level": "Label"
+ },
+ {
+  "name": "Hyundai Half Marathon",
+  "venue": "Lisboa (POR)",
+  "country": "POR",
+  "date": "2026-10-11",
+  "level": "Elite"
+ },
+ {
+  "name": "Marathon Beneva de Montréal",
+  "venue": "Montréal (CAN)",
+  "country": "CAN",
+  "date": "2026-10-11",
+  "level": "Label"
+ },
+ {
+  "name": "Marathon München by Brooks",
+  "venue": "München (GER)",
+  "country": "GER",
+  "date": "2026-10-11",
+  "level": "Label"
+ },
+ {
+  "name": "Perth Running Festival - WA State Marathon Championships",
+  "venue": "Perth (AUS)",
+  "country": "AUS",
+  "date": "2026-10-11",
+  "level": "Label"
+ },
+ {
+  "name": "Bilbao Night Half Marathon",
+  "venue": "Bilbao (ESP)",
+  "country": "ESP",
+  "date": "2026-10-17",
+  "level": "Label"
+ },
+ {
+  "name": "Gyeongju International Marathon",
+  "venue": "Gyeongju (KOR)",
+  "country": "KOR",
+  "date": "2026-10-17",
+  "level": "Elite"
+ },
+ {
+  "name": "Bank of China Beijing Marathon",
+  "venue": "Beijing (CHN)",
+  "country": "CHN",
+  "date": "2026-10-18",
+  "level": "Gold"
+ },
+ {
+  "name": "NLB Ljubljana Marathon",
+  "venue": "Ljubljana (SLO)",
+  "country": "SLO",
+  "date": "2026-10-18",
+  "level": "Gold"
+ },
+ {
+  "name": "TCS Amsterdam Marathon",
+  "venue": "Amsterdam (NED)",
+  "country": "NED",
+  "date": "2026-10-18",
+  "level": "Platinum"
+ },
+ {
+  "name": "TCS Toronto Waterfront Marathon",
+  "venue": "Toronto (CAN)",
+  "country": "CAN",
+  "date": "2026-10-18",
+  "level": "Elite"
+ },
+ {
+  "name": "Tokyo Legacy Half Marathon 2026",
+  "venue": "Tokyo (JPN)",
+  "country": "JPN",
+  "date": "2026-10-18",
+  "level": "Elite"
+ },
+ {
+  "name": "Vedanta Delhi Half Marathon",
+  "venue": "New Delhi (IND)",
+  "country": "IND",
+  "date": "2026-10-18",
+  "level": "Gold"
+ },
+ {
+  "name": "Wizz Air Rome Half Marathon",
+  "venue": "Roma (ITA)",
+  "country": "ITA",
+  "date": "2026-10-18",
+  "level": "Elite"
+ },
+ {
+  "name": "Xi'an Marathon",
+  "venue": "Xi'an (CHN)",
+  "country": "CHN",
+  "date": "2026-10-18",
+  "level": "Label"
+ },
+ {
+  "name": "Yellow River Estuary Dongying Marathon",
+  "venue": "Dongying (CHN)",
+  "country": "CHN",
+  "date": "2026-10-18",
+  "level": "Gold"
+ },
+ {
+  "name": "Jakarta Running Festival - Half Marathon",
+  "venue": "Jakarta (INA)",
+  "country": "INA",
+  "date": "2026-10-24",
+  "level": "Gold"
+ },
+ {
+  "name": "32. hella Hamburg Half Marathon",
+  "venue": "Hamburg (GER)",
+  "country": "GER",
+  "date": "2026-10-25",
+  "level": "Label"
+ },
+ {
+  "name": "Casablanca Half Marathon",
+  "venue": "Casablanca (MAR)",
+  "country": "MAR",
+  "date": "2026-10-25",
+  "level": "Elite"
+ },
+ {
+  "name": "Casablanca Marathon",
+  "venue": "Casablanca (MAR)",
+  "country": "MAR",
+  "date": "2026-10-25",
+  "level": "Elite"
+ },
+ {
+  "name": "Chengdu Marathon",
+  "venue": "Chengdu (CHN)",
+  "country": "CHN",
+  "date": "2026-10-25",
+  "level": "Label"
+ },
+ {
+  "name": "Irish Life Dublin Marathon",
+  "venue": "Dublin (IRL)",
+  "country": "IRL",
+  "date": "2026-10-25",
+  "level": "Elite"
+ },
+ {
+  "name": "Jakarta Running Festival - Marathon",
+  "venue": "Jakarta (INA)",
+  "country": "INA",
+  "date": "2026-10-25",
+  "level": "Label"
+ },
+ {
+  "name": "Mae Moh Half Marathon",
+  "venue": "Lampang (THA)",
+  "country": "THA",
+  "date": "2026-10-25",
+  "level": "Label"
+ },
+ {
+  "name": "Mainova Frankfurt Marathon",
+  "venue": "Frankfurt (GER)",
+  "country": "GER",
+  "date": "2026-10-25",
+  "level": "Elite"
+ },
+ {
+  "name": "Media Maratón del Callao",
+  "venue": "Callao (PER)",
+  "country": "PER",
+  "date": "2026-10-25",
+  "level": "Label"
+ },
+ {
+  "name": "Medio Marathon Valencia Trinidad Alfonso Zurich",
+  "venue": "Valencia (ESP)",
+  "country": "ESP",
+  "date": "2026-10-25",
+  "level": "Gold"
+ },
+ {
+  "name": "Standard Chartered Nairobi Marathon",
+  "venue": "Nairobi (KEN)",
+  "country": "KEN",
+  "date": "2026-10-25",
+  "level": "Label"
+ },
+ {
+  "name": "Venicemarathon",
+  "venue": "Venezia (ITA)",
+  "country": "ITA",
+  "date": "2026-10-25",
+  "level": "Label"
+ },
+ {
+  "name": "Abbott Dash to the Finish Line 5K",
+  "venue": "New York, NY (USA)",
+  "country": "USA",
+  "date": "2026-10-31",
+  "level": "Label"
+ },
+ {
+  "name": "ChangZhou West Taihu Lake Half Marathon",
+  "venue": "Changzhou (CHN)",
+  "country": "CHN",
+  "date": "2026-11-01",
+  "level": "Elite"
+ },
+ {
+  "name": "Hangzhou Marathon",
+  "venue": "Hangzhou (CHN)",
+  "country": "CHN",
+  "date": "2026-11-01",
+  "level": "Gold"
+ },
+ {
+  "name": "Istanbul Marathon",
+  "venue": "Istanbul (TUR)",
+  "country": "TUR",
+  "date": "2026-11-01",
+  "level": "Gold"
+ },
+ {
+  "name": "Round Lihu Lake Half Marathon",
+  "venue": "Wuxi (CHN)",
+  "country": "CHN",
+  "date": "2026-11-01",
+  "level": "Label"
+ },
+ {
+  "name": "TCS New York City Marathon",
+  "venue": "New York, NY (USA)",
+  "country": "USA",
+  "date": "2026-11-01",
+  "level": "Platinum"
+ },
+ {
+  "name": "Yichang Marathon",
+  "venue": "Yichang (CHN)",
+  "country": "CHN",
+  "date": "2026-11-01",
+  "level": "Label"
+ },
+ {
+  "name": "Xichang Lake Qionghai Wetlands Marathon",
+  "venue": "Xichang (CHN)",
+  "country": "CHN",
+  "date": "2026-11-07",
+  "level": "Label"
+ },
+ {
+  "name": "Athens Marathon. The Authentic",
+  "venue": "Athina (GRE)",
+  "country": "GRE",
+  "date": "2026-11-08",
+  "level": "Elite"
+ },
+ {
+  "name": "Boston Half",
+  "venue": "Boston, MA (USA)",
+  "country": "USA",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "EDP Porto Marathon",
+  "venue": "Porto (POR)",
+  "country": "POR",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "Gaochun Marathon",
+  "venue": "Gaochun (CHN)",
+  "country": "CHN",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "Generali Maratón de Málaga",
+  "venue": "Málaga (ESP)",
+  "country": "ESP",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "Hangzhou Qiantang Women's Half Marathon",
+  "venue": "Hangzhou (CHN)",
+  "country": "CHN",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "Korat Marathon",
+  "venue": "Nakhon Ratchasima (THA)",
+  "country": "THA",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "Maratona Di Ravenna Cittá D'Arte",
+  "venue": "Ravenna (ITA)",
+  "country": "ITA",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "PLN Electric Run",
+  "venue": "South Tangerang (INA)",
+  "country": "INA",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "Samarkand Marathon",
+  "venue": "Samarkand (UZB)",
+  "country": "UZB",
+  "date": "2026-11-08",
+  "level": "Elite"
+ },
+ {
+  "name": "Xinyu fairy lake marathon",
+  "venue": "Xinyu (CHN)",
+  "country": "CHN",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "XLI Maratón Internacional Guadalajara Hidratado por Electrolit",
+  "venue": "Guadalajara (MEX)",
+  "country": "MEX",
+  "date": "2026-11-08",
+  "level": "Label"
+ },
+ {
+  "name": "Abuja Premium Trust Half Marathon",
+  "venue": "Abuja (NGR)",
+  "country": "NGR",
+  "date": "2026-11-14",
+  "level": "Label"
+ },
+ {
+  "name": "Bangsaen42 Chonburi Marathon",
+  "venue": "Chon Buri (THA)",
+  "country": "THA",
+  "date": "2026-11-15",
+  "level": "Elite"
+ },
+ {
+  "name": "Bank Jateng Borobudur Marathon",
+  "venue": "Magelang (INA)",
+  "country": "INA",
+  "date": "2026-11-15",
+  "level": "Elite"
+ },
+ {
+  "name": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
+  "venue": "Hong Kong (HKG)",
+  "country": "HKG",
+  "date": "2026-11-15",
+  "level": "Platinum"
+ },
+ {
+  "name": "Guilin Marathon",
+  "venue": "Guilin (CHN)",
+  "country": "CHN",
+  "date": "2026-11-15",
+  "level": "Label"
+ },
+ {
+  "name": "Kobe Marathon",
+  "venue": "Kobe (JPN)",
+  "country": "JPN",
+  "date": "2026-11-15",
+  "level": "Label"
+ },
+ {
+  "name": "Maratona de Curitiba",
+  "venue": "Curitiba (BRA)",
+  "country": "BRA",
+  "date": "2026-11-15",
+  "level": "Label"
+ },
+ {
+  "name": "Nanchang Marathon",
+  "venue": "Nanchang (CHN)",
+  "country": "CHN",
+  "date": "2026-11-15",
+  "level": "Label"
+ },
+ {
+  "name": "November Run, 5 km - 10 km",
+  "venue": "Gevgelija (MKD)",
+  "country": "MKD",
+  "date": "2026-11-15",
+  "level": "Label"
+ },
+ {
+  "name": "China-Asean Marathon",
+  "venue": "Fangchenggang (CHN)",
+  "country": "CHN",
+  "date": "2026-11-22",
+  "level": "Label"
+ },
+ {
+  "name": "Great Ethiopian Run 10km Presented by Bank of America",
+  "venue": "Addis Ababa (ETH)",
+  "country": "ETH",
+  "date": "2026-11-22",
+  "level": "Label"
+ },
+ {
+  "name": "Halong Bay Heritage",
+  "venue": "Ha Long (VIE)",
+  "country": "VIE",
+  "date": "2026-11-22",
+  "level": "Label"
+ },
+ {
+  "name": "Huangshi Half Marathon",
+  "venue": "Huangshi (CHN)",
+  "country": "CHN",
+  "date": "2026-11-22",
+  "level": "Elite"
+ },
+ {
+  "name": "IndianOil WNC Navy Half Marathon",
+  "venue": "Mumbai (IND)",
+  "country": "IND",
+  "date": "2026-11-22",
+  "level": "Label"
+ },
+ {
+  "name": "Milano Half Marathon",
+  "venue": "Milano (ITA)",
+  "country": "ITA",
+  "date": "2026-11-22",
+  "level": "Label"
+ },
+ {
+  "name": "Nanjing Marathon",
+  "venue": "Nanjing (CHN)",
+  "country": "CHN",
+  "date": "2026-11-22",
+  "level": "Elite"
+ },
+ {
+  "name": "TIAA Philadelphia Marathon",
+  "venue": "Philadelphia, PA (USA)",
+  "country": "USA",
+  "date": "2026-11-22",
+  "level": "Label"
+ },
+ {
+  "name": "Yiwu Half Marathon",
+  "venue": "Yiwu (CHN)",
+  "country": "CHN",
+  "date": "2026-11-22",
+  "level": "Label"
+ },
+ {
+  "name": "Manchester Road Race",
+  "venue": "Manchester, CT (USA)",
+  "country": "USA",
+  "date": "2026-11-26",
+  "level": "Label"
+ },
+ {
+  "name": "Amazing Thailand Marathon Bangkok 21k - Official Bangkok Capital City Marathon",
+  "venue": "Bangkok (THA)",
+  "country": "THA",
+  "date": "2026-11-28",
+  "level": "Elite"
+ },
+ {
+  "name": "Adani Ahmedabad Marathon",
+  "venue": "Ahmedabad (IND)",
+  "country": "IND",
+  "date": "2026-11-29",
+  "level": "Label"
+ },
+ {
+  "name": "Amazing Thailand Marathon Bangkok 10k - Official Bangkok Capital City Marathon",
+  "venue": "Bangkok (THA)",
+  "country": "THA",
+  "date": "2026-11-29",
+  "level": "Label"
+ },
+ {
+  "name": "Amazing Thailand Marathon Bangkok - Official Bangkok Capital City Marathon",
+  "venue": "Bangkok (THA)",
+  "country": "THA",
+  "date": "2026-11-29",
+  "level": "Label"
+ },
+ {
+  "name": "Beirut Marathon",
+  "venue": "Beirut (LBN)",
+  "country": "LBN",
+  "date": "2026-11-29",
+  "level": "Label"
+ },
+ {
+  "name": "Guang'an Marathon",
+  "venue": "Guang'an (CHN)",
+  "country": "CHN",
+  "date": "2026-11-29",
+  "level": "Label"
+ },
+ {
+  "name": "JBG Kolkata Marathon",
+  "venue": "Kolkata (IND)",
+  "country": "IND",
+  "date": "2026-11-29",
+  "level": "Label"
+ },
+ {
+  "name": "Venus Womens Half Marathon",
+  "venue": "São Paulo (BRA)",
+  "country": "BRA",
+  "date": "2026-11-29",
+  "level": "Label"
+ },
+ {
+  "name": "Red Sea Half Marathon",
+  "venue": "Aqaba (JOR)",
+  "country": "JOR",
+  "date": "2026-12-04",
+  "level": "Label"
+ },
+ {
+  "name": "Techcombank Ho Chi Minh International Marathon - 5km",
+  "venue": "Ho Chi-Minh (VIE)",
+  "country": "VIE",
+  "date": "2026-12-05",
+  "level": "Label"
+ },
+ {
+  "name": "57th Hofu Yomiuri Marathon",
+  "venue": "Hofu (JPN)",
+  "country": "JPN",
+  "date": "2026-12-06",
+  "level": "Elite"
+ },
+ {
+  "name": "Brunei International Half Marathon",
+  "venue": "B.S.Begawan (BRU)",
+  "country": "BRU",
+  "date": "2026-12-06",
+  "level": "Label"
+ },
+ {
+  "name": "BYD Singapore International Marathon presented by Adidas",
+  "venue": "Singapore (SGP)",
+  "country": "SGP",
+  "date": "2026-12-06",
+  "level": "Gold"
+ },
+ {
+  "name": "Course de l'Escalade",
+  "venue": "Genève (SUI)",
+  "country": "SUI",
+  "date": "2026-12-06",
+  "level": "Label"
+ },
+ {
+  "name": "Galaxy Entertainment Macao International Half Marathon",
+  "venue": "Macao (MAC)",
+  "country": "MAC",
+  "date": "2026-12-06",
+  "level": "Label"
+ },
+ {
+  "name": "Galaxy Entertainment Macao International Marathon",
+  "venue": "Macao (MAC)",
+  "country": "MAC",
+  "date": "2026-12-06",
+  "level": "Label"
+ },
+ {
+  "name": "Marathon COMAR de Tunis-Carthage",
+  "venue": "Tunis (TUN)",
+  "country": "TUN",
+  "date": "2026-12-06",
+  "level": "Label"
+ },
+ {
+  "name": "Maratón Valencia Trinidad Alfonso Zurich",
+  "venue": "Valencia (ESP)",
+  "country": "ESP",
+  "date": "2026-12-06",
+  "level": "Platinum"
+ },
+ {
+  "name": "Pampulha Round- 27ª Volta Internacional da Pampulha",
+  "venue": "Belo Horizonte (BRA)",
+  "country": "BRA",
+  "date": "2026-12-06",
+  "level": "Label"
+ },
+ {
+  "name": "Pertamina ECO Runfest",
+  "venue": "Jakarta (INA)",
+  "country": "INA",
+  "date": "2026-12-06",
+  "level": "Elite"
+ },
+ {
+  "name": "SCO Kunming Marathon",
+  "venue": "Kunming (CHN)",
+  "country": "CHN",
+  "date": "2026-12-06",
+  "level": "Elite"
+ },
+ {
+  "name": "Semi Marathon International Tamansourt",
+  "venue": "Tamansourt (MAR)",
+  "country": "MAR",
+  "date": "2026-12-06",
+  "level": "Label"
+ },
+ {
+  "name": "Shanghai Marathon",
+  "venue": "Shanghai (CHN)",
+  "country": "CHN",
+  "date": "2026-12-06",
+  "level": "Platinum"
+ },
+ {
+  "name": "Shenzhen Marathon",
+  "venue": "Shenzhen (CHN)",
+  "country": "CHN",
+  "date": "2026-12-06",
+  "level": "Gold"
+ },
+ {
+  "name": "Xiamen Haicang Half Marathon",
+  "venue": "Xiamen (CHN)",
+  "country": "CHN",
+  "date": "2026-12-06",
+  "level": "Label"
+ },
+ {
+  "name": "ADNOC Abu Dhabi Marathon",
+  "venue": "Abu Dhabi (UAE)",
+  "country": "UAE",
+  "date": "2026-12-12",
+  "level": "Gold"
+ },
+ {
+  "name": "Kalakaua Merrie Mile",
+  "venue": "Honolulu, HI (USA)",
+  "country": "USA",
+  "date": "2026-12-12",
+  "level": "Label"
+ },
+ {
+  "name": "Langkawi International Half Marathon",
+  "venue": "Langkawi (MAS)",
+  "country": "MAS",
+  "date": "2026-12-12",
+  "level": "Label"
+ },
+ {
+  "name": "Sharqiyah International Race - 5km",
+  "venue": "Al Khobar (KSA)",
+  "country": "KSA",
+  "date": "2026-12-12",
+  "level": "Platinum"
+ },
+ {
+  "name": "Sharqiyah International Race - Half Marathon",
+  "venue": "Al Khobar (KSA)",
+  "country": "KSA",
+  "date": "2026-12-12",
+  "level": "Gold"
+ },
+ {
+  "name": "The Marathon Project",
+  "venue": "Rawhide Events Center, Chandler, AZ (USA)",
+  "country": "USA",
+  "date": "2026-12-12",
+  "level": "Label"
+ },
+ {
+  "name": "8th International Mersin Marathon",
+  "venue": "Mersin (TUR)",
+  "country": "TUR",
+  "date": "2026-12-13",
+  "level": "Elite"
+ },
+ {
+  "name": "Bajaj Pune Marathon",
+  "venue": "Pune (IND)",
+  "country": "IND",
+  "date": "2026-12-13",
+  "level": "Label"
+ },
+ {
+  "name": "JAL Honolulu Marathon",
+  "venue": "Honolulu, HI (USA)",
+  "country": "USA",
+  "date": "2026-12-13",
+  "level": "Label"
+ },
+ {
+  "name": "Medio Maraton Sevilla",
+  "venue": "Sevilla (ESP)",
+  "country": "ESP",
+  "date": "2026-12-13",
+  "level": "Label"
+ },
+ {
+  "name": "Scenic Half Marathon Nakhon Phanom",
+  "venue": "Nakhon Phanom (THA)",
+  "country": "THA",
+  "date": "2026-12-13",
+  "level": "Label"
+ },
+ {
+  "name": "3rd Lok Sahaita 10K Women's Run",
+  "venue": "Sukkur (PAK)",
+  "country": "PAK",
+  "date": "2026-12-20",
+  "level": "Label"
+ },
+ {
+  "name": "3rd Lok Sahaita Marathon",
+  "venue": "Sukkur (PAK)",
+  "country": "PAK",
+  "date": "2026-12-20",
+  "level": "Label"
+ },
+ {
+  "name": "Bangsaen21",
+  "venue": "Chon Buri (THA)",
+  "country": "THA",
+  "date": "2026-12-20",
+  "level": "Platinum"
+ },
+ {
+  "name": "Guangzhou Marathon",
+  "venue": "Guangzhou (CHN)",
+  "country": "CHN",
+  "date": "2026-12-20",
+  "level": "Gold"
+ },
+ {
+  "name": "Nanning Marathon",
+  "venue": "Nanning (CHN)",
+  "country": "CHN",
+  "date": "2026-12-20",
+  "level": "Elite"
+ },
+ {
+  "name": "Shenzhen Nanshan Half Marathon",
+  "venue": "Shenzhen (CHN)",
+  "country": "CHN",
+  "date": "2026-12-20",
+  "level": "Elite"
+ },
+ {
+  "name": "Taipei Marathon",
+  "venue": "Taipei City (TPE)",
+  "country": "TPE",
+  "date": "2026-12-20",
+  "level": "Gold"
+ },
+ {
+  "name": "Tata Steel World 25K Kolkata",
+  "venue": "Kolkata (IND)",
+  "country": "IND",
+  "date": "2026-12-20",
+  "level": "Gold"
+ },
+ {
+  "name": "54ème Corrida de Houilles",
+  "venue": "Houilles (FRA)",
+  "country": "FRA",
+  "date": "2026-12-27",
+  "level": "Label"
+ },
+ {
+  "name": "Fuzhou Marathona",
+  "venue": "Fuzhou (CHN)",
+  "country": "CHN",
+  "date": "2026-12-27",
+  "level": "Elite"
+ },
+ {
+  "name": "Shanghai Elite 10K Race",
+  "venue": "Shanghai (CHN)",
+  "country": "CHN",
+  "date": "2026-12-27",
+  "level": "Gold"
+ },
+ {
+  "name": "101ª Corrida Internacional de São Silvestre",
+  "venue": "São Paulo (BRA)",
+  "country": "BRA",
+  "date": "2026-12-31",
+  "level": "Label"
+ },
+ {
+  "name": "B100 Cursa dels Nassos",
+  "venue": "Barcelona (ESP)",
+  "country": "ESP",
+  "date": "2026-12-31",
+  "level": "Label"
+ },
+ {
+  "name": "BOclassic Alto Adige",
+  "venue": "Bolzano (ITA)",
+  "country": "ITA",
+  "date": "2026-12-31",
+  "level": "Label"
+ },
+ {
+  "name": "BOclassic Alto Adige - 10km",
+  "venue": "Bolzano (ITA)",
+  "country": "ITA",
+  "date": "2026-12-31",
+  "level": "Label"
+ },
+ {
+  "name": "LXII Nationale-Nederlanden San Silvestre Vallecana",
+  "venue": "Madrid (ESP)",
+  "country": "ESP",
+  "date": "2026-12-31",
+  "level": "Label"
+ }
+]

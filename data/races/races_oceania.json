@@ -1,0 +1,244 @@
+[
+ {
+  "id": "sydney",
+  "name_zh": "雪梨馬拉松",
+  "name_en": "TCS Sydney Marathon",
+  "country": "澳洲",
+  "city": "雪梨",
+  "region": "大洋洲",
+  "lat": -33.84,
+  "lon": 151.21,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": true,
+   "other": "2025 起列入世界馬拉松大滿貫"
+  },
+  "next_date": "2027-08-29",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "07:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-09-17",
+   "2024-09-15",
+   "2025-08-31",
+   "2026-08-30"
+  ],
+  "registration": {
+   "open": "2026-09-29",
+   "close": "2026-10-19",
+   "method": "抽籤",
+   "fee": "國際 AUD 330",
+   "note": "2027 屆公開抽籤已截止；另有旅行社與慈善名額"
+  },
+  "website": "https://www.sydneymarathon.com",
+  "course": {
+   "elevation_gain_m": 313,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "點對點",
+   "desc": "北雪梨起跑跨雪梨港灣大橋，市區起伏多，終點歌劇院",
+   "records": "男 2:04:42（2026）；女 2:18:22（2025）"
+  },
+  "travel": {
+   "airport": "SYD",
+   "direct_from_tpe": true,
+   "flight_hours": 9.0,
+   "airlines": "華航、長榮等直飛",
+   "transport": "機場線約 15 分鐘至市中心",
+   "est_flight_twd": "20,000–35,000（估計）"
+  },
+  "articles": [],
+  "notes": "南半球冬末春初涼爽；中籤難"
+ },
+ {
+  "id": "melbourne",
+  "name_zh": "墨爾本馬拉松",
+  "name_en": "Melbourne Marathon",
+  "country": "澳洲",
+  "city": "墨爾本",
+  "region": "大洋洲",
+  "lat": -37.82,
+  "lon": 144.97,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-10-10",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:15",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-15",
+   "2024-10-13",
+   "2025-10-12",
+   "2026-10-11"
+  ],
+  "registration": {
+   "open": "約 2027 年 4–5 月",
+   "close": "額滿即止",
+   "method": "抽籤",
+   "fee": "國際 AUD 295（2026）",
+   "note": null
+  },
+  "website": "https://melbournemarathon.com.au",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "2026 起新賽道爬升減少約 20%，終點 MCG",
+   "records": "男 2:09:10（2026）"
+  },
+  "travel": {
+   "airport": "MEL",
+   "direct_from_tpe": null,
+   "flight_hours": 9.5,
+   "airlines": "華航等（或經雪梨/布里斯本轉機）",
+   "transport": "SkyBus 約 30 分鐘至市區",
+   "est_flight_twd": "20,000–35,000（估計）"
+  },
+  "articles": [],
+  "notes": "十月中旬春季；2027 日期未正式公布"
+ },
+ {
+  "id": "goldcoast",
+  "name_zh": "黃金海岸馬拉松",
+  "name_en": "Gold Coast Marathon",
+  "country": "澳洲",
+  "city": "黃金海岸",
+  "region": "大洋洲",
+  "lat": -27.97,
+  "lon": 153.42,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-07-04",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:15",
+   "half": "06:15"
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-07-02",
+   "2024-07-07",
+   "2025-07-06",
+   "2026-07-05"
+  ],
+  "registration": {
+   "open": "2026-12-08",
+   "close": "2027-01-08",
+   "method": "抽籤",
+   "fee": "全馬 AUD 235（2026）",
+   "note": "半馬在週六、全馬在週日"
+  },
+  "website": "https://goldcoastmarathon.com.au",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": 62,
+   "flat_score": 5,
+   "type": "折返",
+   "desc": "沿海濱道路南北折返，極平坦 PB 賽道",
+   "records": "男 2:06:20（2026）"
+  },
+  "travel": {
+   "airport": "OOL/BNE",
+   "direct_from_tpe": false,
+   "flight_hours": 9.5,
+   "airlines": "華航直飛布里斯本，再轉車",
+   "transport": "布里斯本機場搭火車/巴士約 1.5 小時至黃金海岸",
+   "est_flight_twd": "18,000–32,000（估計）"
+  },
+  "articles": [],
+  "notes": "南半球冬季清晨涼爽，適合 PB"
+ },
+ {
+  "id": "auckland",
+  "name_zh": "奧克蘭馬拉松",
+  "name_en": "Auckland Marathon",
+  "country": "紐西蘭",
+  "city": "奧克蘭",
+  "region": "大洋洲",
+  "lat": -36.83,
+  "lon": 174.8,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "波士頓資格賽"
+  },
+  "next_date": "2027-10-31",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": "06:50"
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "2027 屆尚未開放報名"
+  },
+  "website": "https://aucklandmarathon.co.nz",
+  "course": {
+   "elevation_gain_m": 250,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "點對點",
+   "desc": "Devonport 起跑，跨奧克蘭港灣大橋，前 18K 起伏",
+   "records": "男 2:15:29（2026）；女 2:38:10（2025）"
+  },
+  "travel": {
+   "airport": "AKL",
+   "direct_from_tpe": true,
+   "flight_hours": 11.0,
+   "airlines": "華航直飛",
+   "transport": "機場至市區約 40 分鐘；起點 Devonport 需搭渡輪",
+   "est_flight_twd": "25,000–40,000（估計）"
+  },
+  "articles": [],
+  "notes": "跨港灣大橋為特色；日期為第三方資料"
+ }
+]

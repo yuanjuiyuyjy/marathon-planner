@@ -1,0 +1,1571 @@
+[
+ {
+  "id": "boston",
+  "name_zh": "波士頓馬拉松",
+  "name_en": "Boston Marathon",
+  "country": "美國",
+  "city": "波士頓",
+  "region": "北美",
+  "lat": 42.23,
+  "lon": -71.52,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": true,
+   "other": "全球最古老年度馬拉松；須達 BQ 資格"
+  },
+  "next_date": "2027-04-19",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:37",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-04-18",
+   "2023-04-17",
+   "2024-04-15",
+   "2025-04-21",
+   "2026-04-20"
+  ],
+  "registration": {
+   "open": "2026-09-14",
+   "close": "2026-09-18",
+   "method": "資格賽",
+   "fee": "US$270（錄取者）",
+   "note": "2027 屆報名已截止；資格窗口自 2025-09-13 起，18–34 歲男 2:55、女 3:25，依超出標準秒數錄取；另有慈善／旅行社名額"
+  },
+  "website": "https://www.baa.org/",
+  "course": {
+   "elevation_gain_m": 250,
+   "elevation_range_m": 140,
+   "flat_score": 3,
+   "type": "點對點",
+   "desc": "Hopkinton 至 Boylston St 淨下坡，前段下坡傷股四頭肌，32 km 前後牛頓丘陵與心碎坡",
+   "records": "男 2:03:02（2011，非紀錄認可賽道）；女 2:17:22（2025）"
+  },
+  "travel": {
+   "airport": "BOS",
+   "direct_from_tpe": false,
+   "flight_hours": 19,
+   "airlines": "長榮/華航經舊金山、西雅圖、紐約或芝加哥轉機",
+   "transport": "機場→市區地鐵約 20 分；賽日清晨由 Boston Common 搭校車至 Hopkinton 起點",
+   "est_flight_twd": "35,000–60,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "2016 Boston Marathon，最暖心的世界大賽",
+    "url": "https://www.businessweekly.com.tw/style/blog/15127",
+    "source": "商業周刊部落格"
+   },
+   {
+    "title": "The Magic of a 130-Year-Old Marathon",
+    "url": "https://us.trip.com/moments/lowell-35397/",
+    "source": "Trip.com Moments"
+   }
+  ],
+  "notes": "四月週一（愛國者日）舉行；起跑時間為菁英男子，大眾分波 10:00 起；天氣變化大（熱浪或冷雨）"
+ },
+ {
+  "id": "chicago",
+  "name_zh": "芝加哥馬拉松",
+  "name_en": "Bank of America Chicago Marathon",
+  "country": "美國",
+  "city": "芝加哥",
+  "region": "北美",
+  "lat": 41.88,
+  "lon": -87.62,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": true,
+   "other": "六大最平坦 PB 賽道"
+  },
+  "next_date": "2027-10-10",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "07:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6.5h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-10-09",
+   "2023-10-08",
+   "2024-10-13",
+   "2025-10-12",
+   "2026-10-11"
+  ],
+  "registration": {
+   "open": "2026-10-08",
+   "close": "2026-10-29",
+   "method": "混合",
+   "fee": "美國 US$250（國際跑者費用較高）",
+   "note": "非保證名額抽籤 2026-12-08 公布；可用年齡組資格成績保證入選，或旅行社／慈善名額"
+  },
+  "website": "https://www.chicagomarathon.com/",
+  "course": {
+   "elevation_gain_m": 75,
+   "elevation_range_m": 15,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "幾乎全平，起終點 Grant Park，穿越 29 個社區；高樓區 GPS 易飄、轉角多",
+   "records": "男 2:00:35（2023）"
+  },
+  "travel": {
+   "airport": "ORD",
+   "direct_from_tpe": true,
+   "flight_hours": 14,
+   "airlines": "長榮直飛；其他經西岸轉機",
+   "transport": "機場→市區 CTA 藍線約 45 分；起點 Grant Park",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "我的第一次芝加哥馬拉松：3:51:19，以及成績之外的事",
+    "url": "https://rundida.com/zh/stories/chicago-marathon-2026/",
+    "source": "rundida"
+   },
+   {
+    "title": "世界七大滿貫賽事！芝加哥馬拉松8日行程跑完順便玩城市",
+    "url": "https://www.dcard.tw/@mabali/post/261708001",
+    "source": "Dcard"
+   },
+   {
+    "title": "Chicago Marathon 2025",
+    "url": "https://nicolaus93.github.io/chicago_marathon",
+    "source": "個人部落格"
+   }
+  ],
+  "notes": "十月天氣通常涼爽，但偶有高溫年；抽籤競爭激烈"
+ },
+ {
+  "id": "nyc",
+  "name_zh": "紐約馬拉松",
+  "name_en": "TCS New York City Marathon",
+  "country": "美國",
+  "city": "紐約",
+  "region": "北美",
+  "lat": 40.6,
+  "lon": -74.06,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": true,
+   "other": "全球最大馬拉松（5 萬人以上）"
+  },
+  "next_date": "2027-11-07",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "09:10",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-11-06",
+   "2023-11-05",
+   "2024-11-03",
+   "2025-11-02",
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": "約 2027-02",
+   "close": "約 2027-02 下旬",
+   "method": "混合",
+   "fee": "2026 年非會員／海外 US$331（2027 未公布）",
+   "note": "抽籤中籤率極低（約 1–3%）；海外跑者多透過官方旅行社或慈善名額；起跑時間為第一波，分多波至約 11:00"
+  },
+  "website": "https://www.nyrr.org/tcsnycmarathon",
+  "course": {
+   "elevation_gain_m": 250,
+   "elevation_range_m": 80,
+   "flat_score": 3,
+   "type": "點對點",
+   "desc": "史泰登島起跑經五座大橋穿越五大區，起點韋拉札諾橋為最大爬坡，後段第五大道與中央公園起伏",
+   "records": "男 2:04:58（2023）；女 2:22:31（2003）"
+  },
+  "travel": {
+   "airport": "JFK",
+   "direct_from_tpe": true,
+   "flight_hours": 16,
+   "airlines": "長榮、華航、星宇直飛紐約",
+   "transport": "機場→曼哈頓 AirTrain+地鐵約 1 小時；賽日清晨搭渡輪或巴士到史泰登島",
+   "est_flight_twd": "35,000–55,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "紐約馬拉松開跑 數千華人熱情參賽",
+    "url": "https://www.worldjournal.com/wj/story/121382/9113578",
+    "source": "世界日報"
+   },
+   {
+    "title": "A Local's Guide to the New York City Marathon",
+    "url": "https://worldathletics.org/spikes/news/locals-guide-new-york-city-marathon",
+    "source": "World Athletics Spikes"
+   },
+   {
+    "title": "Running the New York Marathon",
+    "url": "https://medium.com/@gareth.richards0103/running-the-new-york-marathon-506ba341079f",
+    "source": "Medium"
+   }
+  ],
+  "notes": "11 月初偏涼；橋多坡多不易 PB，等候起跑時間長需保暖衣物"
+ },
+ {
+  "id": "losangeles",
+  "name_zh": "洛杉磯馬拉松",
+  "name_en": "ASICS Los Angeles Marathon",
+  "country": "美國",
+  "city": "洛杉磯",
+  "region": "北美",
+  "lat": 34.07,
+  "lon": -118.24,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "Stadium to the Stars 路線；BQ 資格賽"
+  },
+  "next_date": "2027-03-07",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "07:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6.5h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-19",
+   "2024-03-17",
+   "2025-03-16",
+   "2026-03-08"
+  ],
+  "registration": {
+   "open": "已開放",
+   "close": "2027-01-31（個人化號碼布）或額滿",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "費用隨階段調漲；亦可走 Team TMF 慈善名額"
+  },
+  "website": "https://www.mccourtfoundation.org/event/los-angeles-marathon/",
+  "course": {
+   "elevation_gain_m": 287,
+   "elevation_range_m": 130,
+   "flat_score": 3,
+   "type": "點對點",
+   "desc": "道奇球場起跑經好萊塢、比佛利山至 Century City，前段下坡、中段多起伏",
+   "records": "男 2:06:35（2011）"
+  },
+  "travel": {
+   "airport": "LAX",
+   "direct_from_tpe": true,
+   "flight_hours": 12,
+   "airlines": "長榮、華航、星宇直飛",
+   "transport": "機場→市區 FlyAway 巴士約 40 分；起點道奇球場有接駁",
+   "est_flight_twd": "22,000–40,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "LA Marathon Course and Tips",
+    "url": "https://runtothefinish.com/la-marathon-course-and-tips/",
+    "source": "Run to the Finish"
+   }
+  ],
+  "notes": "三月南加州早晨涼、中午可能偏熱；台灣直飛方便"
+ },
+ {
+  "id": "houston",
+  "name_zh": "休士頓馬拉松",
+  "name_en": "Chevron Houston Marathon",
+  "country": "美國",
+  "city": "休士頓",
+  "region": "北美",
+  "lat": 29.76,
+  "lon": -95.36,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "全美最快賽道之一"
+  },
+  "next_date": "2027-01-17",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:55",
+   "half": "06:55"
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": "4h"
+  },
+  "past_dates": [
+   "2023-01-15",
+   "2024-01-14",
+   "2025-01-19",
+   "2026-01-18"
+  ],
+  "registration": {
+   "open": "2026-01-11",
+   "close": "已額滿",
+   "method": "先搶先贏",
+   "fee": "全馬 US$210、半馬 US$185（最後階段）",
+   "note": "2027 全馬／半馬已售罄，僅剩慈善名額；2028 屆預計 2027 年 1 月開放"
+  },
+  "website": "https://www.chevronhoustonmarathon.com/",
+  "course": {
+   "elevation_gain_m": 60,
+   "elevation_range_m": 20,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "幾乎全平（總爬升 <200 ft），起終點 George R. Brown 會議中心",
+   "records": "男 2:05:45（2026）；女 2:19:12（2022）"
+  },
+  "travel": {
+   "airport": "IAH",
+   "direct_from_tpe": true,
+   "flight_hours": 14,
+   "airlines": "長榮直飛休士頓",
+   "transport": "機場→市區約 40 分車程；起點市中心",
+   "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Chevron Houston Marathon 2027: What to know",
+    "url": "https://abc13.com/post/chevron-houston-marathon-2027-what-know-plan-run-full-race-aramco-half-are-5k/19221034/",
+    "source": "ABC13"
+   }
+  ],
+  "notes": "一月氣溫多半涼爽但偶有濕熱年；報名開放後很快額滿"
+ },
+ {
+  "id": "honolulu",
+  "name_zh": "檀香山馬拉松",
+  "name_en": "JAL Honolulu Marathon",
+  "country": "美國",
+  "city": "檀香山",
+  "region": "北美",
+  "lat": 21.29,
+  "lon": -157.85,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "無關門時間；日本／台灣跑者熱門"
+  },
+  "next_date": "2026-12-13",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "05:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "無關門",
+   "half": null
+  },
+  "past_dates": [
+   "2022-12-11",
+   "2023-12-10",
+   "2024-12-08",
+   "2025-12-14"
+  ],
+  "registration": {
+   "open": "2026-02",
+   "close": "2026-12-03",
+   "method": "先搶先贏",
+   "fee": "海外 US$190–320（依階段）",
+   "note": "2027 屆（2027-12-12）報名 2026-12-14 開放"
+  },
+  "website": "https://www.honolulumarathon.org/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": 38,
+   "flat_score": 3.5,
+   "type": "折返",
+   "desc": "Ala Moana 起跑、威基基、兩度爬鑽石頭山後往夏威夷凱折返，終點 Kapiolani 公園",
+   "records": "男 2:07:59；女 2:22:15"
+  },
+  "travel": {
+   "airport": "HNL",
+   "direct_from_tpe": true,
+   "flight_hours": 9,
+   "airlines": "華航直飛；或經日本轉機",
+   "transport": "機場→威基基約 30 分車程；起點 Ala Moana 步行可達",
+   "est_flight_twd": "18,000–35,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Honolulu Marathon Race Report – Jonathan Cheng",
+    "url": "https://teamrunrun.com/honolulu-marathon-race-report-jonathan-cheng/",
+    "source": "Team RunRun"
+   },
+   {
+    "title": "Honolulu Marathon runners begin recovery after soggy race",
+    "url": "https://www.hawaiinewsnow.com/2025/12/16/honolulu-marathon-runners-begin-recovery-after-soggy-race/",
+    "source": "Hawaii News Now"
+   }
+  ],
+  "notes": "清晨 5 點黑暗中起跑、後段濕熱日曬；適合首馬或旅遊跑；2026 屆即將於 12/13 舉行"
+ },
+ {
+  "id": "toronto",
+  "name_zh": "多倫多湖濱馬拉松",
+  "name_en": "TCS Toronto Waterfront Marathon",
+  "country": "加拿大",
+  "city": "多倫多",
+  "region": "北美",
+  "lat": 43.65,
+  "lon": -79.38,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "加拿大全國馬拉松錦標賽"
+  },
+  "next_date": "2027-10-17",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "08:00",
+   "half": "08:00"
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-10-16",
+   "2023-10-15",
+   "2024-10-20",
+   "2025-10-19",
+   "2026-10-18"
+  ],
+  "registration": {
+   "open": "已開放",
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "全馬 C$223.25（含稅，階段價）",
+   "note": null
+  },
+  "website": "https://www.torontowaterfrontmarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "折返",
+   "desc": "市政廳起跑，沿湖濱東西向多段折返，大致平坦",
+   "records": "男 2:05:00（2019）"
+  },
+  "travel": {
+   "airport": "YYZ",
+   "direct_from_tpe": true,
+   "flight_hours": 14,
+   "airlines": "長榮直飛多倫多",
+   "transport": "機場→市區 UP Express 約 25 分",
+   "est_flight_twd": "30,000–45,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Leonard Langat and Leah Jeruto Win the 2026 Toronto Waterfront Marathon",
+    "url": "https://marathonhandbook.com/toronto-waterfront-marathon-results/",
+    "source": "Marathon Handbook"
+   }
+  ],
+  "notes": "2027 日期來源不一（10/16 週六或 10/17 週日），起跑時間沿用往年需再確認；十月中涼爽"
+ },
+ {
+  "id": "vancouver",
+  "name_zh": "溫哥華馬拉松",
+  "name_en": "BMO Vancouver Marathon",
+  "country": "加拿大",
+  "city": "溫哥華",
+  "region": "北美",
+  "lat": 49.24,
+  "lon": -123.11,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "AIMS 丈量認證；景觀路線（Stanley Park）"
+  },
+  "next_date": "2027-05-02",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "08:30",
+   "half": "07:00"
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-05-07",
+   "2024-05-05",
+   "2025-05-04",
+   "2026-05-03"
+  ],
+  "registration": {
+   "open": "已開放",
+   "close": "額滿為止",
+   "method": "先搶先贏",
+   "fee": "全馬 C$155 起（未稅，階段價）",
+   "note": "Race Roster 報名，有國際跑者專頁"
+  },
+  "website": "https://bmovanmarathon.ca/",
+  "course": {
+   "elevation_gain_m": 251,
+   "elevation_range_m": 100,
+   "flat_score": 3.5,
+   "type": "點對點",
+   "desc": "伊莉莎白女王公園起跑，UBC 一帶持續爬坡，後經海岸、史丹利公園至市中心，整體淨下坡約 63 m",
+   "records": null
+  },
+  "travel": {
+   "airport": "YVR",
+   "direct_from_tpe": true,
+   "flight_hours": 11,
+   "airlines": "長榮、華航直飛",
+   "transport": "機場→市區 Canada Line 約 25 分",
+   "est_flight_twd": "22,000–35,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "BMO Vancouver Marathon Guide",
+    "url": "https://fatmarathoner.com/bmo-vancouver-marathon-guide/",
+    "source": "FatMarathoner"
+   }
+  ],
+  "notes": "五月初氣候涼爽；台灣直飛便利、時差相對友善"
+ },
+ {
+  "id": "ottawa",
+  "name_zh": "渥太華馬拉松",
+  "name_en": "Tamarack Ottawa International Marathon",
+  "country": "加拿大",
+  "city": "渥太華",
+  "region": "北美",
+  "lat": 45.42,
+  "lon": -75.69,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "加拿大最大路跑週末"
+  },
+  "next_date": "2027-05-30",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "07:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "7h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-05-28",
+   "2024-05-26",
+   "2025-05-25"
+  ],
+  "registration": {
+   "open": null,
+   "close": "額滿為止",
+   "method": "先搶先贏",
+   "fee": "C$180 + HST",
+   "note": "2026 屆提前額滿"
+  },
+  "website": "https://www.runottawa.ca/",
+  "course": {
+   "elevation_gain_m": 201,
+   "elevation_range_m": 27,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "市政廳起跑，沿運河及跨河至魁北克省 Gatineau，大致平坦",
+   "records": "男 2:06:04；女 2:22:17（2018）"
+  },
+  "travel": {
+   "airport": "YOW",
+   "direct_from_tpe": false,
+   "flight_hours": 17,
+   "airlines": "經溫哥華或多倫多轉機",
+   "transport": "機場→市區約 20 分車程",
+   "est_flight_twd": "35,000–50,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "五月底偶有高溫；可搭配多倫多／蒙特婁旅遊"
+ },
+ {
+  "id": "cim",
+  "name_zh": "加州國際馬拉松",
+  "name_en": "California International Marathon (CIM)",
+  "country": "美國",
+  "city": "沙加緬度",
+  "region": "北美",
+  "lat": 38.68,
+  "lon": -121.18,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": "BQ 熱門賽道；2026 為美國全國馬拉松錦標賽"
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "07:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-12-04",
+   "2023-12-03",
+   "2024-12-08",
+   "2025-12-07",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "2027 報名資訊未公布"
+  },
+  "website": "https://runsra.org/california-international-marathon/",
+  "course": {
+   "elevation_gain_m": 100,
+   "elevation_range_m": 110,
+   "flat_score": 4.5,
+   "type": "點對點",
+   "desc": "Folsom 至州議會大廈，淨下坡約 100 m 並有小起伏，著名 PB／BQ 賽道",
+   "records": "男 2:07:35（2024）；女 2:22:28（2026）"
+  },
+  "travel": {
+   "airport": "SMF",
+   "direct_from_tpe": false,
+   "flight_hours": 14,
+   "airlines": "長榮、華航、星宇直飛舊金山再轉乘",
+   "transport": "舊金山→沙加緬度車程約 1.5–2 小時；賽日清晨巴士送往 Folsom 起點",
+   "est_flight_twd": "25,000–40,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Kassie Parker Breaks the CIM Course Record in Her Marathon Debut",
+    "url": "https://marathonhandbook.com/cim-2026-parker-iverson-recap/",
+    "source": "Marathon Handbook"
+   }
+  ],
+  "notes": "每年十二月第一個週日；起跑時間沿用往年，需確認；清晨冷涼適合 PB"
+ },
+ {
+  "id": "twincities",
+  "name_zh": "雙城馬拉松",
+  "name_en": "Medtronic Twin Cities Marathon",
+  "country": "美國",
+  "city": "明尼亞波利斯／聖保羅",
+  "region": "北美",
+  "lat": 44.98,
+  "lon": -93.27,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": null,
+   "wmm": false,
+   "other": "號稱全美最美城市馬拉松"
+  },
+  "next_date": "2027-10-17",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "08:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6.5h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-10-02",
+   "2024-10-06",
+   "2025-10-05",
+   "2026-10-04"
+  ],
+  "registration": {
+   "open": "2027-03-02",
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "2027 起改至十月中旬舉辦（避開高溫）；日期待許可確認"
+  },
+  "website": "https://www.tcmevents.org/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "點對點",
+   "desc": "明尼亞波利斯市區起跑經湖區、沿密西西比河，32 km 後 Summit Ave 長緩坡至聖保羅州議會",
+   "records": "女 2:25:26（2026）"
+  },
+  "travel": {
+   "airport": "MSP",
+   "direct_from_tpe": false,
+   "flight_hours": 17,
+   "airlines": "經西雅圖、舊金山等轉機",
+   "transport": "機場→市區輕軌約 25 分",
+   "est_flight_twd": "30,000–45,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Twin Cities Marathon Moves to Mid-October After Years of Heat",
+    "url": "https://marathonhandbook.com/twin-cities-marathon-moves-to-mid-october-after-years-of-heat/",
+    "source": "Marathon Handbook"
+   }
+  ],
+  "notes": "2023 年因高溫取消；2027 起改至十月中旬"
+ },
+ {
+  "id": "mexicocity",
+  "name_zh": "墨西哥城馬拉松",
+  "name_en": "Maratón de la Ciudad de México Telcel",
+  "country": "墨西哥",
+  "city": "墨西哥城",
+  "region": "中南美",
+  "lat": 19.33,
+  "lon": -99.19,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "高原馬拉松（海拔約 2,240 m）；BQ 資格賽；拉美首個金標"
+  },
+  "next_date": "2027-08-29",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-08-28",
+   "2023-08-27",
+   "2024-08-25",
+   "2025-08-31",
+   "2026-08-30"
+  ],
+  "registration": {
+   "open": "約 2027-02",
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "2026 年外國人約 US$125",
+   "note": "通常數月前額滿；獎牌一套拼字主題很有名"
+  },
+  "website": "https://maraton.cdmx.gob.mx/",
+  "course": {
+   "elevation_gain_m": 187,
+   "elevation_range_m": 70,
+   "flat_score": 3,
+   "type": "點對點",
+   "desc": "UNAM 奧林匹克體育場起跑，經 Insurgentes、改革大道、Polanco，終點憲法廣場；高海拔、約 5 km 石板路",
+   "records": "男 2:08:23（2023）；女 2:25:04（2022）"
+  },
+  "travel": {
+   "airport": "MEX",
+   "direct_from_tpe": false,
+   "flight_hours": 20,
+   "airlines": "經洛杉磯、舊金山、休士頓轉機",
+   "transport": "機場→市區約 30–45 分車程；起點 UNAM 有地鐵／Metrobús",
+   "est_flight_twd": "40,000–60,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Mexico City Marathon Guide",
+    "url": "https://fatmarathoner.com/mexico-city-marathon/",
+    "source": "FatMarathoner"
+   }
+  ],
+  "notes": "八月底雨季；高海拔影響成績，建議提早數日到達適應；日期與起跑時間依往年推估"
+ },
+ {
+  "id": "buenosaires",
+  "name_zh": "布宜諾斯艾利斯馬拉松",
+  "name_en": "Maratón Internacional de Buenos Aires",
+  "country": "阿根廷",
+  "city": "布宜諾斯艾利斯",
+  "region": "中南美",
+  "lat": -34.58,
+  "lon": -58.4,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "南美最大、最快馬拉松之一（WA 標章賽，等級待確認）"
+  },
+  "next_date": "2027-09-19",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "07:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-09-24",
+   "2024-09-22",
+   "2025-09-21",
+   "2026-09-20"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "2026 屆有 1.6 萬人、約三分之一來自海外"
+  },
+  "website": "https://maratondebuenosaires.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "巴勒莫公園一帶起終點，市區平坦路線",
+   "records": "女 2:23:31（2026）"
+  },
+  "travel": {
+   "airport": "EZE",
+   "direct_from_tpe": false,
+   "flight_hours": 30,
+   "airlines": "經美國或歐洲、中東轉機",
+   "transport": "Ezeiza 機場→市區約 45–60 分車程",
+   "est_flight_twd": "50,000–80,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Buenos Aires, destino runner: uno de cada tres maratonistas llegó del exterior",
+    "url": "https://www.forbesargentina.com/lifestyle/buenos-aires-destino-runner-uno-cada-tres-maratonistas-llego-exterior-n98347",
+    "source": "Forbes Argentina"
+   }
+  ],
+  "notes": "南半球初春，氣溫適中；起跑時間依往年，需確認"
+ },
+ {
+  "id": "santiago",
+  "name_zh": "聖地牙哥馬拉松（智利）",
+  "name_en": "Maratón de Santiago",
+  "country": "智利",
+  "city": "聖地牙哥",
+  "region": "中南美",
+  "lat": -33.44,
+  "lon": -70.65,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "WA 標章賽（等級待確認）；可眺望安地斯山"
+  },
+  "next_date": "2027-05-16",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-04-23",
+   "2024-04-28",
+   "2025-04-27"
+  ],
+  "registration": {
+   "open": "2026-10-15",
+   "close": "額滿為止",
+   "method": "先搶先贏",
+   "fee": "非居民外國人 US$138",
+   "note": "全馬名額上限 11,000"
+  },
+  "website": "https://www.maratondesantiago.cl/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "城市單圈",
+   "desc": "市中心起終點，緩起伏市區路線",
+   "records": null
+  },
+  "travel": {
+   "airport": "SCL",
+   "direct_from_tpe": false,
+   "flight_hours": 30,
+   "airlines": "經美國或歐洲、中東轉機",
+   "transport": "機場→市區約 30 分車程",
+   "est_flight_twd": "50,000–80,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Comienza la venta general de cupos para la Maratón de Santiago 2027",
+    "url": "https://www.theclinic.cl/2026/10/15/comienza-la-venta-general-de-cupos-para-la-maraton-de-santiago-2027-revisa-los-valores-y-requisitos/",
+    "source": "The Clinic"
+   }
+  ],
+  "notes": "2027 由四月改至五月中，南半球秋季；起跑時間未查到"
+ },
+ {
+  "id": "rio",
+  "name_zh": "里約馬拉松",
+  "name_en": "Maratona do Rio",
+  "country": "巴西",
+  "city": "里約熱內盧",
+  "region": "中南美",
+  "lat": -22.91,
+  "lon": -43.17,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "2027 為 25 週年；拉美最大路跑嘉年華之一"
+  },
+  "next_date": "2027-05-30",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-06-07"
+  ],
+  "registration": {
+   "open": "2026-08-31",
+   "close": "2026-09-13",
+   "method": "抽籤",
+   "fee": "R$359（中籤者，另加手續費）",
+   "note": "全馬先抽籤，另有贊助商預售、外國跑者窗口"
+  },
+  "website": "https://www.maratonadorio.com.br/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "沿海濱大道經 Copacabana、Flamengo 等海灘，大致平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "GIG",
+   "direct_from_tpe": false,
+   "flight_hours": 30,
+   "airlines": "經美國、歐洲或中東轉機",
+   "transport": "機場→南區海灘約 40–60 分車程",
+   "est_flight_twd": "50,000–80,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Maratona do Rio 2027 abre inscrições para o Desafio 21K + 42K e a meia maratona",
+    "url": "https://brasilturis.com.br/2026/10/14/maratona-rio-2027-inscricoes-desafio-21k-42k/",
+    "source": "Brasil Turis"
+   }
+  ],
+  "notes": "賽事週末 2027-05-27～30，全馬日期依往年慣例推估為週日 5/30；溼熱、需注意治安"
+ },
+ {
+  "id": "lima",
+  "name_zh": "利馬馬拉松",
+  "name_en": "Lima 42K (adidas Rímac Lima Marathon)",
+  "country": "秘魯",
+  "city": "利馬",
+  "region": "中南美",
+  "lat": -12.12,
+  "lon": -77.03,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-05-23",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2026-05-24"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.lima42k.com/",
+  "course": {
+   "elevation_gain_m": 220,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "城市單圈",
+   "desc": "濱海區 Miraflores 一帶，終點甘迺迪公園，小幅起伏",
+   "records": null
+  },
+  "travel": {
+   "airport": "LIM",
+   "direct_from_tpe": false,
+   "flight_hours": 28,
+   "airlines": "經美國轉機",
+   "transport": "機場→Miraflores 約 45–60 分車程",
+   "est_flight_twd": "50,000–75,000（來回經濟艙，估計）"
+  },
+  "articles": [],
+  "notes": "2027 日期未公布，依往年五月下旬週日推估；官網網址未經查證"
+ },
+ {
+  "id": "dubai",
+  "name_zh": "杜拜馬拉松",
+  "name_en": "Dubai Marathon",
+  "country": "阿拉伯聯合大公國",
+  "city": "杜拜",
+  "region": "中東非洲",
+  "lat": 25.1,
+  "lon": 55.17,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "以高額獎金、極速賽道著稱"
+  },
+  "next_date": "2027-01-17",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-02-12",
+   "2024-01-07",
+   "2026-02-01"
+  ],
+  "registration": {
+   "open": "2026-07",
+   "close": "額滿為止",
+   "method": "先搶先贏",
+   "fee": "US$150",
+   "note": "網路報名，不可退費轉讓"
+  },
+  "website": "https://www.dubaimarathon.org/",
+  "course": {
+   "elevation_gain_m": 10,
+   "elevation_range_m": 5,
+   "flat_score": 5,
+   "type": "折返",
+   "desc": "Al Sufouh Road 與 Jumeirah Beach Road 多段折返，幾乎全平",
+   "records": "男 2:03:34（2019）；女 2:16:07（2024）"
+  },
+  "travel": {
+   "airport": "DXB",
+   "direct_from_tpe": true,
+   "flight_hours": 9.5,
+   "airlines": "阿聯酋航空直飛",
+   "transport": "機場→市區地鐵約 30 分",
+   "est_flight_twd": "20,000–35,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Why the Dubai Marathon is a reminder of our humanity",
+    "url": "https://thenationalnews.com/arts/why-the-dubai-marathon-is-a-reminder-of-our-humanity-1.30280",
+    "source": "The National"
+   },
+   {
+    "title": "An expert's advice on running the Dubai Marathon",
+    "url": "https://www.khaleejtimes.com/sport/an-experts-advice-on-running-the-dubai-marathon",
+    "source": "Khaleej Times"
+   }
+  ],
+  "notes": "一月清晨約 15–20°C，日出後升溫快；直飛方便"
+ },
+ {
+  "id": "abudhabi",
+  "name_zh": "阿布達比馬拉松",
+  "name_en": "ADNOC Abu Dhabi Marathon",
+  "country": "阿拉伯聯合大公國",
+  "city": "阿布達比",
+  "region": "中東非洲",
+  "lat": 24.47,
+  "lon": 54.35,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2026-12-12",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "05:45",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-11-25",
+   "2023-12-15",
+   "2024-12-14",
+   "2025-12-13"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "2026 屆起點改至 Corniche"
+  },
+  "website": "https://www.adnocabudhabimarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "沿 Corniche、謝赫札耶德大清真寺、Qasr Al Hosn 等地標，平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "AUH",
+   "direct_from_tpe": false,
+   "flight_hours": 12,
+   "airlines": "經杜拜（阿聯酋）或曼谷等轉機；亦可飛杜拜再陸路 1.5 小時",
+   "transport": "機場→市區約 30 分車程",
+   "est_flight_twd": "20,000–35,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Abu Dhabi Marathon draws 37,000 participants",
+    "url": "https://www.khaleejtimes.com/sports/abu-dhabi-marathon-2025-37000-participants-prizes",
+    "source": "Khaleej Times"
+   }
+  ],
+  "notes": "2026 屆 12/12 即將舉行；起跑時間沿用 2025 年；部分往年日期依記憶需確認"
+ },
+ {
+  "id": "riyadh",
+  "name_zh": "利雅德馬拉松",
+  "name_en": "Riyadh Marathon",
+  "country": "沙烏地阿拉伯",
+  "city": "利雅德",
+  "region": "中東非洲",
+  "lat": 24.85,
+  "lon": 46.72,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": null
+  },
+  "next_date": "2027-02-06",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:25",
+   "half": "07:45"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-03-05",
+   "2024-02-10",
+   "2026-01-31"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "2026 年全馬 SAR 149",
+   "note": "2027 費用與報名日期未公布"
+  },
+  "website": "https://riyadhmarathon.org/",
+  "course": {
+   "elevation_gain_m": 95,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "多圈",
+   "desc": "Kingdom Arena 旁出發，全馬兩圈，緩起伏",
+   "records": "男 2:06:27（2022）；女 2:24:30（2023）（可能已被打破）"
+  },
+  "travel": {
+   "airport": "RUH",
+   "direct_from_tpe": false,
+   "flight_hours": 13,
+   "airlines": "經杜拜、阿布達比、杜哈或曼谷轉機",
+   "transport": "機場→市區約 40 分車程",
+   "est_flight_twd": "25,000–40,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Riyadh Marathon 2027: The Complete Guide for International Runners",
+    "url": "https://fatmarathoner.com/riyadh-marathon-guide/",
+    "source": "FatMarathoner"
+   }
+  ],
+  "notes": "部分清單仍列 2027-01-30，官方最新為 2/6；起跑時間沿用 2026"
+ },
+ {
+  "id": "doha",
+  "name_zh": "杜哈馬拉松",
+  "name_en": "Doha Marathon by Ooredoo",
+  "country": "卡達",
+  "city": "杜哈",
+  "region": "中東非洲",
+  "lat": 25.3,
+  "lon": 51.53,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": false,
+   "other": "2027 屆傳獲 WA 白金標（亦有報導稱金標）"
+  },
+  "next_date": "2027-01-15",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2024-02-16",
+   "2026-01-16"
+  ],
+  "registration": {
+   "open": "2026-06",
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "全馬 QAR 295",
+   "note": null
+  },
+  "website": "https://www.dohamarathonooredoo.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "Sheraton Hotel Park 起終點，沿 Corniche 經 Souq Waqif、舊港，2027 新路線無重複圈",
+   "records": "男 2:05:40（2026）"
+  },
+  "travel": {
+   "airport": "DOH",
+   "direct_from_tpe": false,
+   "flight_hours": 12,
+   "airlines": "卡達航空經曼谷等轉機，或經杜拜",
+   "transport": "機場→市區約 20 分車程／地鐵",
+   "est_flight_twd": "22,000–38,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Doha Marathon 2027: Registration, Route & Closures",
+    "url": "https://www.qatarliving.com/en/article/doha-marathon-registration-route-road-closures",
+    "source": "Qatar Living"
+   }
+  ],
+  "notes": "週五舉辦；標章等級來源衝突，需以 WA 名單確認"
+ },
+ {
+  "id": "capetown",
+  "name_zh": "開普敦馬拉松",
+  "name_en": "Sanlam Cape Town Marathon",
+  "country": "南非",
+  "city": "開普敦",
+  "region": "中東非洲",
+  "lat": -33.9,
+  "lon": 18.41,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": true,
+   "other": "2026-06 確認為第八個 Abbott WMM，2027 為首屆大滿貫"
+  },
+  "next_date": "2027-05-23",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": "6.5h",
+   "half": null
+  },
+  "past_dates": [
+   "2022-10-16",
+   "2023-10-15",
+   "2024-10-20",
+   "2026-05-24"
+  ],
+  "registration": {
+   "open": "2026-06-10",
+   "close": "2026-06-24",
+   "method": "混合",
+   "fee": null,
+   "note": "2027 抽籤已截止；國際跑者可透過官方旅行社（2026-06-26 起先搶先贏）或慈善名額"
+  },
+  "website": "https://www.capetownmarathon.com/",
+  "course": {
+   "elevation_gain_m": 270,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "城市單圈",
+   "desc": "Green Point 起終點，經南郊、市中心，31 km 公司花園爬坡，後段 Sea Point 海濱折返；強風因素",
+   "records": "男 2:04:55（2026）；女 2:22:22（2024）"
+  },
+  "travel": {
+   "airport": "CPT",
+   "direct_from_tpe": false,
+   "flight_hours": 20,
+   "airlines": "經杜拜、杜哈、新加坡或香港轉機",
+   "transport": "機場→市區約 20–30 分車程",
+   "est_flight_twd": "40,000–65,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Cape Town Marathon 2026: Esa and Dida",
+    "url": "https://worldathletics.org/news/report/cape-town-marathon-2026-esa-dida-kipchoge",
+    "source": "World Athletics"
+   },
+   {
+    "title": "Cape Town Marathon Guide",
+    "url": "https://marathonhandbook.com/cape-town-marathon/",
+    "source": "Marathon Handbook"
+   }
+  ],
+  "notes": "2025 年因強風賽前取消；2026 起由十月移至五月（南半球秋季）"
+ },
+ {
+  "id": "lagos",
+  "name_zh": "拉各斯馬拉松",
+  "name_en": "Access Bank Lagos City Marathon",
+  "country": "奈及利亞",
+  "city": "拉各斯",
+  "region": "中東非洲",
+  "lat": 6.5,
+  "lon": 3.36,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "非洲首個金標全馬"
+  },
+  "next_date": "2027-02-13",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2024-02-10",
+   "2026-02-14"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": "往年國際跑者免費（2027 待確認）",
+   "note": "需簽證；2026-10 時報名尚未開放"
+  },
+  "website": "https://lagoscitymarathon.com/",
+  "course": {
+   "elevation_gain_m": 140,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "國家體育場至 Eko Atlantic，跨 Third Mainland 長橋與 Lekki-Ikoyi 橋，其餘平坦",
+   "records": "男 2:10:23（2020）；女 2:31:40（2020）（可能已更新）"
+  },
+  "travel": {
+   "airport": "LOS",
+   "direct_from_tpe": false,
+   "flight_hours": 22,
+   "airlines": "經杜拜、杜哈或伊斯坦堡轉機",
+   "transport": "機場→維多利亞島約 1 小時以上（交通壅塞）",
+   "est_flight_twd": "45,000–70,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Lagos City Marathon Guide",
+    "url": "https://fatmarathoner.com/lagos-city-marathon/",
+    "source": "FatMarathoner"
+   }
+  ],
+  "notes": "週六舉辦；濕熱，需注意治安與黃熱病疫苗要求"
+ },
+ {
+  "id": "kigali",
+  "name_zh": "吉佳利和平馬拉松",
+  "name_en": "Kigali International Peace Marathon",
+  "country": "盧安達",
+  "city": "吉佳利",
+  "region": "中東非洲",
+  "lat": -1.95,
+  "lon": 30.06,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "other": "已申請升級金標"
+  },
+  "next_date": "2027-06-13",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2024-06-09",
+   "2026-06-14"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://kigalimarathon.org/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 2,
+   "type": "多圈",
+   "desc": "千丘之國，海拔約 1,500 m，起伏明顯",
+   "records": null
+  },
+  "travel": {
+   "airport": "KGL",
+   "direct_from_tpe": false,
+   "flight_hours": 20,
+   "airlines": "經杜哈、杜拜、伊斯坦堡或阿迪斯阿貝巴轉機",
+   "transport": "機場→市區約 20–30 分車程",
+   "est_flight_twd": "45,000–70,000（來回經濟艙，估計）"
+  },
+  "articles": [
+   {
+    "title": "Kigali International Peace Marathon 2026 expands to two days",
+    "url": "https://www.newtimes.co.rw/article/35710/sports/kigali-international-peace-marathon-2026-expands-to-two-days",
+    "source": "The New Times"
+   }
+  ],
+  "notes": "2027 日期未公布，依六月中週日推估；高海拔＋坡多，不適合 PB"
+ }
+]

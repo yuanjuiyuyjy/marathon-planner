@@ -1,0 +1,1621 @@
+[
+ {
+  "id": "taipei",
+  "name_zh": "臺北馬拉松",
+  "name_en": "Taipei Marathon",
+  "country": "台灣",
+  "city": "臺北市",
+  "region": "台灣",
+  "lat": 25.04,
+  "lon": 121.56,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "中華田協認證；設金標全馬限定組（約 NT$10,000）",
+   "national": null
+  },
+  "next_date": "2026-12-20",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:30",
+   "half": "06:30"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2022-12-18",
+   "2023-12-17",
+   "2024-12-15",
+   "2025-12-21"
+  ],
+  "registration": {
+   "open": "約 7 月初（全馬抽籤）、7 月底（半馬抽籤）",
+   "close": "約 7 月中／8 月中",
+   "method": "抽籤",
+   "fee": null,
+   "note": "2026 屆全馬 7/3–7/15 抽籤、半馬 7/27–8/10 抽籤；名額全馬 9,000、半馬 19,000"
+  },
+  "website": "https://www.taipeicitymarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市單圈（含河濱）",
+   "desc": "市府起跑，經仁愛路、中山南北路、環東高架後下河濱，終點臺北田徑場；環東高架段為主要起伏",
+   "records": null
+  },
+  "travel": {
+   "airport": "捷運市政府站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "捷運板南線市政府站步行即達起點；終點臺北田徑場近捷運台北小巨蛋站",
+   "est_flight_twd": "約 NT$100 以內（捷運/公車，估計）"
+  },
+  "articles": [
+   {
+    "title": "2025 台北馬拉松全馬心得（PTT Road_Running）",
+    "url": "https://www.ptt.cc/bbs/Road_Running/M.1766637197.A.044.html",
+    "source": "PTT Road_Running"
+   },
+   {
+    "title": "2025 台北馬拉松全馬心得（PTT Road_Running）",
+    "url": "https://www.ptt.cc/bbs/Road_Running/M.1766425583.A.CF3.html",
+    "source": "PTT Road_Running"
+   }
+  ],
+  "notes": "WA 金標；12 月中下旬，天氣多涼爽；全馬名額抽籤"
+ },
+ {
+  "id": "wanjinshi",
+  "name_zh": "新北市萬金石馬拉松",
+  "name_en": "New Taipei City Wan Jin Shi Marathon",
+  "country": "台灣",
+  "city": "新北市萬里區",
+  "region": "台灣",
+  "lat": 25.19,
+  "lon": 121.69,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "中華田協主辦認證；僅全馬＋10K",
+   "national": null
+  },
+  "next_date": "2027-03-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-19",
+   "2024-03-17",
+   "2025-03-16",
+   "2026-03-15"
+  ],
+  "registration": {
+   "open": "2026-10-15",
+   "close": "2026-10-30",
+   "method": "抽籤",
+   "fee": "全馬 NT$1,500＋晶片押金 100",
+   "note": "2027 屆抽籤結果 11/3 公布；達標菁英可免抽籤；全馬名額 6,500"
+  },
+  "website": "https://wanjinshi-marathon.com.tw/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 2.5,
+   "type": "北海岸點對點/折返",
+   "desc": "沿北海岸公路翡翠灣—金山—石門往返，濱海波浪坡多、海風強；2027 取消後段「麥當勞坡」",
+   "records": null
+  },
+  "travel": {
+   "airport": "台北車站／基隆（客運）",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "賽事多有台北市區接駁專車往翡翠灣會場；自行前往可搭國光客運至萬里",
+   "est_flight_twd": "約 NT$300–600（接駁車/客運來回，估計）"
+  },
+  "articles": [
+   {
+    "title": "[心得] 萬金石初馬心得分享",
+    "url": "https://www.ptt.cc/bbs/Road_Running/M.1774253549.A.5FC.html",
+    "source": "PTT Road_Running"
+   },
+   {
+    "title": "萬金石馬拉松攻略：海岸山路的起伏配速與補給",
+    "url": "https://ctyeh.com/articles/4127",
+    "source": "ctyeh.com"
+   }
+  ],
+  "notes": "WA 金標；起跑時間協會列表 2027 寫 06:00（可能為集合），2026 實際 06:30 鳴槍；三月北海岸風大"
+ },
+ {
+  "id": "sc_taipei",
+  "name_zh": "渣打臺北公益馬拉松",
+  "name_en": "Standard Chartered Taipei Charity Marathon",
+  "country": "台灣",
+  "city": "臺北市",
+  "region": "台灣",
+  "lat": 25.04,
+  "lon": 121.51,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "中華民國路跑協會主辦",
+   "national": null
+  },
+  "next_date": "2027-01-10",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "05:30",
+   "half": "05:45"
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-12",
+   "2024-02-25",
+   "2025-01-12",
+   "2026-01-11"
+  ],
+  "registration": {
+   "open": "2026-08-26",
+   "close": "2026-10-30",
+   "method": "先搶先贏",
+   "fee": "全馬/半馬費用未查得；渣打卡早鳥 9 折",
+   "note": "早鳥 8/26–9/1、一般 9/2–10/30（全半馬通常很快額滿）；名額全馬 4,700、半馬 9,800"
+  },
+  "website": "https://scbmarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市＋河濱折返",
+   "desc": "總統府前起跑，約 27 km 在河濱，平坦但冬季逆風明顯",
+   "records": null
+  },
+  "travel": {
+   "airport": "捷運台大醫院站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "捷運台大醫院站／西門站步行至總統府前起點",
+   "est_flight_twd": "約 NT$100 以內（捷運/公車，估計）"
+  },
+  "articles": [
+   {
+    "title": "[心得] 渣打馬2026 挑戰SUB3 結果尷尬了",
+    "url": "https://www.ptt.cc/bbs/Road_Running/M.1768293471.A.9F5.html",
+    "source": "PTT Road_Running"
+   }
+  ],
+  "notes": "協會列表 2027 寫 05:00（可能為集合），2026 實際 05:30 起跑；半馬起跑時間依 2026 報導"
+ },
+ {
+  "id": "evaair",
+  "name_zh": "長榮航空馬拉松（原城市觀光馬拉松）",
+  "name_en": "EVA Air Marathon",
+  "country": "台灣",
+  "city": "臺北市",
+  "region": "台灣",
+  "lat": 25.04,
+  "lon": 121.51,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "AIMS 賽道認證",
+   "national": null
+  },
+  "next_date": "2027-10-24",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "05:10",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-22",
+   "2024-10-27",
+   "2025-10-26",
+   "2026-10-25"
+  ],
+  "registration": {
+   "open": "約 5 月上旬",
+   "close": "約 5 月底",
+   "method": "先搶先贏",
+   "fee": "全馬 NT$1,900、半馬 NT$1,300（2026 屆）",
+   "note": "2026 屆 5/8–5/29 開放報名，半馬 2 小時內額滿；總名額約 24,000"
+  },
+  "website": "https://www.evaairrun.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市＋河濱",
+   "desc": "總統府前起跑，經市區地標再下河濱；大致平坦，10 月下旬仍偏熱",
+   "records": null
+  },
+  "travel": {
+   "airport": "捷運台大醫院站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "捷運台大醫院站步行至總統府前起點",
+   "est_flight_twd": "約 NT$100 以內（捷運/公車，估計）"
+  },
+  "articles": [
+   {
+    "title": "收拾喪志的心情、咬牙堅持到底(32k-42k)",
+    "url": "https://www.dcard.tw/@imagelife/post/260366934",
+    "source": "Dcard"
+   }
+  ],
+  "notes": "2027 日期見路跑協會列表（10/24），細節待官方公告；10 月可能受颱風與高溫影響"
+ },
+ {
+  "id": "taipei_freeway",
+  "name_zh": "南山人壽臺北國道馬拉松",
+  "name_en": "Taipei Freeway Marathon",
+  "country": "台灣",
+  "city": "臺北市",
+  "region": "台灣",
+  "lat": 25.07,
+  "lon": 121.51,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "全馬為競速菁英組（4 小時限時）",
+   "national": null
+  },
+  "next_date": "2027-03-07",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "05:30",
+   "half": "05:40"
+  },
+  "cutoff": {
+   "full": "4h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-12",
+   "2024-03-10",
+   "2025-03-09",
+   "2026-03-08"
+  ],
+  "registration": {
+   "open": "2026-11-10",
+   "close": "2027-01-07",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "總名額 9,000；全馬菁英組限額 500、半馬 5,500；額滿即止"
+  },
+  "website": "https://www.taipeifreewaymarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "高架國道折返",
+   "desc": "淡水河敦煌水門出發上中山高高架段，路線平直但無遮蔭、匝道有坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "捷運大橋頭站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "捷運大橋頭站步行至敦煌水門",
+   "est_flight_twd": "約 NT$100 以內（捷運/公車，估計）"
+  },
+  "articles": [
+   {
+    "title": "以汗水書寫健康資本——2026臺北國道馬拉松觀察",
+    "url": "https://vocus.cc/article/69ad2c45fd89780001287f71",
+    "source": "方格子 vocus"
+   }
+  ],
+  "notes": "全馬僅開放菁英競速組且限 4 小時；半馬起跑時間依 2026 跑者心得"
+ },
+ {
+  "id": "kaohsiung",
+  "name_zh": "富邦人壽高雄馬拉松",
+  "name_en": "Kaohsiung Fubon Marathon",
+  "country": "台灣",
+  "city": "高雄市",
+  "region": "台灣",
+  "lat": 22.6,
+  "lon": 120.31,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-01-10",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "05:20",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-26",
+   "2025-01-12",
+   "2026-01-11"
+  ],
+  "registration": {
+   "open": "2026-09-21",
+   "close": "2026-10-23",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "早鳥至 9/27；名額全馬 3,500、半馬 6,500"
+  },
+  "website": "https://irunner.biji.co/2027KHM",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "點對點（2027 新路線）",
+   "desc": "2027 首度 A-B 點：夢時代時代大道起跑，北上至左營高雄國家體育場；往年多為國家體育場出發往北高雄折返",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵左營站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵台北→左營約 1.5–2 小時；起點夢時代近輕軌/捷運凱旋站，終點國家體育場近捷運世運站",
+   "est_flight_twd": "約 NT$3,000（高鐵來回，估計）"
+  },
+  "articles": [
+   {
+    "title": "2025 高雄富邦馬拉松全馬參賽記",
+    "url": "https://vocus.cc/article/67e20150fd89780001e58daa",
+    "source": "方格子 vocus"
+   }
+  ],
+  "notes": "賽期週六、週日兩天，全馬於週日；2024 年因改期至 1 月而無賽"
+ },
+ {
+  "id": "tainan_gudu",
+  "name_zh": "臺南古都國際半程馬拉松",
+  "name_en": "Tainan Ancient Capital International Half Marathon",
+  "country": "台灣",
+  "city": "臺南市",
+  "region": "台灣",
+  "lat": 22.99,
+  "lon": 120.18,
+  "distances": [
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-03-07",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": "05:30"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-05",
+   "2024-03-03",
+   "2025-03-02",
+   "2026-03-01"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "2027 屆已截止；半馬名額 10,500"
+  },
+  "website": "https://bao-ming.com/eb/content/7181",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 5,
+   "type": "城市單圈",
+   "desc": "永華市政中心出發，經安平古堡、億載金城、運河等古蹟，全平；17.5K 美食大道補給",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵台南站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵台北→台南約 1h45，轉計程車/接駁約 25 分至永華市政中心",
+   "est_flight_twd": "約 NT$2,700（高鐵來回，估計）"
+  },
+  "articles": [],
+  "notes": "現僅辦半馬；以豐盛補給聞名，參賽逾 2.5 萬人"
+ },
+ {
+  "id": "tianzhong",
+  "name_zh": "台灣米倉田中馬拉松",
+  "name_en": "Tianzhong Marathon",
+  "country": "台灣",
+  "city": "彰化縣田中鎮",
+  "region": "台灣",
+  "lat": 23.86,
+  "lon": 120.59,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-11-13",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:20",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-12",
+   "2024-11-10",
+   "2025-11-09",
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": "約 8 月下旬",
+   "close": "約 8 月底",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "報名常數分鐘內額滿"
+  },
+  "website": "https://irunner.biji.co/Tianzhong2026",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "鄉間單圈",
+   "desc": "稻田鄉間路線，中後段有山腳緩坡；沿途民間私補多",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵彰化站（田中）",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵台北→彰化站約 1h20，接駁車至景崧文化教育園區；台鐵田中站亦近",
+   "est_flight_twd": "約 NT$2,000（高鐵來回，估計）"
+  },
+  "articles": [
+   {
+    "title": "田中馬拉松私補站攻略",
+    "url": "https://ctyeh.com/articles/3531",
+    "source": "ctyeh.com"
+   }
+  ],
+  "notes": "依往年 11 月第二個週日推估；半馬實際距離約 21.2–22.6K（日期依 AIMS 行事曆）"
+ },
+ {
+  "id": "taichung_intl",
+  "name_zh": "臺中國際馬拉松",
+  "name_en": "Taichung International Marathon",
+  "country": "台灣",
+  "city": "臺中市",
+  "region": "台灣",
+  "lat": 24.25,
+  "lon": 120.72,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "臺中市政府運動局主辦",
+   "national": null
+  },
+  "next_date": "2027-10-17",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-05",
+   "2024-11-24",
+   "2025-11-23",
+   "2026-10-18"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://lohasnet.tw/Taichungmarathon2026/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "郊區單圈",
+   "desc": "2026 改由潭子大明高中出發；往年后里花博園區起跑經大安溪、后豐鐵馬道，有起伏",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵台中站／台鐵潭子站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵台北→台中約 1 小時，轉台鐵至潭子/豐原",
+   "est_flight_twd": "約 NT$1,600（高鐵來回，估計）"
+  },
+  "articles": [],
+  "notes": "2026 起點與月份有變動，2027 日期為推估"
+ },
+ {
+  "id": "taichung_lichen",
+  "name_zh": "麗晨臺中國際馬拉松",
+  "name_en": "Lichen Taichung International Marathon",
+  "country": "台灣",
+  "city": "臺中市",
+  "region": "台灣",
+  "lat": 24.18,
+  "lon": 120.65,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "新賽事（2026 起）",
+   "national": null
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-01-11",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": "約 8 月",
+   "close": "約 10 月",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://irunner.biji.co/2026-2livetruemarathon",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "水湳中央公園出發，市區道路為主、大致平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵台中站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵台北→台中約 1 小時，轉計程車約 25 分至水湳中央公園",
+   "est_flight_twd": "約 NT$1,600（高鐵來回，估計）"
+  },
+  "articles": [],
+  "notes": "主辦承諾連辦十年；2027 日期未公告"
+ },
+ {
+  "id": "jiaoxi",
+  "name_zh": "礁溪溫泉馬拉松",
+  "name_en": "Jiaoxi Hot Spring Marathon",
+  "country": "台灣",
+  "city": "宜蘭縣礁溪鄉",
+  "region": "台灣",
+  "lat": 24.83,
+  "lon": 121.77,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2026-12-12",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:20",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-02",
+   "2024-12-07",
+   "2025-12-13"
+  ],
+  "registration": {
+   "open": null,
+   "close": "約 10 月下旬",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "2026 屆已截止"
+  },
+  "website": "https://irunner.biji.co/2026jiaoxihotspring",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "平地鄉間",
+   "desc": "全台少見平地溫泉賽，經湯圍溝、三民濕地、龍潭湖周邊",
+   "records": null
+  },
+  "travel": {
+   "airport": "台鐵礁溪站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "國道客運（首都/葛瑪蘭）台北→礁溪約 50 分，或台鐵",
+   "est_flight_twd": "約 NT$300（客運來回，估計）"
+  },
+  "articles": [
+   {
+    "title": "礁溪溫泉馬拉松賽事資訊",
+    "url": "https://edh.tw/articles/81nY3YB",
+    "source": "早安健康"
+   }
+  ],
+  "notes": "週六舉行；賽後泡湯，飯店多有延遲退房"
+ },
+ {
+  "id": "kinmen",
+  "name_zh": "金門馬拉松",
+  "name_en": "Kinmen Marathon",
+  "country": "台灣",
+  "city": "金門縣金城鎮",
+  "region": "台灣",
+  "lat": 24.43,
+  "lon": 118.32,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "WA/AIMS 丈量認證",
+   "national": null
+  },
+  "next_date": "2027-01-17",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:50",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6.5h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-02-12",
+   "2024-01-07",
+   "2025-01-19",
+   "2026-01-25"
+  ],
+  "registration": {
+   "open": "2026-07-14",
+   "close": "2026-10-30",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "縣民 7/6 優先；全馬 2,000、半馬 3,300 名額；完賽送紀念高粱酒"
+  },
+  "website": "https://www.sportsnet.org.tw/20270117_web/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "環島單圈",
+   "desc": "金馬聯合服務中心出發，繞島經瓊林、慈湖、古寧頭；冬季東北季風強",
+   "records": null
+  },
+  "travel": {
+   "airport": "金門尚義機場（KNH）",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "松山→金門約 1 小時，或高雄/台中轉機；賽事週末機位緊張需早訂",
+   "est_flight_twd": "約 NT$4,000–6,000（國內線來回，估計）"
+  },
+  "articles": [],
+  "notes": "第 20 屆，雙日舉行（1/16 休閒組、1/17 競賽組）"
+ },
+ {
+  "id": "yangmingshan",
+  "name_zh": "臺灣國家公園馬拉松－陽明山",
+  "name_en": "Taiwan National Park Marathon – Yangmingshan",
+  "country": "台灣",
+  "city": "臺北市北投區",
+  "region": "台灣",
+  "lat": 25.15,
+  "lon": 121.55,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "山區賽",
+   "national": null
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": "約 6 月初",
+   "close": "額滿即止",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "2026 屆 6/2 開搶"
+  },
+  "website": "https://www.sportsnet.org.tw/20261101_web/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 1,
+   "type": "山區",
+   "desc": "中山樓出發，陽明山公路大幅爬升下降",
+   "records": null
+  },
+  "travel": {
+   "airport": "捷運劍潭／士林站轉公車",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "捷運轉紅5／260 公車上陽明山，賽事多有接駁",
+   "est_flight_twd": "約 NT$200（大眾運輸來回，估計）"
+  },
+  "articles": [
+   {
+    "title": "【陽明山馬拉松】登場！邊跑邊吸芬多精",
+    "url": "https://www.dcard.tw/@mabali/post/261522003",
+    "source": "Dcard"
+   }
+  ],
+  "notes": "山區硬賽道，不適合 PB；國家公園署主辦"
+ },
+ {
+  "id": "sunmoonlake",
+  "name_zh": "日月潭環湖馬拉松",
+  "name_en": "Sun Moon Lake Marathon",
+  "country": "台灣",
+  "city": "南投縣魚池鄉",
+  "region": "台灣",
+  "lat": 23.86,
+  "lon": 120.93,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "另有 29K 環湖組",
+   "national": null
+  },
+  "next_date": "2027-10-31",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-29",
+   "2024-10-27",
+   "2025-10-26",
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://irunner.biji.co/sunmoonlakemarathon2026",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 2,
+   "type": "環湖＋山路",
+   "desc": "向山遊客中心出發環湖，多樹蔭但起伏大（遠見報導總爬升約 948 m，待查證）",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵台中站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵台中站轉日月潭客運（約 1.5 小時）",
+   "est_flight_twd": "約 NT$2,000（高鐵＋客運來回，估計）"
+  },
+  "articles": [],
+  "notes": "無半馬，另設 29K；湖區爬升多"
+ },
+ {
+  "id": "beigang",
+  "name_zh": "北港媽祖盃全國馬拉松",
+  "name_en": "Beigang Mother Marathon",
+  "country": "台灣",
+  "city": "雲林縣北港鎮",
+  "region": "台灣",
+  "lat": 23.57,
+  "lon": 120.3,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-11-20",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-02",
+   "2024-12-22",
+   "2025-11-08",
+   "2026-11-21"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://irunner.biji.co/MotherMarathon2026",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "平地鄉間",
+   "desc": "北港出發經水林、口湖、成龍濕地，終點紅毯直進朝天宮",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵嘉義站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵嘉義站轉客運/接駁車至北港約 40 分",
+   "est_flight_twd": "約 NT$2,500（高鐵＋客運來回，估計）"
+  },
+  "articles": [],
+  "notes": "近年改在週六舉行，日期浮動大"
+ },
+ {
+  "id": "chiayi_shuangtan",
+  "name_zh": "嘉義雙潭馬拉松菁英賽",
+  "name_en": "Chiayi Shuangtan Marathon",
+  "country": "台灣",
+  "city": "嘉義市",
+  "region": "台灣",
+  "lat": 23.48,
+  "lon": 120.46,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "WA/AIMS 賽道認證；依成績錄取",
+   "national": null
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-26",
+   "2025-11-30",
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "資格賽",
+   "fee": null,
+   "note": "依路跑成績排序錄取；總獎金 NT$100 萬"
+  },
+  "website": "https://ctrun.tw/CYE1101",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "城郊單圈",
+   "desc": "嘉義市立田徑場出發，串連蘭潭、仁義潭，有坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵嘉義站／台鐵嘉義站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵嘉義站轉 BRT 至市區約 30 分，或台鐵嘉義站",
+   "est_flight_twd": "約 NT$2,200（高鐵來回，估計）"
+  },
+  "articles": [],
+  "notes": "嘉義市指標賽；諸羅山盃為超馬賽，故以雙潭馬列入"
+ },
+ {
+  "id": "changbin",
+  "name_zh": "長濱雙浪金剛馬拉松",
+  "name_en": "Changbin Double Wave King Kong Marathon",
+  "country": "台灣",
+  "city": "臺東縣長濱鄉",
+  "region": "台灣",
+  "lat": 23.32,
+  "lon": 121.45,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "東部海岸風景區管理處主辦",
+   "national": null
+  },
+  "next_date": "2027-05-02",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "05:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-05-07",
+   "2024-05-05",
+   "2025-05-04",
+   "2026-05-03"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://bao-ming.com/eb/content/6892",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "海岸鄉間",
+   "desc": "長濱國小出發，金剛大道稻田＋太平洋海岸公路，有起伏",
+   "records": null
+  },
+  "travel": {
+   "airport": "台鐵花蓮站／臺東站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "台鐵至花蓮或臺東轉客運約 1.5 小時至長濱，交通最不便",
+   "est_flight_twd": "約 NT$2,000–3,000（台鐵＋客運來回，估計）"
+  },
+  "articles": [],
+  "notes": "臺東代表賽（普悠瑪相關賽事未查得 2025–26 舉辦紀錄）；5 月已偏熱"
+ },
+ {
+  "id": "pacific_valley",
+  "name_zh": "花蓮太平洋縱谷半程馬拉松",
+  "name_en": "Hualien Pacific Valley Half Marathon",
+  "country": "台灣",
+  "city": "花蓮縣花蓮市",
+  "region": "台灣",
+  "lat": 23.99,
+  "lon": 121.62,
+  "distances": [
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-09-18",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": "05:50"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-18",
+   "2024-11-23",
+   "2025-11-22",
+   "2026-09-19"
+  ],
+  "registration": {
+   "open": "約 4 月下旬",
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://irunner.biji.co/pacaficvalley2026",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市＋海濱",
+   "desc": "美崙田徑場出發，市區與海濱路段",
+   "records": null
+  },
+  "travel": {
+   "airport": "台鐵花蓮站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "台鐵台北→花蓮約 2–2.5 小時",
+   "est_flight_twd": "約 NT$900（台鐵來回，估計）"
+  },
+  "articles": [],
+  "notes": "2026 由 11 月改至 9 月；太魯閣峽谷馬拉松自 2024 震後未恢復，花蓮以此為代表"
+ },
+ {
+  "id": "chimei_tainan",
+  "name_zh": "臺灣國際馬拉松 in 臺南",
+  "name_en": "Taiwan International Marathon in Tainan",
+  "country": "台灣",
+  "city": "臺南市仁德區",
+  "region": "台灣",
+  "lat": 22.93,
+  "lon": 120.23,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "亞洲馬拉松大聯盟",
+   "national": null
+  },
+  "next_date": "2027-01-17",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2025-01-05",
+   "2026-01-11"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://irunner.biji.co/twnmarathon2026",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城郊單圈",
+   "desc": "奇美博物館/台南都會公園起終點，平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵台南站／台鐵保安站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵台南站轉計程車約 15 分",
+   "est_flight_twd": "約 NT$2,700（高鐵來回，估計）"
+  },
+  "articles": [],
+  "notes": "2025 名為臺南冰點國際馬拉松；2027 日期未查得（日期依 AIMS 行事曆）"
+ },
+ {
+  "id": "kenting",
+  "name_zh": "屏東墾丁日本航空國際馬拉松",
+  "name_en": "JAL Kenting International Marathon",
+  "country": "台灣",
+  "city": "屏東縣恆春鎮",
+  "region": "台灣",
+  "lat": 21.95,
+  "lon": 120.79,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "LAVA Sports 承辦",
+   "national": null
+  },
+  "next_date": "2027-11-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2025-11-16",
+   "2026-11-15"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://bao-ming.com/eb/content/7073",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "海岸點對點/折返",
+   "desc": "大灣出發，沿墾丁海岸至佳樂水，風大有坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵左營站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵左營站轉墾丁快線約 2 小時",
+   "est_flight_twd": "約 NT$4,000（高鐵＋客運來回，估計）"
+  },
+  "articles": [],
+  "notes": "2027 日期依路跑協會列表；海岸強風"
+ },
+ {
+  "id": "taipei_starlight",
+  "name_zh": "臺北星光馬拉松",
+  "name_en": "Taipei Starlight Marathon",
+  "country": "台灣",
+  "city": "臺北市",
+  "region": "台灣",
+  "lat": 25.07,
+  "lon": 121.53,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "臺灣鐵人運動協會；全程 43K、半程 21.5K",
+   "national": null
+  },
+  "next_date": "2027-05-22",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "16:30",
+   "half": "16:30"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2025-05-03",
+   "2026-05-16"
+  ],
+  "registration": {
+   "open": "2026-11-12",
+   "close": "2027-04-15",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "總名額 5,000（各組合計）"
+  },
+  "website": "https://ironman.org.tw/index.php/171",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 5,
+   "type": "河濱多圈/折返",
+   "desc": "大佳河濱公園出發，河濱自行車道夜跑，全平",
+   "records": null
+  },
+  "travel": {
+   "airport": "捷運圓山／劍潭站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "捷運圓山站步行約 15 分至大佳河濱公園",
+   "est_flight_twd": "約 NT$100 以內（捷運/公車，估計）"
+  },
+  "articles": [],
+  "notes": "傍晚起跑的夜跑賽；5 月晚間仍悶熱"
+ },
+ {
+  "id": "yilan_sinphar",
+  "name_zh": "杏輝宜蘭馬拉松",
+  "name_en": "Sinphar Yilan Marathon",
+  "country": "台灣",
+  "city": "宜蘭縣宜蘭市",
+  "region": "台灣",
+  "lat": 24.74,
+  "lon": 121.75,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "協會列表標示 AIMS/IAAF 丈量員丈量",
+   "national": null
+  },
+  "next_date": "2027-04-10",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "05:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-25",
+   "2024-12-28",
+   "2026-04-11"
+  ],
+  "registration": {
+   "open": "2026-11-02",
+   "close": "2026-12-15",
+   "method": "先搶先贏",
+   "fee": null,
+   "note": "全馬限額 1,000、半馬 1,500"
+  },
+  "website": "https://lohasnet.tw/SinpharMarathon2027/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "平地鄉間",
+   "desc": "宜蘭運動公園出發，蘭陽平原平坦路線",
+   "records": null
+  },
+  "travel": {
+   "airport": "台鐵宜蘭站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "國道客運台北→宜蘭約 1 小時，或台鐵",
+   "est_flight_twd": "約 NT$350（客運來回，估計）"
+  },
+  "articles": [],
+  "notes": "週六舉行；2025 年於 11/8，舉辦月份浮動"
+ },
+ {
+  "id": "pingtung",
+  "name_zh": "屏東馬拉松",
+  "name_en": "Pingtung Marathon",
+  "country": "台灣",
+  "city": "屏東縣屏東市",
+  "region": "台灣",
+  "lat": 22.67,
+  "lon": 120.49,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "屏東縣政府主辦",
+   "national": null
+  },
+  "next_date": "2027-11-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-19",
+   "2024-12-22",
+   "2025-12-14",
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "先搶先贏",
+   "fee": null,
+   "note": null
+  },
+  "website": "https://ctrun.tw/PT1108",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城郊單圈",
+   "desc": "縣立體育館出發，市區街道＋彩虹自行車道，平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵左營站／台鐵屏東站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "高鐵左營轉台鐵至屏東約 30 分",
+   "est_flight_twd": "約 NT$3,200（高鐵＋台鐵來回，估計）"
+  },
+  "articles": [],
+  "notes": "約 3,000 人中型賽；大鵬灣、柴山盃未查得 2025–26 全/半馬資料"
+ },
+ {
+  "id": "hsinchu",
+  "name_zh": "新竹市馬拉松",
+  "name_en": "Hsinchu City Marathon",
+  "country": "台灣",
+  "city": "新竹",
+  "region": "台灣",
+  "lat": 24.8,
+  "lon": 120.97,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "05:50",
+   "half": "06:10"
+  },
+  "cutoff": {
+   "full": "6h10m",
+   "half": "4h"
+  },
+  "past_dates": [
+   "2025-11-16",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": "2026 屆為 2026-05-30",
+   "close": "2026 屆為 2026-08-30 或額滿",
+   "method": "先搶先贏",
+   "fee": "全馬 NT$1,600、半馬 NT$1,350（一般選手）",
+   "note": "名額全馬 1,500、半馬 4,000；2026 屆 8 月下旬即全數額滿；報名平台運動筆記"
+  },
+  "website": "https://hsinchucitymarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "折返（城市＋河濱海岸）",
+   "desc": "東大路／樹林頭起終點，經市區、東大陸橋、頭前溪自行車道至南寮海岸，新港北路觀音亭折返；海風強",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵新竹站／台鐵新竹站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "台北搭高鐵到新竹站約 30 分鐘，再轉台鐵六家線/計程車到市區；或台鐵直達新竹站約 1–1.2 小時。05:50 起跑，建議前一晚住新竹",
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "新竹風城，海岸段逆風明顯；05:50 起跑當天從台北趕不及"
+ },
+ {
+  "id": "zengwen",
+  "name_zh": "曾文水庫馬拉松",
+  "name_en": "Zengwen Reservoir Marathon",
+  "country": "台灣",
+  "city": "臺南",
+  "region": "台灣",
+  "lat": 23.12,
+  "lon": 120.36,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2026-12-13",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2021-12-12",
+   "2022-12-11",
+   "2023-12-10",
+   "2024-12-08",
+   "2025-12-14"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "由中華民國田徑協會公告競賽規程（athletics.org.tw），歷屆經 bao-ming.com 報名"
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 2,
+   "type": "山區（水庫周邊）",
+   "desc": "曾文水庫周邊山區道路，起伏明顯（數值待查）",
+   "records": null
+  },
+  "travel": {
+   "airport": "高鐵嘉義站／台南站",
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": "台北搭高鐵到嘉義或台南約 1.5 小時，再開車/包車約 1 小時到曾文水庫；接駁請見當屆規程",
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "山區坡道多、交通不便，建議前一晚住水庫附近；田協已列 2027-12-12 第 44 屆"
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "wa": "Cognizant New Delhi Marathon",
+  "aims": "Cognizant New Delhi Marathon",
+  "id": "newdelhi",
+  "name_zh": "新德里馬拉松",
+  "city": "新德里",
+  "region": "東南亞南亞",
+  "geo": "New Delhi"
+ },
+ {
+  "wa": "Gunsan Saemangeum Marathon",
+  "aims": null,
+  "id": "gunsan",
+  "name_zh": "群山新萬金馬拉松",
+  "city": "群山",
+  "region": "東亞",
+  "geo": "Gunsan"
+ },
+ {
+  "wa": "SCORE Marathon",
+  "aims": "Score Marathon",
+  "id": "score_my",
+  "name_zh": "SCORE 馬拉松（吉隆坡）",
+  "city": "吉隆坡",
+  "region": "東南亞南亞",
+  "geo": "Kuala Lumpur"
+ },
+ {
+  "wa": "Yala Marathon",
+  "aims": null,
+  "id": "yala",
+  "name_zh": "惹拉馬拉松",
+  "city": "惹拉",
+  "region": "東南亞南亞",
+  "geo": "Yala"
+ },
+ {
+  "wa": "ASICS META : Time : Trials Thailand",
+  "aims": null,
+  "id": "asics_meta_th",
+  "name_zh": "ASICS META:Time:Trials 泰國",
+  "city": "泰國",
+  "region": "東南亞南亞",
+  "geo": null
+ },
+ {
+  "wa": "Songkhla Marathon",
+  "aims": "Songkhla Marathon",
+  "id": "songkhla",
+  "name_zh": "宋卡馬拉松",
+  "city": "宋卡",
+  "region": "東南亞南亞",
+  "geo": "Songkhla"
+ },
+ {
+  "wa": "NMDC Hyderabad Marathon",
+  "aims": "NMDC Hyderabad Marathon powered by IDFC FIRST Bank",
+  "id": "hyderabad",
+  "name_zh": "海德拉巴馬拉松",
+  "city": "海德拉巴",
+  "region": "東南亞南亞",
+  "geo": "Hyderabad"
+ },
+ {
+  "wa": "Korat Marathon",
+  "aims": null,
+  "id": "korat",
+  "name_zh": "呵叻馬拉松",
+  "city": "呵叻",
+  "region": "東南亞南亞",
+  "geo": "Nakhon Ratchasima"
+ },
+ {
+  "wa": "Bangsaen42 Chonburi Marathon",
+  "aims": null,
+  "id": "bangsaen42",
+  "name_zh": "邦盛 42 春武里馬拉松",
+  "city": "春武里邦盛",
+  "region": "東南亞南亞",
+  "geo": "Bang Saen"
+ },
+ {
+  "wa": "Halong Bay Heritage",
+  "aims": null,
+  "id": "halong",
+  "name_zh": "下龍灣遺產馬拉松",
+  "city": "下龍灣",
+  "region": "東南亞南亞",
+  "geo": "Ha Long"
+ },
+ {
+  "wa": "Adani Ahmedabad Marathon",
+  "aims": null,
+  "id": "ahmedabad",
+  "name_zh": "艾哈邁達巴德馬拉松",
+  "city": "艾哈邁達巴德",
+  "region": "東南亞南亞",
+  "geo": "Ahmedabad"
+ },
+ {
+  "wa": "JBG Kolkata Marathon",
+  "aims": null,
+  "id": "kolkata",
+  "name_zh": "加爾各答馬拉松",
+  "city": "加爾各答",
+  "region": "東南亞南亞",
+  "geo": "Kolkata"
+ },
+ {
+  "wa": "Bajaj Pune Marathon",
+  "aims": "Bajaj Pune Marathon",
+  "id": "pune",
+  "name_zh": "浦那馬拉松",
+  "city": "浦那",
+  "region": "東南亞南亞",
+  "geo": "Pune"
+ }
+]

@@ -1,0 +1,3809 @@
+[
+ {
+  "name": "Ayla Red Sea Half Marathon",
+  "aims_id": "930",
+  "country": "JOR",
+  "date": "2026-12-04",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Run Barbados Marathon Weekend",
+  "aims_id": "920",
+  "country": "BAR",
+  "date": "2026-12-04",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Bharat Midnight Marathon",
+  "aims_id": "10118",
+  "country": "IND",
+  "date": "2026-12-05",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Run Bhopal Run",
+  "aims_id": "10486",
+  "country": "IND",
+  "date": "2026-12-06",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Angkor Wat International Half Marathon",
+  "aims_id": "911",
+  "country": "CAM",
+  "date": "2026-12-06",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "BMW Brunei International Half Marathon",
+  "aims_id": "10438",
+  "country": "BRU",
+  "date": "2026-12-06",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Walkers Cayman Islands Marathon",
+  "aims_id": "912",
+  "country": "CAY",
+  "date": "2026-12-06",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Fukuoka International Marathon",
+  "aims_id": "922",
+  "country": "JPN",
+  "date": "2026-12-06",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Techcombank Ho Chi Minh City International Marathon",
+  "aims_id": "10212",
+  "country": "VIE",
+  "date": "2026-12-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Hofu Yomiuri Marathon",
+  "aims_id": "10367",
+  "country": "JPN",
+  "date": "2026-12-06",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Hsinchu City Marathon",
+  "aims_id": "10485",
+  "country": "TPE",
+  "date": "2026-12-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Pune International Marathon",
+  "aims_id": "917",
+  "country": "IND",
+  "date": "2026-12-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Reggae Marathon - the Half Marathon, 10K & 5K",
+  "aims_id": "910",
+  "country": "JAM",
+  "date": "2026-12-06",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "San José CR 10K, Half & Marathon",
+  "aims_id": "913",
+  "country": "CRC",
+  "date": "2026-12-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Shanghai Marathon",
+  "aims_id": "933",
+  "country": "CHN",
+  "date": "2026-12-06",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Shenzhen Marathon",
+  "aims_id": "10481",
+  "country": "CHN",
+  "date": "2026-12-06",
+  "dist": []
+ },
+ {
+  "name": "BYD Singapore International Marathon presented by adidas",
+  "aims_id": "924",
+  "country": "SIN",
+  "date": "2026-12-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Marathon COMAR Tunis - Carthage",
+  "aims_id": "10232",
+  "country": "TUN",
+  "date": "2026-12-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Valencia Trinidad Alfonso Marathon",
+  "aims_id": "891",
+  "country": "ESP",
+  "date": "2026-12-06",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Antarctic Polar Race",
+  "aims_id": "10419",
+  "country": "ATA",
+  "date": "2026-12-08",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Dhaka Dash 30K",
+  "aims_id": "10484",
+  "country": "BAN",
+  "date": "2026-12-11",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Marakez Pyramids Half Marathon",
+  "aims_id": "10393",
+  "country": "EGY",
+  "date": "2026-12-11",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "ADNOC Abu Dhabi Marathon",
+  "aims_id": "10258",
+  "country": "UAE",
+  "date": "2026-12-12",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "Dhaka International Marathon",
+  "aims_id": "10335",
+  "country": "BAN",
+  "date": "2026-12-12",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Mt. Fuji International Marathon",
+  "aims_id": "907",
+  "country": "JPN",
+  "date": "2026-12-12",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Antarctic Ice Marathon & 100k",
+  "aims_id": "893",
+  "country": "ATA",
+  "date": "2026-12-13",
+  "dist": [
+   "U",
+   "M"
+  ]
+ },
+ {
+  "name": "Bajaj Pune Marathon",
+  "aims_id": "20176",
+  "country": "IND",
+  "date": "2026-12-13",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "SKF Goa River Marathon",
+  "aims_id": "10125",
+  "country": "IND",
+  "date": "2026-12-13",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Maratón Powerade Monterrey",
+  "aims_id": "934",
+  "country": "MEX",
+  "date": "2026-12-13",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Scenic Marathon Nakhon Phanom",
+  "aims_id": "10341",
+  "country": "THA",
+  "date": "2026-12-13",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Nara Marathon",
+  "aims_id": "931",
+  "country": "JPN",
+  "date": "2026-12-13",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Aspen-Klippa Penang Bridge International Marathon 2025",
+  "aims_id": "905",
+  "country": "MAS",
+  "date": "2026-12-13",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Photak Marathon",
+  "aims_id": "10347",
+  "country": "THA",
+  "date": "2026-12-13",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Zengwen Reservoir Marathon",
+  "aims_id": "10196",
+  "country": "TPE",
+  "date": "2026-12-13",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Run For The Earth",
+  "aims_id": "20163",
+  "country": "BAN",
+  "date": "2026-12-18",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Bangkok Midnight Marathon",
+  "aims_id": "10214",
+  "country": "THA",
+  "date": "2026-12-20",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Bangsaen21",
+  "aims_id": "10154",
+  "country": "THA",
+  "date": "2026-12-20",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Chiang Mai Marathon",
+  "aims_id": "10433",
+  "country": "THA",
+  "date": "2026-12-20",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Guangzhou Marathon",
+  "aims_id": "10397",
+  "country": "CHN",
+  "date": "2026-12-20",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Indore Marathon",
+  "aims_id": "10387",
+  "country": "IND",
+  "date": "2026-12-20",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Tata Steel World 25K Kolkata",
+  "aims_id": "10082",
+  "country": "IND",
+  "date": "2026-12-20",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "10km International de Marrakech",
+  "aims_id": "835",
+  "country": "MAR",
+  "date": "2026-12-20",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Taipei Marathon",
+  "aims_id": "927",
+  "country": "TPE",
+  "date": "2026-12-20",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Dhaka Winter Half Marathon",
+  "aims_id": "20177",
+  "country": "BAN",
+  "date": "2026-12-25",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Northern Marathon",
+  "aims_id": "10446",
+  "country": "BAN",
+  "date": "2026-12-25",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Lidl São Silvestre de Lisboa",
+  "aims_id": "10081",
+  "country": "POR",
+  "date": "2026-12-26",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Saquib Rizvi Memorial Cancer Awareness Half Marathon",
+  "aims_id": "10364",
+  "country": "IND",
+  "date": "2026-12-27",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "São Silvestre de Luanda 10km",
+  "aims_id": "928",
+  "country": "ANG",
+  "date": "2026-12-31",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Bhatiary International Marathon",
+  "aims_id": "10492",
+  "country": "BAN",
+  "date": "2027-01-01",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Neujahrsmarathon Zürich",
+  "aims_id": "5",
+  "country": "SUI",
+  "date": "2027-01-01",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Freshworks Chennai Marathon",
+  "aims_id": "20159",
+  "country": "IND",
+  "date": "2027-01-03",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "UNICEF Charity Run Half Marathon & 10km",
+  "aims_id": "903",
+  "country": "HKG",
+  "date": "2027-01-03",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Siberian Ice Half Marathon",
+  "aims_id": "631",
+  "country": "RUS",
+  "date": "2027-01-07",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "34th Egyptian Marathon",
+  "aims_id": "640",
+  "country": "EGY",
+  "date": "2027-01-08",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Cox’s Bazar International Marathon",
+  "aims_id": "20173",
+  "country": "BAN",
+  "date": "2027-01-09",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Kaohsiung Fubon Marathon",
+  "aims_id": "10033",
+  "country": "TPE",
+  "date": "2027-01-09",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Khao Yai Marathon",
+  "aims_id": "10457",
+  "country": "THA",
+  "date": "2027-01-09",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Khon Kaen International Marathon",
+  "aims_id": "641",
+  "country": "THA",
+  "date": "2027-01-09",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "PolarNight Marathon",
+  "aims_id": "10228",
+  "country": "NOR",
+  "date": "2027-01-09",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Bangkok Marathon",
+  "aims_id": "885",
+  "country": "THA",
+  "date": "2027-01-10",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "JBG Durgapur Marathon",
+  "aims_id": "10402",
+  "country": "IND",
+  "date": "2027-01-10",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Marathon Mérida Banorte",
+  "aims_id": "10157",
+  "country": "MEX",
+  "date": "2027-01-10",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Standard Chartered Taipei Charity Marathon",
+  "aims_id": "10039",
+  "country": "TPE",
+  "date": "2027-01-10",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "10K Valencia Ibercaja by Kiprun",
+  "aims_id": "10255",
+  "country": "ESP",
+  "date": "2027-01-10",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "C&D Xiamen Marathon",
+  "aims_id": "632",
+  "country": "CHN",
+  "date": "2027-01-10",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Doha Marathon by Ooredoo",
+  "aims_id": "10491",
+  "country": "QAT",
+  "date": "2027-01-15",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Chevron Houston Marathon, Aramco Houston Half Marathon and We Are Houston 5K",
+  "aims_id": "10078",
+  "country": "USA",
+  "date": "2027-01-15",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Bangladesh International Marathon",
+  "aims_id": "20174",
+  "country": "BAN",
+  "date": "2027-01-16",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Chombeung Marathon",
+  "aims_id": "10180",
+  "country": "THA",
+  "date": "2027-01-17",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Standard Chartered Hong Kong Marathon",
+  "aims_id": "647",
+  "country": "HKG",
+  "date": "2027-01-17",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Kinmen Marathon",
+  "aims_id": "659",
+  "country": "TPE",
+  "date": "2027-01-17",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Maui Oceanfront Marathon, Maui Oceanfront Half Marathon, 6-Miler, 5K",
+  "aims_id": "638",
+  "country": "USA",
+  "date": "2027-01-17",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Tata Mumbai Marathon",
+  "aims_id": "635",
+  "country": "IND",
+  "date": "2027-01-17",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Tainan International Marathon",
+  "aims_id": "10436",
+  "country": "TPE",
+  "date": "2027-01-17",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Dhaka Men’s Half Marathon",
+  "aims_id": "10489",
+  "country": "BAN",
+  "date": "2027-01-22",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Buriram Marathon Presented by Chang Mineral",
+  "aims_id": "10224",
+  "country": "THA",
+  "date": "2027-01-23",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Bank of Cyprus Nicosia Marathon",
+  "aims_id": "918",
+  "country": "CYP",
+  "date": "2027-01-24",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Mitja Marató Internacional Vila de Santa Pola",
+  "aims_id": "639",
+  "country": "ESP",
+  "date": "2027-01-24",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Twincity Marathon",
+  "aims_id": "10441",
+  "country": "MAS",
+  "date": "2027-01-24",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Dhaka 25K",
+  "aims_id": "10424",
+  "country": "BAN",
+  "date": "2027-01-29",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Muscat Marathon",
+  "aims_id": "10194",
+  "country": "OMA",
+  "date": "2027-01-29",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Ras al Khaimah Half Marathon",
+  "aims_id": "650",
+  "country": "UAE",
+  "date": "2027-01-30",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "World Marathon Challenge",
+  "aims_id": "10201",
+  "country": "USA",
+  "date": "2027-01-30",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Funchal Marathon",
+  "aims_id": "10131",
+  "country": "POR",
+  "date": "2027-01-31",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Johannesbad Thermen-Marathon",
+  "aims_id": "10493",
+  "country": "GER",
+  "date": "2027-01-31",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Marathon & Semi-marathon International de Marrakech",
+  "aims_id": "642",
+  "country": "MAR",
+  "date": "2027-01-31",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Osaka Half Marathon",
+  "aims_id": "10410",
+  "country": "JPN",
+  "date": "2027-01-31",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Osaka Women’s Marathon",
+  "aims_id": "643",
+  "country": "JPN",
+  "date": "2027-01-31",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Thai Sikh Run",
+  "aims_id": "10312",
+  "country": "THA",
+  "date": "2027-01-31",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Mohua Marathon",
+  "aims_id": "20172",
+  "country": "BAN",
+  "date": "2027-02-05",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Riyadh Marathon",
+  "aims_id": "10490",
+  "country": "KSA",
+  "date": "2027-02-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Beppu-Oita Mainichi Marathon",
+  "aims_id": "644",
+  "country": "JPN",
+  "date": "2027-02-07",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Montepio Meia Maratona de Cascais",
+  "aims_id": "10238",
+  "country": "POR",
+  "date": "2027-02-07",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Ehime Marathon",
+  "aims_id": "10251",
+  "country": "JPN",
+  "date": "2027-02-07",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Kagawa Marugame International Half Marathon",
+  "aims_id": "645",
+  "country": "JPN",
+  "date": "2027-02-07",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Kilimanjaro Marathon, Half Marathon & Fun Run",
+  "aims_id": "656",
+  "country": "TAN",
+  "date": "2027-02-07",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "MG Vadodara International Marathon",
+  "aims_id": "4",
+  "country": "IND",
+  "date": "2027-02-07",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Pokhara International Marathon",
+  "aims_id": "10386",
+  "country": "NEP",
+  "date": "2027-02-13",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Hyundai Mitja Marató de Barcelona by Brooks",
+  "aims_id": "10084",
+  "country": "ESP",
+  "date": "2027-02-14",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Bodhgaya Marathon – Run For Global Peace",
+  "aims_id": "10427",
+  "country": "IND",
+  "date": "2027-02-14",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Romeo&Giulietta Run Half Marathon",
+  "aims_id": "10027",
+  "country": "ITA",
+  "date": "2027-02-14",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Ethio Telecom Lake Hawassa Half Marathon",
+  "aims_id": "10187",
+  "country": "ETH",
+  "date": "2027-02-14",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "AU Jaipur Marathon",
+  "aims_id": "10175",
+  "country": "IND",
+  "date": "2027-02-14",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "KIX Senshu International Marathon",
+  "aims_id": "10193",
+  "country": "JPN",
+  "date": "2027-02-14",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Split Marathon",
+  "aims_id": "10156",
+  "country": "CRO",
+  "date": "2027-02-14",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "KD Amdavad Marathon",
+  "aims_id": "10513",
+  "country": "IND",
+  "date": "2027-02-21",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Maratón CAF Caracas",
+  "aims_id": "655",
+  "country": "VEN",
+  "date": "2027-02-21",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "China Coast Marathon and Half Marathon",
+  "aims_id": "636",
+  "country": "HKG",
+  "date": "2027-02-21",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "21K Guadalajara Electrolit nutrido por Granvita",
+  "aims_id": "653",
+  "country": "MEX",
+  "date": "2027-02-21",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Kitakyushu Marathon",
+  "aims_id": "10041",
+  "country": "JPN",
+  "date": "2027-02-21",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "IEM-UEM Kolkata Marathon",
+  "aims_id": "10498",
+  "country": "IND",
+  "date": "2027-02-21",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Kyoto Marathon",
+  "aims_id": "940",
+  "country": "JPN",
+  "date": "2027-02-21",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Napoli City Half Marathon",
+  "aims_id": "10060",
+  "country": "ITA",
+  "date": "2027-02-21",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Ohme-Hochi 30km Road Race & 10km",
+  "aims_id": "651",
+  "country": "JPN",
+  "date": "2027-02-21",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Zurich Maratón de Sevilla",
+  "aims_id": "652",
+  "country": "ESP",
+  "date": "2027-02-21",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Maratona di San Valentino",
+  "aims_id": "10052",
+  "country": "ITA",
+  "date": "2027-02-21",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Tel Aviv Bank Leumi Marathon",
+  "aims_id": "683",
+  "country": "ISR",
+  "date": "2027-02-26",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "TUI Cyprus Marathon",
+  "aims_id": "10164",
+  "country": "CYP",
+  "date": "2027-02-27",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Daegu Marathon",
+  "aims_id": "698",
+  "country": "KOR",
+  "date": "2027-02-28",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Malta Marathon",
+  "aims_id": "895",
+  "country": "MLT",
+  "date": "2027-02-28",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Cognizant New Delhi Marathon",
+  "aims_id": "10167",
+  "country": "IND",
+  "date": "2027-02-28",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "NK Nongkhai Marathon",
+  "aims_id": "20175",
+  "country": "THA",
+  "date": "2027-02-28",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Osaka Marathon",
+  "aims_id": "874",
+  "country": "JPN",
+  "date": "2027-02-28",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Saipan Marathon",
+  "aims_id": "10202",
+  "country": "MNP",
+  "date": "2027-03-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Maratón Internacional Lala",
+  "aims_id": "664",
+  "country": "MEX",
+  "date": "2027-03-07",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "EDP Lisbon Half Marathon",
+  "aims_id": "680",
+  "country": "POR",
+  "date": "2027-03-07",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Tainan Half Marathon",
+  "aims_id": "10240",
+  "country": "TPE",
+  "date": "2027-03-07",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Nanshan Taipei Freeway Marathon",
+  "aims_id": "10143",
+  "country": "TPE",
+  "date": "2027-03-07",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Tokyo Marathon",
+  "aims_id": "660",
+  "country": "JPN",
+  "date": "2027-03-07",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Vientiane International Half Marathon",
+  "aims_id": "10440",
+  "country": "LAO",
+  "date": "2027-03-07",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Gatorade CCS Rock",
+  "aims_id": "1011",
+  "country": "VEN",
+  "date": "2027-03-10",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Zurich Marató de Barcelona",
+  "aims_id": "682",
+  "country": "ESP",
+  "date": "2027-03-14",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Indore Marathon",
+  "aims_id": "10387",
+  "country": "IND",
+  "date": "2027-03-14",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Nagoya Women’s Marathon",
+  "aims_id": "672",
+  "country": "JPN",
+  "date": "2027-03-14",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Tokushima Marathon",
+  "aims_id": "10072",
+  "country": "JPN",
+  "date": "2027-03-14",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "21st Warsaw Half Marathon",
+  "aims_id": "10066",
+  "country": "POL",
+  "date": "2027-03-14",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Sahara Marathon",
+  "aims_id": "662",
+  "country": "ALG",
+  "date": "2027-03-16",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Jerusalem Marathon, Half & 10k",
+  "aims_id": "674",
+  "country": "ISR",
+  "date": "2027-03-19",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Chongqing International Marathon",
+  "aims_id": "10305",
+  "country": "CHN",
+  "date": "2027-03-21",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Danang International Marathon",
+  "aims_id": "10058",
+  "country": "VIE",
+  "date": "2027-03-21",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Seoul Marathon",
+  "aims_id": "677",
+  "country": "KOR",
+  "date": "2027-03-21",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Standard Chartered Stanley Marathon",
+  "aims_id": "678",
+  "country": "FLK",
+  "date": "2027-03-21",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Swansea Half Marathon",
+  "aims_id": "10119",
+  "country": "GBR",
+  "date": "2027-03-21",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "New Taipei City Wan Jin Shi Marathon",
+  "aims_id": "1152",
+  "country": "TPE",
+  "date": "2027-03-21",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "Malta’s La Valette Marathon",
+  "aims_id": "10369",
+  "country": "MLT",
+  "date": "2027-03-21",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Lumbini Peace Marathon Running Around Buddha’s Home",
+  "aims_id": "10479",
+  "country": "NEP",
+  "date": "2027-03-22",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Colombo Marathon",
+  "aims_id": "20160",
+  "country": "SRI",
+  "date": "2027-03-25",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "Spiritual Marathon of Fez",
+  "aims_id": "10449",
+  "country": "MAR",
+  "date": "2027-03-28",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Sihanoukville International Half Marathon",
+  "aims_id": "673",
+  "country": "CAM",
+  "date": "2027-03-28",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Runtalya Marathon presented by Fraport TAV",
+  "aims_id": "1003",
+  "country": "TUR",
+  "date": "2027-04-02",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Dead Sea Ultra Marathon",
+  "aims_id": "696",
+  "country": "JOR",
+  "date": "2027-04-02",
+  "dist": [
+   "U",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "XM Limassol Marathon",
+  "aims_id": "10374",
+  "country": "CYP",
+  "date": "2027-04-03",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Generali Prague Half Marathon",
+  "aims_id": "684",
+  "country": "CZE",
+  "date": "2027-04-03",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "International Marathon Alexander the Great",
+  "aims_id": "688",
+  "country": "GRE",
+  "date": "2027-04-04",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "Generali Berlin Half Marathon",
+  "aims_id": "694",
+  "country": "GER",
+  "date": "2027-04-04",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Maraton Cartago",
+  "aims_id": "10225",
+  "country": "CRC",
+  "date": "2027-04-04",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Hobart Marathon Festival",
+  "aims_id": "10488",
+  "country": "AUS",
+  "date": "2027-04-04",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Movistar Madrid Medio Maratón",
+  "aims_id": "689",
+  "country": "ESP",
+  "date": "2027-04-04",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Milano Marathon",
+  "aims_id": "702",
+  "country": "ITA",
+  "date": "2027-04-04",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "42nd Telekom Vivicittá Spring Half Marathon",
+  "aims_id": "10013",
+  "country": "HUN",
+  "date": "2027-04-10",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Canberra Times Marathon Festival",
+  "aims_id": "10053",
+  "country": "AUS",
+  "date": "2027-04-10",
+  "dist": [
+   "M",
+   "H",
+   "R",
+   "U"
+  ]
+ },
+ {
+  "name": "Pardubice Wine Half Marathon",
+  "aims_id": "700",
+  "country": "CZE",
+  "date": "2027-04-10",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "NN Marathon Rotterdam",
+  "aims_id": "701",
+  "country": "NED",
+  "date": "2027-04-10",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "ČSOB Bratislava Marathon",
+  "aims_id": "687",
+  "country": "SVK",
+  "date": "2027-04-11",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Wizz Air Cluj-Napoca Marathon",
+  "aims_id": "10148",
+  "country": "ROU",
+  "date": "2027-04-11",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Crete Marathon",
+  "aims_id": "10171",
+  "country": "GRE",
+  "date": "2027-04-11",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "Enschede Marathon",
+  "aims_id": "710",
+  "country": "NED",
+  "date": "2027-04-11",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "ADAC Marathon Hannover",
+  "aims_id": "10018",
+  "country": "GER",
+  "date": "2027-04-11",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Patras Half Marathon",
+  "aims_id": "10421",
+  "country": "GRE",
+  "date": "2027-04-11",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "19th PKO Poznań Halfmarathon",
+  "aims_id": "691",
+  "country": "POL",
+  "date": "2027-04-11",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "TS Women Run",
+  "aims_id": "10139",
+  "country": "TPE",
+  "date": "2027-04-11",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Ochsner Sport Zürich Marathon",
+  "aims_id": "713",
+  "country": "SUI",
+  "date": "2027-04-11",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "40th Powerade Belgrade Marathon",
+  "aims_id": "1009",
+  "country": "SRB",
+  "date": "2027-04-17",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Dushanbe International Half Marathon",
+  "aims_id": "10042",
+  "country": "TJK",
+  "date": "2027-04-17",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Almaty Half Marathon",
+  "aims_id": "10328",
+  "country": "KAZ",
+  "date": "2027-04-18",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Bukidnon International Marathon",
+  "aims_id": "10448",
+  "country": "PHI",
+  "date": "2027-04-18",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Cracovia Marathon",
+  "aims_id": "708",
+  "country": "POL",
+  "date": "2027-04-18",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Türkiye İş Bankası İstanbul Half Marathon",
+  "aims_id": "10054",
+  "country": "TUR",
+  "date": "2027-04-18",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Nagano Marathon",
+  "aims_id": "703",
+  "country": "JPN",
+  "date": "2027-04-18",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Padova Marathon",
+  "aims_id": "712",
+  "country": "ITA",
+  "date": "2027-04-18",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "TUI Rhodes Marathon",
+  "aims_id": "10089",
+  "country": "GRE",
+  "date": "2027-04-18",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "Rimini Marathon",
+  "aims_id": "20170",
+  "country": "ITA",
+  "date": "2027-04-18",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Vienna City Marathon",
+  "aims_id": "706",
+  "country": "AUT",
+  "date": "2027-04-18",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Boston Marathon presented by Bank of America",
+  "aims_id": "707",
+  "country": "USA",
+  "date": "2027-04-19",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Fjordkraft Bergen City Marathon",
+  "aims_id": "10004",
+  "country": "NOR",
+  "date": "2027-04-24",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "PKO Gdynia Half Marathon",
+  "aims_id": "10134",
+  "country": "POL",
+  "date": "2027-04-24",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Poseidon Athens Half Marathon",
+  "aims_id": "10414",
+  "country": "GRE",
+  "date": "2027-04-25",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Tata Consultancy Services World 10K Bengaluru",
+  "aims_id": "744",
+  "country": "IND",
+  "date": "2027-04-25",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Big Sur International Marathon",
+  "aims_id": "715",
+  "country": "USA",
+  "date": "2027-04-25",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Maratón de Cali",
+  "aims_id": "10431",
+  "country": "COL",
+  "date": "2027-04-25",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "Dalian International Marathon",
+  "aims_id": "720",
+  "country": "CHN",
+  "date": "2027-04-25",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Du Motion-Runners’ Days Dubrovnik (Dubrovnik Half Marathon)",
+  "aims_id": "10188",
+  "country": "CRO",
+  "date": "2027-04-25",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Gifu Half Marathon",
+  "aims_id": "1122",
+  "country": "JPN",
+  "date": "2027-04-25",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Il-Ġirja t'Għawdex",
+  "aims_id": "10395",
+  "country": "MLT",
+  "date": "2027-04-25",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Haspa Marathon Hamburg",
+  "aims_id": "716",
+  "country": "GER",
+  "date": "2027-04-25",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Kaunas Marathon",
+  "aims_id": "10109",
+  "country": "LTU",
+  "date": "2027-04-25",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Zurich Rock ’n’ Roll Running Series Madrid",
+  "aims_id": "714",
+  "country": "ESP",
+  "date": "2027-04-25",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Terengganu Marathon",
+  "aims_id": "10515",
+  "country": "MAS",
+  "date": "2027-04-30",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Kathmandu Heritage Race",
+  "aims_id": "10511",
+  "country": "NEP",
+  "date": "2027-05-01",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Kazan Marathon",
+  "aims_id": "10152",
+  "country": "RUS",
+  "date": "2027-05-01",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Brooks Adelaide Marathon Festival",
+  "aims_id": "1163",
+  "country": "AUS",
+  "date": "2027-05-02",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Phoenix Energy Belfast City Marathon",
+  "aims_id": "1113",
+  "country": "GBR",
+  "date": "2027-05-02",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Maratón Internacional de Mendoza",
+  "aims_id": "10199",
+  "country": "ARG",
+  "date": "2027-05-02",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Prague International Marathon",
+  "aims_id": "730",
+  "country": "CZE",
+  "date": "2027-05-02",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Toronto Marathon, Half Marathon, 10k, 5k",
+  "aims_id": "724",
+  "country": "CAN",
+  "date": "2027-05-02",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Milton Keynes Marathon & Half Marathon",
+  "aims_id": "1160",
+  "country": "GBR",
+  "date": "2027-05-03",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Helsinki City Run",
+  "aims_id": "779",
+  "country": "FIN",
+  "date": "2027-05-07",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Leiden Marathon",
+  "aims_id": "10028",
+  "country": "NED",
+  "date": "2027-05-08",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "New Run Lviv Halfmarathon",
+  "aims_id": "20156",
+  "country": "UKR",
+  "date": "2027-05-09",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Alliance Bank Borneo International Marathon",
+  "aims_id": "10055",
+  "country": "MAS",
+  "date": "2027-05-09",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Copenhagen Marathon",
+  "aims_id": "736",
+  "country": "DEN",
+  "date": "2027-05-09",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Diacore Gaborone Marathon",
+  "aims_id": "711",
+  "country": "BOT",
+  "date": "2027-05-09",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Generali Genève Marathon",
+  "aims_id": "1153",
+  "country": "SUI",
+  "date": "2027-05-09",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Moscow Half Marathon",
+  "aims_id": "10189",
+  "country": "RUS",
+  "date": "2027-05-09",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Pushkin Marathon",
+  "aims_id": "10320",
+  "country": "RUS",
+  "date": "2027-05-10",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "The Great Wall Marathon",
+  "aims_id": "731",
+  "country": "CHN",
+  "date": "2027-05-15",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Moonlight Half Marathon",
+  "aims_id": "10049",
+  "country": "ITA",
+  "date": "2027-05-15",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Tallinn Women’s Run – Maijooks",
+  "aims_id": "10495",
+  "country": "EST",
+  "date": "2027-05-15",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Three Hearts Marathon",
+  "aims_id": "732",
+  "country": "SLO",
+  "date": "2027-05-15",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Axios Running Festival",
+  "aims_id": "10398",
+  "country": "GRE",
+  "date": "2027-05-16",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Maratón de Santiago",
+  "aims_id": "690",
+  "country": "CHI",
+  "date": "2027-05-16",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Lanzhou Marathon",
+  "aims_id": "1157",
+  "country": "CHN",
+  "date": "2027-05-23",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "﻿﻿Lima 42k Marathon",
+  "aims_id": "734",
+  "country": "PER",
+  "date": "2027-05-23",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Salzburg Marathon",
+  "aims_id": "10001",
+  "country": "AUT",
+  "date": "2027-05-23",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "WVV Marathon Wuerzburg",
+  "aims_id": "733",
+  "country": "GER",
+  "date": "2027-05-23",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Maratona da Cidade do Rio de Janeiro",
+  "aims_id": "768",
+  "country": "BRA",
+  "date": "2027-05-27",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Tenzing Hillary Everest Marathon",
+  "aims_id": "10475",
+  "country": "NEP",
+  "date": "2027-05-29",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Tamarack Ottawa Race Weekend",
+  "aims_id": "742",
+  "country": "CAN",
+  "date": "2027-05-29",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "adidas Stockholm Marathon",
+  "aims_id": "745",
+  "country": "SWE",
+  "date": "2027-05-29",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Madagascar Marathon, Half, 50K & 10K",
+  "aims_id": "1127",
+  "country": "MAD",
+  "date": "2027-05-30",
+  "dist": [
+   "M",
+   "H",
+   "U"
+  ]
+ },
+ {
+  "name": "15km de Moulay Abdellah",
+  "aims_id": "10496",
+  "country": "MAR",
+  "date": "2027-06-05",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "KLM Aruba Marathon (& 21.1K, 10K, 5K)",
+  "aims_id": "10192",
+  "country": "ARU",
+  "date": "2027-06-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Astana Half Marathon",
+  "aims_id": "10388",
+  "country": "KAZ",
+  "date": "2027-06-06",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Brisbane Marathon Festival",
+  "aims_id": "1162",
+  "country": "AUS",
+  "date": "2027-06-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Scenic Half Marathon Chanthaburi",
+  "aims_id": "10340",
+  "country": "THA",
+  "date": "2027-06-06",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Analog Devices Cork City Marathon, Half Marathon and 10k",
+  "aims_id": "751",
+  "country": "IRL",
+  "date": "2027-06-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Tórshavn Marathon",
+  "aims_id": "796",
+  "country": "FRO",
+  "date": "2027-06-06",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Björn Borg Helsinki Half Marathon",
+  "aims_id": "10145",
+  "country": "FIN",
+  "date": "2027-06-12",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Laguna Phuket Marathon",
+  "aims_id": "752",
+  "country": "THA",
+  "date": "2027-06-12",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Score Marathon",
+  "aims_id": "10445",
+  "country": "MAS",
+  "date": "2027-06-12",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Wroclaw Night Half Marathon",
+  "aims_id": "10088",
+  "country": "POL",
+  "date": "2027-06-12",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Comrades Marathon",
+  "aims_id": "748",
+  "country": "RSA",
+  "date": "2027-06-13",
+  "dist": [
+   "U"
+  ]
+ },
+ {
+  "name": "Kigali International Peace Marathon",
+  "aims_id": "741",
+  "country": "RWA",
+  "date": "2027-06-13",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Phnom Penh International Half Marathon",
+  "aims_id": "10059",
+  "country": "CAM",
+  "date": "2027-06-13",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Quito 15K/21K Race",
+  "aims_id": "747",
+  "country": "ECU",
+  "date": "2027-06-13",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Rottnest Running Festival",
+  "aims_id": "10172",
+  "country": "AUS",
+  "date": "2027-06-13",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Midnight Sun Marathon",
+  "aims_id": "762",
+  "country": "NOR",
+  "date": "2027-06-19",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Indonesia Women Half Marathon",
+  "aims_id": "10455",
+  "country": "INA",
+  "date": "2027-06-20",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Mandiri Jogja Marathon",
+  "aims_id": "10499",
+  "country": "INA",
+  "date": "2027-06-20",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Waterford Viking Marathon",
+  "aims_id": "10103",
+  "country": "IRL",
+  "date": "2027-06-20",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Suzuki Midnight Sun Run",
+  "aims_id": "1112",
+  "country": "ISL",
+  "date": "2027-06-24",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "hella hamburg half marathon",
+  "aims_id": "10150",
+  "country": "GER",
+  "date": "2027-06-27",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Lake Saroma 100km Ultra Marathon",
+  "aims_id": "758",
+  "country": "JPN",
+  "date": "2027-06-27",
+  "dist": [
+   "U"
+  ]
+ },
+ {
+  "name": "BMW Tangamanga International Marathon",
+  "aims_id": "761",
+  "country": "MEX",
+  "date": "2027-06-27",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Volcano Marathon",
+  "aims_id": "10063",
+  "country": "CHI",
+  "date": "2027-06-27",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Gornergrat Zermatt Marathon",
+  "aims_id": "767",
+  "country": "SUI",
+  "date": "2027-07-02",
+  "dist": [
+   "U",
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "ASICS Gold Coast Marathon",
+  "aims_id": "765",
+  "country": "AUS",
+  "date": "2027-07-03",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Victoria Falls Marathon",
+  "aims_id": "788",
+  "country": "ZIM",
+  "date": "2027-07-04",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Nong Khai Running Festival",
+  "aims_id": "10500",
+  "country": "THA",
+  "date": "2027-07-10",
+  "dist": [
+   "M",
+   "H",
+   "R",
+   "U"
+  ]
+ },
+ {
+  "name": "7 Cairns Marathon Festival",
+  "aims_id": "10420",
+  "country": "AUS",
+  "date": "2027-07-11",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "AIMS One Global Mile – Series",
+  "aims_id": "20164",
+  "country": "USA",
+  "date": "2027-07-17",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Swissalpine Flims",
+  "aims_id": "773",
+  "country": "SUI",
+  "date": "2027-07-17",
+  "dist": [
+   "U"
+  ]
+ },
+ {
+  "name": "Tigerhill India Marathon",
+  "aims_id": "20165",
+  "country": "IND",
+  "date": "2027-07-17",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Airlie Beach Marathon Festival",
+  "aims_id": "10319",
+  "country": "AUS",
+  "date": "2027-07-18",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "media maratón de Bogotá",
+  "aims_id": "774",
+  "country": "COL",
+  "date": "2027-07-25",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "North Pole Marathon",
+  "aims_id": "695",
+  "country": "NPO",
+  "date": "2027-08-01",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "adidas Panama City Marathon",
+  "aims_id": "10504",
+  "country": "PAN",
+  "date": "2027-08-01",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Sunshine Coast Marathon Festival",
+  "aims_id": "10019",
+  "country": "AUS",
+  "date": "2027-08-01",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Siberian International Marathon",
+  "aims_id": "778",
+  "country": "RUS",
+  "date": "2027-08-07",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "Angkor Empire Marathon",
+  "aims_id": "10008",
+  "country": "CAM",
+  "date": "2027-08-08",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Sarawak Energy Marathon",
+  "aims_id": "10458",
+  "country": "MAS",
+  "date": "2027-08-08",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Taiping Half Marathon",
+  "aims_id": "10459",
+  "country": "MAS",
+  "date": "2027-08-08",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Dadi Prakashmani Abu Half Marathon",
+  "aims_id": "10306",
+  "country": "IND",
+  "date": "2027-08-10",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Maldives Half Marathon",
+  "aims_id": "10497",
+  "country": "MDV",
+  "date": "2027-08-13",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "CRDB Bank Marathon",
+  "aims_id": "10350",
+  "country": "TAN",
+  "date": "2027-08-15",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Paavo Nurmi Marathon, Half and 10k",
+  "aims_id": "763",
+  "country": "FIN",
+  "date": "2027-08-20",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Islandsbanki Reykjavik Marathon",
+  "aims_id": "780",
+  "country": "ISL",
+  "date": "2027-08-21",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Songkhla Marathon",
+  "aims_id": "10390",
+  "country": "THA",
+  "date": "2027-08-21",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "adidas Stockholm Half Marathon",
+  "aims_id": "808",
+  "country": "SWE",
+  "date": "2027-08-21",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Björn Borg Helsinki Marathon",
+  "aims_id": "10198",
+  "country": "FIN",
+  "date": "2027-08-28",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "NMDC Hyderabad Marathon powered by IDFC FIRST Bank",
+  "aims_id": "10253",
+  "country": "IND",
+  "date": "2027-08-28",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Stavanger Marathon",
+  "aims_id": "10144",
+  "country": "NOR",
+  "date": "2027-08-28",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Maratón Internacional de Asunción",
+  "aims_id": "786",
+  "country": "PAR",
+  "date": "2027-08-29",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Abbott Longford Marathon",
+  "aims_id": "785",
+  "country": "IRL",
+  "date": "2027-08-29",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Maratón de la Ciudad de México Telcel",
+  "aims_id": "790",
+  "country": "MEX",
+  "date": "2027-08-29",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Mumbai Half Marathon",
+  "aims_id": "10209",
+  "country": "IND",
+  "date": "2027-08-29",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "42nd Wizz Air Budapest Half Marathon",
+  "aims_id": "802",
+  "country": "HUN",
+  "date": "2027-09-05",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Pushkin – St Petersburg Marathon",
+  "aims_id": "10356",
+  "country": "RUS",
+  "date": "2027-09-05",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Watlaharnrai Half Marathon",
+  "aims_id": "10494",
+  "country": "THA",
+  "date": "2027-09-05",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Vedanta Zinc City Half Marathon",
+  "aims_id": "10437",
+  "country": "IND",
+  "date": "2027-09-05",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Ladakh Marathon & Ultra",
+  "aims_id": "10077",
+  "country": "IND",
+  "date": "2027-09-09",
+  "dist": [
+   "M",
+   "H",
+   "R",
+   "U"
+  ]
+ },
+ {
+  "name": "Jungfrau-Marathon",
+  "aims_id": "798",
+  "country": "SUI",
+  "date": "2027-09-10",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Swedbank Tallinn Marathon, Relay Marathon, Half, 10K & 5K",
+  "aims_id": "805",
+  "country": "EST",
+  "date": "2027-09-10",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Kota Bharu Half Marathon",
+  "aims_id": "10463",
+  "country": "MAS",
+  "date": "2027-09-11",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Halfmarathon Altötting",
+  "aims_id": "10219",
+  "country": "GER",
+  "date": "2027-09-12",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Volksbank-Münster-Marathon",
+  "aims_id": "1115",
+  "country": "GER",
+  "date": "2027-09-12",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "dm Women’s Run",
+  "aims_id": "10456",
+  "country": "SVK",
+  "date": "2027-09-18",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Greifenseelauf Uster",
+  "aims_id": "10234",
+  "country": "SUI",
+  "date": "2027-09-18",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Copenhagen Half Marathon",
+  "aims_id": "803",
+  "country": "DEN",
+  "date": "2027-09-19",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Hyundai Porto Half Marathon",
+  "aims_id": "810",
+  "country": "POR",
+  "date": "2027-09-19",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Maratonina Città di Udine",
+  "aims_id": "826",
+  "country": "ITA",
+  "date": "2027-09-19",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Wipro Bengaluru Marathon",
+  "aims_id": "10155",
+  "country": "IND",
+  "date": "2027-09-25",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Chisinau International Marathon",
+  "aims_id": "10135",
+  "country": "MDA",
+  "date": "2027-09-25",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Kathmandu Marathon",
+  "aims_id": "10405",
+  "country": "NEP",
+  "date": "2027-09-25",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "StraLugano",
+  "aims_id": "10327",
+  "country": "SUI",
+  "date": "2027-09-25",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Galaxy Vladivostok Marathon",
+  "aims_id": "10206",
+  "country": "RUS",
+  "date": "2027-09-25",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "H.C. Andersen Marathon",
+  "aims_id": "818",
+  "country": "DEN",
+  "date": "2027-09-26",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Generali Berlin-Marathon",
+  "aims_id": "822",
+  "country": "GER",
+  "date": "2027-09-26",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Loch Ness Marathon",
+  "aims_id": "821",
+  "country": "GBR",
+  "date": "2027-09-26",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Trento Half Marathon",
+  "aims_id": "10115",
+  "country": "ITA",
+  "date": "2027-09-26",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "27th International WACHAUmarathon",
+  "aims_id": "812",
+  "country": "AUT",
+  "date": "2027-09-26",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "49th Warsaw Marathon",
+  "aims_id": "10017",
+  "country": "POL",
+  "date": "2027-09-26",
+  "dist": [
+   "M",
+   "R"
+  ]
+ },
+ {
+  "name": "Tartu City Marathon",
+  "aims_id": "10050",
+  "country": "EST",
+  "date": "2027-10-02",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Sekhon Indian Air Force Marathon (SIM)",
+  "aims_id": "10508",
+  "country": "IND",
+  "date": "2027-10-03",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Almaty Marathon",
+  "aims_id": "10040",
+  "country": "KAZ",
+  "date": "2027-10-03",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "42nd SPAR Budapest Marathon",
+  "aims_id": "838",
+  "country": "HUN",
+  "date": "2027-10-09",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "EDP Lisbon Marathon",
+  "aims_id": "827",
+  "country": "POR",
+  "date": "2027-10-09",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "3 Country Sparkasse Marathon",
+  "aims_id": "839",
+  "country": "AUT",
+  "date": "2027-10-10",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Bank of America Chicago Marathon",
+  "aims_id": "1143",
+  "country": "USA",
+  "date": "2027-10-10",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Hyundai Lisbon Half Marathon",
+  "aims_id": "10452",
+  "country": "POR",
+  "date": "2027-10-10",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Royal Victoria Marathon",
+  "aims_id": "833",
+  "country": "CAN",
+  "date": "2027-10-10",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Zagreb Marathon, Half and 10K",
+  "aims_id": "840",
+  "country": "CRO",
+  "date": "2027-10-10",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "ActivePulse Chattogram International Marathon",
+  "aims_id": "20167",
+  "country": "BAN",
+  "date": "2027-10-15",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "NLB Ljubljana Marathon",
+  "aims_id": "861",
+  "country": "SLO",
+  "date": "2027-10-16",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "International Thessaloniki Night Halfmarathon, 10K, 5K & 1 Mile",
+  "aims_id": "10007",
+  "country": "GRE",
+  "date": "2027-10-16",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Vedanta Delhi Half Marathon",
+  "aims_id": "906",
+  "country": "IND",
+  "date": "2027-10-17",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Kuching Marathon",
+  "aims_id": "10127",
+  "country": "MAS",
+  "date": "2027-10-17",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "TUI Palma Marathon Mallorca",
+  "aims_id": "10133",
+  "country": "ESP",
+  "date": "2027-10-17",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Great Welsh Marathon",
+  "aims_id": "10375",
+  "country": "GBR",
+  "date": "2027-10-17",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "TREK Antwerp Marathon",
+  "aims_id": "709",
+  "country": "BEL",
+  "date": "2027-10-24",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Irish Life Dublin Marathon",
+  "aims_id": "869",
+  "country": "IRL",
+  "date": "2027-10-24",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "EVA Air Marathon",
+  "aims_id": "10256",
+  "country": "TPE",
+  "date": "2027-10-24",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Lausanne Marathon",
+  "aims_id": "860",
+  "country": "SUI",
+  "date": "2027-10-24",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Neapolis Marathon",
+  "aims_id": "20171",
+  "country": "ITA",
+  "date": "2027-10-24",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Valencia Half Marathon Trinidad Alfonso Wizz Air",
+  "aims_id": "854",
+  "country": "ESP",
+  "date": "2027-10-24",
+  "dist": [
+   "H"
+  ]
+ },
+ {
+  "name": "Venicemarathon",
+  "aims_id": "863",
+  "country": "ITA",
+  "date": "2027-10-24",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "TCS Amsterdam Marathon",
+  "aims_id": "851",
+  "country": "NED",
+  "date": "2027-10-30",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "China Airlines Marathon – The Starry Night Run",
+  "aims_id": "20161",
+  "country": "TPE",
+  "date": "2027-10-30",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Maratón Aguascalientes",
+  "aims_id": "10005",
+  "country": "MEX",
+  "date": "2027-10-31",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Mainova Frankfurt Marathon",
+  "aims_id": "858",
+  "country": "GER",
+  "date": "2027-10-31",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "SwissCityMarathon – Lucerne",
+  "aims_id": "862",
+  "country": "SUI",
+  "date": "2027-10-31",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Turkistan Marathon",
+  "aims_id": "10439",
+  "country": "KAZ",
+  "date": "2027-10-31",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "İstanbul Marathon",
+  "aims_id": "882",
+  "country": "TUR",
+  "date": "2027-11-07",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "French Riviera Marathon Nice-Cannes",
+  "aims_id": "878",
+  "country": "FRA",
+  "date": "2027-11-07",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Antarctic Ice Ultra",
+  "aims_id": "10443",
+  "country": "ATA",
+  "date": "2027-11-12",
+  "dist": [
+   "M",
+   "H",
+   "R",
+   "U"
+  ]
+ },
+ {
+  "name": "RunRise Nation Diabetes Day Half Marathon 2026",
+  "aims_id": "20166",
+  "country": "BAN",
+  "date": "2027-11-12",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Taiwan’s Rice Heaven Tianzhong Marathon",
+  "aims_id": "10337",
+  "country": "TPE",
+  "date": "2027-11-13",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Ravenna Marathon City of Art",
+  "aims_id": "1121",
+  "country": "ITA",
+  "date": "2027-11-14",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Ust Trivandrum Marathon",
+  "aims_id": "10514",
+  "country": "IND",
+  "date": "2027-11-14",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Opsonin Pharma Inspiring Bangladesh Half Marathon 2026 Powered by Centrum Recharge & Performance by STRIKER",
+  "aims_id": "10477",
+  "country": "BAN",
+  "date": "2027-11-19",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Jolshiri Marathon",
+  "aims_id": "10316",
+  "country": "BAN",
+  "date": "2027-11-19",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Hsinchu City Marathon",
+  "aims_id": "10485",
+  "country": "TPE",
+  "date": "2027-11-21",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "10th “Olympic Day” Marathon Thessaloniki Greece",
+  "aims_id": "10406",
+  "country": "GRE",
+  "date": "2027-11-21",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Ring Running Series",
+  "aims_id": "10360",
+  "country": "GER",
+  "date": "2027-11-22",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "Maratona Monumental de Brasília",
+  "aims_id": "10423",
+  "country": "BRA",
+  "date": "2027-11-27",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Maratón 7 Colores",
+  "aims_id": "10483",
+  "country": "COL",
+  "date": "2027-11-28",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Beirut Marathon",
+  "aims_id": "880",
+  "country": "LIB",
+  "date": "2027-11-28",
+  "dist": [
+   "M",
+   "H"
+  ]
+ },
+ {
+  "name": "KLM Curaçao Marathon (& 21.1K, 10K, 5K)",
+  "aims_id": "10094",
+  "country": "CUR",
+  "date": "2027-11-28",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Powerade Milano Half Marathon",
+  "aims_id": "10401",
+  "country": "ITA",
+  "date": "2027-11-28",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Stop GBV Half Marathon Zanzibar",
+  "aims_id": "10422",
+  "country": "TAN",
+  "date": "2027-11-28",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Run Bhopal Run",
+  "aims_id": "10486",
+  "country": "IND",
+  "date": "2027-12-05",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Angkor Wat International Half Marathon",
+  "aims_id": "911",
+  "country": "CAM",
+  "date": "2027-12-05",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Walkers Cayman Islands Marathon",
+  "aims_id": "912",
+  "country": "CAY",
+  "date": "2027-12-05",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Pune International Marathon",
+  "aims_id": "917",
+  "country": "IND",
+  "date": "2027-12-05",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Reggae Marathon - the Half Marathon, 10K & 5K",
+  "aims_id": "910",
+  "country": "JAM",
+  "date": "2027-12-05",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "San José CR 10K, Half & Marathon",
+  "aims_id": "913",
+  "country": "CRC",
+  "date": "2027-12-05",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Shenzhen Marathon",
+  "aims_id": "10481",
+  "country": "CHN",
+  "date": "2027-12-05",
+  "dist": []
+ },
+ {
+  "name": "Marathon COMAR Tunis - Carthage",
+  "aims_id": "10232",
+  "country": "TUN",
+  "date": "2027-12-05",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Eilat International Desert Marathon",
+  "aims_id": "10029",
+  "country": "ISR",
+  "date": "2027-12-10",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Bajaj Pune Marathon",
+  "aims_id": "20176",
+  "country": "IND",
+  "date": "2027-12-12",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Antarctic Ice Marathon & 100k",
+  "aims_id": "893",
+  "country": "ATA",
+  "date": "2027-12-13",
+  "dist": [
+   "U",
+   "M"
+  ]
+ },
+ {
+  "name": "Run For The Earth",
+  "aims_id": "20163",
+  "country": "BAN",
+  "date": "2027-12-17",
+  "dist": [
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Chiang Mai Marathon",
+  "aims_id": "10433",
+  "country": "THA",
+  "date": "2027-12-19",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Taipei Marathon",
+  "aims_id": "927",
+  "country": "TPE",
+  "date": "2027-12-19",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Freshworks Chennai Marathon",
+  "aims_id": "20159",
+  "country": "IND",
+  "date": "2028-01-02",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Cox’s Bazar International Marathon",
+  "aims_id": "20173",
+  "country": "BAN",
+  "date": "2028-01-08",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Maui Oceanfront Marathon, Maui Oceanfront Half Marathon, 6-Miler, 5K",
+  "aims_id": "638",
+  "country": "USA",
+  "date": "2028-01-16",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ },
+ {
+  "name": "Zurich Maratón de Sevilla",
+  "aims_id": "652",
+  "country": "ESP",
+  "date": "2028-02-20",
+  "dist": [
+   "M"
+  ]
+ },
+ {
+  "name": "Dhaka 25K",
+  "aims_id": "10424",
+  "country": "BAN",
+  "date": "2028-03-10",
+  "dist": [
+   "R"
+  ]
+ },
+ {
+  "name": "Lumbini Peace Marathon Running Around Buddha’s Home",
+  "aims_id": "10479",
+  "country": "NEP",
+  "date": "2028-03-10",
+  "dist": [
+   "M",
+   "H",
+   "R"
+  ]
+ }
+]

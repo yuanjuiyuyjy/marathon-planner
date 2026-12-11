@@ -1,0 +1,2295 @@
+[
+ {
+  "id": "shanghai",
+  "name_zh": "上海馬拉松",
+  "name_en": "Shanghai Marathon",
+  "country": "中國",
+  "city": "上海",
+  "region": "中國",
+  "lat": 31.24,
+  "lon": 121.49,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": false,
+   "other": "大滿貫候選賽事",
+   "national": null
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "07:00",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h30m",
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-26",
+   "2024-12-01",
+   "2025-11-30",
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": "不晚於 2027 年 4 月底",
+   "close": "約 5 月底",
+   "method": "抽籤",
+   "fee": "國內 200 元人民幣；境外約 1,150 元（第三方資料）",
+   "note": "台灣跑者需台胞證；境外窗口 foreigner@shmarathon.com"
+  },
+  "website": "https://www.shmarathon.com",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 5,
+   "type": "點對點",
+   "desc": "外灘起跑→上海體育場，整體平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "PVG/SHA",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "華航、長榮、東航、上航等（松山–虹橋亦有）",
+   "transport": "虹橋地鐵 2 號線約 40 分鐘到外灘；浦東磁浮+地鐵約 1 小時",
+   "est_flight_twd": "7,000–14,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "The Ultimate Guide to the Shanghai Marathon (2026)",
+    "url": "https://marathonhandbook.com/ultimate-guide-to-shanghai-marathon/",
+    "source": "Marathon Handbook"
+   }
+  ],
+  "notes": "11 月底至 12 月初；中籤率低"
+ },
+ {
+  "id": "xiamen",
+  "name_zh": "廈門馬拉松",
+  "name_en": "Xiamen Marathon",
+  "country": "中國",
+  "city": "廈門",
+  "region": "中國",
+  "lat": 24.49,
+  "lon": 118.19,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Platinum",
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-01-10",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "07:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h15m",
+   "half": null
+  },
+  "past_dates": [
+   "2024-01-07",
+   "2025-01-05",
+   "2026-01-11"
+  ],
+  "registration": {
+   "open": "2026 年 9 月",
+   "close": "2026-10-14",
+   "method": "抽籤",
+   "fee": "國內 200 元；海外 576 元人民幣",
+   "note": "2027 屆報名已截止；需台胞證"
+  },
+  "website": "https://www.xmim.org",
+  "course": {
+   "elevation_gain_m": 40,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "點對點",
+   "desc": "沿環島路海岸線，平坦快速",
+   "records": null
+  },
+  "travel": {
+   "airport": "XMN",
+   "direct_from_tpe": true,
+   "flight_hours": 1.5,
+   "airlines": "華航、廈航、長榮等；或小三通經金門",
+   "transport": "高崎機場至會展中心起點約 30 分鐘車程",
+   "est_flight_twd": "6,000–12,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "去吧 活著便精彩 廈門國際馬拉松 介紹篇",
+    "url": "https://fitz.hk/sports/running/去吧-活著便精彩-廈門國際馬拉松-介紹篇",
+    "source": "Fitz 運動平台"
+   }
+  ],
+  "notes": "一月初海濱涼爽；起跑時間 2026 為 07:10，2027 依第三方為 07:30"
+ },
+ {
+  "id": "beijing",
+  "name_zh": "北京馬拉松",
+  "name_en": "Beijing Marathon",
+  "country": "中國",
+  "city": "北京",
+  "region": "中國",
+  "lat": 39.9,
+  "lon": 116.39,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "兼全國馬拉松錦標賽",
+   "national": null
+  },
+  "next_date": "2027-10-17",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "07:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h15m",
+   "half": null
+  },
+  "past_dates": [
+   "2023-10-29",
+   "2024-11-03",
+   "2025-11-02",
+   "2026-10-18"
+  ],
+  "registration": {
+   "open": "約 2027 年 9 月",
+   "close": "約 9 月下旬",
+   "method": "抽籤",
+   "fee": "200 元人民幣（中籤後繳）",
+   "note": "需 24 個月內 1 場全馬或 2 場半馬成績；海外報名費未確認"
+  },
+  "website": "https://www.beijing-marathon.com",
+  "course": {
+   "elevation_gain_m": 55,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "點對點",
+   "desc": "天安門廣場→奧林匹克公園，平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "PEK/PKX",
+   "direct_from_tpe": true,
+   "flight_hours": 3.5,
+   "airlines": "華航、長榮、國航等",
+   "transport": "首都機場快軌+地鐵約 1 小時至天安門",
+   "est_flight_twd": "8,000–15,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "95后的我，与北马的邂逅",
+    "url": "https://www.news.cn/sports/20241017/e4f4aca29eca4ea3bbf38cfbb230726c/c.html",
+    "source": "新華網"
+   }
+  ],
+  "notes": "近年在 10 月中至 11 月初；報名期短需留意"
+ },
+ {
+  "id": "guangzhou",
+  "name_zh": "廣州馬拉松",
+  "name_en": "Guangzhou Marathon",
+  "country": "中國",
+  "city": "廣州",
+  "region": "中國",
+  "lat": 23.14,
+  "lon": 113.32,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2026-12-20",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "07:00",
+   "half": "07:00"
+  },
+  "cutoff": {
+   "full": "6h15m",
+   "half": null
+  },
+  "past_dates": [
+   "2023-12-10",
+   "2024-12-08"
+  ],
+  "registration": {
+   "open": "2026-09-02",
+   "close": "2026-09-11",
+   "method": "抽籤",
+   "fee": "180 元人民幣（2026）",
+   "note": "2026 屆報名已截止；分四槍 07:00–07:30 起跑"
+  },
+  "website": "https://www.guangzhou-marathon.com",
+  "course": {
+   "elevation_gain_m": 30,
+   "elevation_range_m": null,
+   "flat_score": 5,
+   "type": "點對點",
+   "desc": "天河體育中心→海心沙，極平坦",
+   "records": null
+  },
+  "travel": {
+   "airport": "CAN",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "華航、長榮、南航等",
+   "transport": "白雲機場地鐵約 50 分鐘至天河",
+   "est_flight_twd": "6,000–12,000（估計）"
+  },
+  "articles": [],
+  "notes": "12 月中下旬；南方仍可能偏暖"
+ },
+ {
+  "id": "hangzhou",
+  "name_zh": "杭州馬拉松",
+  "name_en": "Hangzhou Marathon",
+  "country": "中國",
+  "city": "杭州",
+  "region": "中國",
+  "lat": 30.27,
+  "lon": 120.13,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "中國田協 A 類",
+   "national": null
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "07:00",
+   "half": "07:00"
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-05",
+   "2024-11-03",
+   "2025-11-02",
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": "約 2027 年 6 月下旬",
+   "close": "約 7 月",
+   "method": "抽籤",
+   "fee": "200 元人民幣（2026）",
+   "note": "設境外選手專屬通道"
+  },
+  "website": "https://hm.zhetiyu.cn",
+  "course": {
+   "elevation_gain_m": 131,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "黃龍體育中心起跑，2026 起串聯西湖與大運河，終點奧體中心",
+   "records": null
+  },
+  "travel": {
+   "airport": "HGH",
+   "direct_from_tpe": true,
+   "flight_hours": 1.75,
+   "airlines": "華航、長榮、東航等",
+   "transport": "蕭山機場地鐵約 1 小時至市區",
+   "est_flight_twd": "7,000–13,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "今日3.6万人开跑！2026杭州马拉松出行全攻略",
+    "url": "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/01/content_9363491.htm",
+    "source": "杭州網"
+   }
+  ],
+  "notes": "通常 11 月第一個週日"
+ },
+ {
+  "id": "wuxi",
+  "name_zh": "無錫馬拉松",
+  "name_en": "Wuxi Marathon",
+  "country": "中國",
+  "city": "無錫",
+  "region": "中國",
+  "lat": 31.52,
+  "lon": 120.3,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "櫻花季賽事",
+   "national": null
+  },
+  "next_date": "2027-03-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "07:30",
+   "half": "07:30"
+  },
+  "cutoff": {
+   "full": "6h15m",
+   "half": null
+  },
+  "past_dates": [
+   "2024-03-24",
+   "2025-03-23",
+   "2026-03-22"
+  ],
+  "registration": {
+   "open": "2026 年 12 月",
+   "close": "2026-12-31（第三方資料）",
+   "method": "抽籤",
+   "fee": "200 元人民幣",
+   "note": "2026 屆全馬中籤率約 11%"
+  },
+  "website": "https://www.wuximarathon.com",
+  "course": {
+   "elevation_gain_m": 25,
+   "elevation_range_m": null,
+   "flat_score": 5,
+   "type": "點對點",
+   "desc": "太湖畔與市區，極平坦，櫻花沿線",
+   "records": null
+  },
+  "travel": {
+   "airport": "PVG/SHA/WUX",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "經上海（華航、長榮、東航）再轉高鐵；無錫碩放亦有航班",
+   "transport": "上海虹橋搭高鐵約 30–40 分鐘到無錫",
+   "est_flight_twd": "7,000–13,000（估計）"
+  },
+  "articles": [
+   {
+    "title": "跟着马拉松“锡游记”：赴一场江南樱花之约",
+    "url": "https://www.yzwb.net/news/wl/202603/t20260302_326875.html",
+    "source": "揚子晚報網"
+   }
+  ],
+  "notes": "2027 日期第三方有 3/14 與 3/28 兩說，待官方公告"
+ },
+ {
+  "id": "chongqing",
+  "name_zh": "重慶馬拉松",
+  "name_en": "Chongqing Marathon",
+  "country": "中國",
+  "city": "重慶",
+  "region": "中國",
+  "lat": 29.55,
+  "lon": 106.58,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-03-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "08:00",
+   "half": "08:00"
+  },
+  "cutoff": {
+   "full": "6h30m",
+   "half": null
+  },
+  "past_dates": [
+   "2024-03-24",
+   "2025-03-23"
+  ],
+  "registration": {
+   "open": "2026-09-02",
+   "close": "2026-09-13",
+   "method": "抽籤",
+   "fee": "國內 200 元；海外 350 元人民幣",
+   "note": "2027 屆改至一月；報名已截止"
+  },
+  "website": "https://www.cqmarathon.com",
+  "course": {
+   "elevation_gain_m": 150,
+   "elevation_range_m": null,
+   "flat_score": 3,
+   "type": "折返",
+   "desc": "南濱路、巴濱路沿江，山城有坡",
+   "records": null
+  },
+  "travel": {
+   "airport": "CKG",
+   "direct_from_tpe": true,
+   "flight_hours": 2.5,
+   "airlines": "華航、長榮、川航等",
+   "transport": "江北機場地鐵約 1 小時至南岸",
+   "est_flight_twd": "8,000–14,000（估計）"
+  },
+  "articles": [],
+  "notes": "2027 屆由三月移至 1/10，冬季濕冷（日期依 AIMS 行事曆）"
+ },
+ {
+  "id": "shenzhen",
+  "name_zh": "深圳馬拉松",
+  "name_en": "Shenzhen Marathon",
+  "country": "中國",
+  "city": "深圳",
+  "region": "中國",
+  "lat": 22.54,
+  "lon": 114.06,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-12-05",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:30",
+   "half": null
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "抽籤",
+   "fee": "200 元人民幣（2026）",
+   "note": null
+  },
+  "website": "https://www.shenzhenmarathon.org.cn",
+  "course": {
+   "elevation_gain_m": 60,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "點對點",
+   "desc": "市民中心→寶安海濱廣場",
+   "records": null
+  },
+  "travel": {
+   "airport": "SZX/HKG",
+   "direct_from_tpe": true,
+   "flight_hours": 2.0,
+   "airlines": "華航、長榮、深航等；或飛香港過關",
+   "transport": "寶安機場地鐵至市民中心約 40 分鐘",
+   "est_flight_twd": "6,000–12,000（估計）"
+  },
+  "articles": [],
+  "notes": "2026 屆因溫濕度起跑提前至 06:30；WA 等級以 2025 金標推定"
+ },
+ {
+  "id": "lanzhou",
+  "name_zh": "蘭州馬拉松",
+  "name_en": "Lanzhou Marathon",
+  "country": "中國",
+  "city": "蘭州",
+  "region": "中國",
+  "lat": 36.06,
+  "lon": 103.83,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": true,
+   "wmm": false,
+   "other": "海拔約 1,500 公尺",
+   "national": null
+  },
+  "next_date": "2027-05-23",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "07:00",
+   "half": "07:00"
+  },
+  "cutoff": {
+   "full": "6h",
+   "half": null
+  },
+  "past_dates": [
+   "2026-05-24"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": "抽籤",
+   "fee": null,
+   "note": null
+  },
+  "website": "http://www.lzmarathon.com",
+  "course": {
+   "elevation_gain_m": 237,
+   "elevation_range_m": null,
+   "flat_score": 3.5,
+   "type": "點對點",
+   "desc": "沿黃河風情線，亞高原",
+   "records": null
+  },
+  "travel": {
+   "airport": "LHW",
+   "direct_from_tpe": false,
+   "flight_hours": 6.0,
+   "airlines": "無直飛，經上海/西安/廣州轉機",
+   "transport": "中川機場城際列車約 1 小時至市區",
+   "est_flight_twd": "12,000–20,000（估計）"
+  },
+  "articles": [],
+  "notes": "亞高原（約 1,500m）需適應；2027 日期為第三方資料"
+ },
+ {
+  "id": "nanjing_pukou",
+  "name_zh": "南京浦口馬拉松",
+  "name_en": "NanJing Pukou Marathon",
+  "country": "中國",
+  "city": "南京",
+  "region": "中國",
+  "lat": 32.06,
+  "lon": 118.78,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-03-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-03-08"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "wuhan",
+  "name_zh": "武漢馬拉松",
+  "name_en": "Bank of China Wuhan Marathon",
+  "country": "中國",
+  "city": "武漢",
+  "region": "中國",
+  "lat": 30.58,
+  "lon": 114.27,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-03-21",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-03-22"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "shijiazhuang",
+  "name_zh": "石家莊馬拉松",
+  "name_en": "Shijiazhuang Marathon",
+  "country": "中國",
+  "city": "石家莊",
+  "region": "中國",
+  "lat": 38.04,
+  "lon": 114.48,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-03-28",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-03-29"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "yancheng",
+  "name_zh": "鹽城馬拉松",
+  "name_en": "Yancheng Marathon",
+  "country": "中國",
+  "city": "鹽城",
+  "region": "中國",
+  "lat": 33.36,
+  "lon": 120.16,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-03-28",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-03-29"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "huaian",
+  "name_zh": "淮安馬拉松",
+  "name_en": "Huai'an Marathon",
+  "country": "中國",
+  "city": "淮安",
+  "region": "中國",
+  "lat": 33.59,
+  "lon": 119.02,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-04-11",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-04-12"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "yangling",
+  "name_zh": "楊凌馬拉松",
+  "name_en": "Yangling Marathon",
+  "country": "中國",
+  "city": "楊凌",
+  "region": "中國",
+  "lat": 34.27,
+  "lon": 108.08,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-04-11",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-04-12"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "qingdao",
+  "name_zh": "青島馬拉松",
+  "name_en": "Haier Qingdao Marathon",
+  "country": "中國",
+  "city": "青島",
+  "region": "中國",
+  "lat": 36.06,
+  "lon": 120.38,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-04-18",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-04-19"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "miyun",
+  "name_zh": "密雲馬拉松",
+  "name_en": "Miyun Marathon",
+  "country": "中國",
+  "city": "北京密雲",
+  "region": "中國",
+  "lat": 40.38,
+  "lon": 116.84,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-04-25",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-04-26"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "dalian",
+  "name_zh": "大連國際馬拉松",
+  "name_en": "The 36th Dalian Marathon",
+  "country": "中國",
+  "city": "大連",
+  "region": "中國",
+  "lat": 38.91,
+  "lon": 121.6,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": true,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-04-25",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2018-05-13",
+   "2019-05-12",
+   "2023-10-22",
+   "2025-05-11",
+   "2026-04-26"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補"
+ },
+ {
+  "id": "jilin",
+  "name_zh": "吉林市馬拉松",
+  "name_en": "Jilin City Marathon",
+  "country": "中國",
+  "city": "吉林",
+  "region": "中國",
+  "lat": 43.85,
+  "lon": 126.56,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-05-30",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-05-31"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "guiyang",
+  "name_zh": "貴陽馬拉松",
+  "name_en": "Guiyang Marathon",
+  "country": "中國",
+  "city": "貴陽",
+  "region": "中國",
+  "lat": 26.58,
+  "lon": 106.72,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-06-13",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-06-14"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "shenyang",
+  "name_zh": "瀋陽馬拉松",
+  "name_en": "Shenyang Marathon",
+  "country": "中國",
+  "city": "瀋陽",
+  "region": "中國",
+  "lat": 41.79,
+  "lon": 123.43,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-09-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-09-06"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "harbin",
+  "name_zh": "哈爾濱馬拉松",
+  "name_en": "Harbin Marathon",
+  "country": "中國",
+  "city": "哈爾濱",
+  "region": "中國",
+  "lat": 45.75,
+  "lon": 126.65,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-09-12",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-09-13"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "taiyuan",
+  "name_zh": "太原馬拉松",
+  "name_en": "Taiyuan Marathon",
+  "country": "中國",
+  "city": "太原",
+  "region": "中國",
+  "lat": 37.87,
+  "lon": 112.56,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-09-26",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-09-27"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "xian",
+  "name_zh": "西安馬拉松",
+  "name_en": "Xi'an Marathon",
+  "country": "中國",
+  "city": "西安",
+  "region": "中國",
+  "lat": 34.26,
+  "lon": 108.93,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-10-17",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-10-18"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "dongying",
+  "name_zh": "黃河口東營馬拉松",
+  "name_en": "Yellow River Estuary Dongying Marathon",
+  "country": "中國",
+  "city": "東營",
+  "region": "中國",
+  "lat": 37.46,
+  "lon": 118.49,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Gold",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-10-17",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-10-18"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "chengdu",
+  "name_zh": "成都馬拉松",
+  "name_en": "Chengdu Marathon",
+  "country": "中國",
+  "city": "成都",
+  "region": "中國",
+  "lat": 30.67,
+  "lon": 104.07,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-10-24",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-10-25"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "yichang",
+  "name_zh": "宜昌馬拉松",
+  "name_en": "Yichang Marathon",
+  "country": "中國",
+  "city": "宜昌",
+  "region": "中國",
+  "lat": 30.71,
+  "lon": 111.28,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-10-31",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "xichang",
+  "name_zh": "西昌邛海濕地馬拉松",
+  "name_en": "Xichang Lake Qionghai Wetlands Marathon",
+  "country": "中國",
+  "city": "西昌",
+  "region": "中國",
+  "lat": 27.9,
+  "lon": 102.26,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-06",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-07"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "gaochun",
+  "name_zh": "高淳馬拉松",
+  "name_en": "Gaochun Marathon",
+  "country": "中國",
+  "city": "南京高淳",
+  "region": "中國",
+  "lat": 31.33,
+  "lon": 118.88,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "xinyu",
+  "name_zh": "新余仙女湖馬拉松",
+  "name_en": "Xinyu fairy lake marathon",
+  "country": "中國",
+  "city": "新余",
+  "region": "中國",
+  "lat": 27.8,
+  "lon": 114.93,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "guilin",
+  "name_zh": "桂林馬拉松",
+  "name_en": "Guilin Marathon",
+  "country": "中國",
+  "city": "桂林",
+  "region": "中國",
+  "lat": 25.28,
+  "lon": 110.3,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-15"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "nanchang",
+  "name_zh": "南昌馬拉松",
+  "name_en": "Nanchang Marathon",
+  "country": "中國",
+  "city": "南昌",
+  "region": "中國",
+  "lat": 28.68,
+  "lon": 115.85,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-14",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-15"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "china_asean",
+  "name_zh": "中國—東盟馬拉松",
+  "name_en": "China-Asean Marathon",
+  "country": "中國",
+  "city": "南寧",
+  "region": "中國",
+  "lat": 22.82,
+  "lon": 108.32,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-21",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-22"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "nanjing",
+  "name_zh": "南京馬拉松",
+  "name_en": "Nanjing Marathon",
+  "country": "中國",
+  "city": "南京",
+  "region": "中國",
+  "lat": 32.06,
+  "lon": 118.78,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-21",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-22"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "guangan",
+  "name_zh": "廣安馬拉松",
+  "name_en": "Guang'an Marathon",
+  "country": "中國",
+  "city": "廣安",
+  "region": "中國",
+  "lat": 30.47,
+  "lon": 106.64,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-11-28",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-29"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "kunming",
+  "name_zh": "昆明馬拉松",
+  "name_en": "SCO Kunming Marathon",
+  "country": "中國",
+  "city": "昆明",
+  "region": "中國",
+  "lat": 25.04,
+  "lon": 102.72,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2027-12-05",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-12-06"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補；日期依去年同週推估"
+ },
+ {
+  "id": "nanning",
+  "name_zh": "南寧馬拉松",
+  "name_en": "Nanning Marathon",
+  "country": "中國",
+  "city": "南寧",
+  "region": "中國",
+  "lat": 22.82,
+  "lon": 108.32,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2026-12-20",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補"
+ },
+ {
+  "id": "fuzhou",
+  "name_zh": "福州馬拉松",
+  "name_en": "Fuzhou Marathona",
+  "country": "中國",
+  "city": "福州",
+  "region": "中國",
+  "lat": 26.06,
+  "lon": 119.31,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Elite",
+   "aims": false,
+   "wmm": false,
+   "national": null,
+   "other": null
+  },
+  "next_date": "2026-12-27",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": null,
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "由 WA/AIMS 官方名單自動建立，其餘欄位待補"
+ }
+]
