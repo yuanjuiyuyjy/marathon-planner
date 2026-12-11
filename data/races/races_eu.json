@@ -252,8 +252,8 @@
    "wmm": false,
    "other": null
   },
-  "next_date": "2027-10-17",
-  "date_status": "estimated",
+  "next_date": "2027-10-31",
+  "date_status": "confirmed",
   "start_time": {
    "full": "09:30",
    "half": "12:45"
@@ -398,7 +398,7 @@
    "other": null
   },
   "next_date": "2027-04-11",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "10:00",
    "half": null
@@ -548,7 +548,7 @@
    "other": null
   },
   "next_date": "2027-03-14",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "08:30",
    "half": null
@@ -615,7 +615,7 @@
    "other": "2024 為 Elite；歐洲經典馬拉松系列（EMC）成員"
   },
   "next_date": "2027-10-31",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "10:00",
    "half": null
@@ -950,7 +950,7 @@
    "other": "2024 WA 名單未見，等級待確認"
   },
   "next_date": "2027-04-25",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "09:30",
    "half": null
@@ -1196,8 +1196,8 @@
    "wmm": false,
    "other": "歐洲經典馬拉松系列（EMC）成員"
   },
-  "next_date": "2027-10-31",
-  "date_status": "estimated",
+  "next_date": "2027-10-24",
+  "date_status": "confirmed",
   "start_time": {
    "full": "08:45",
    "half": null
@@ -1574,7 +1574,7 @@
    "other": "歐洲經典馬拉松系列（EMC）成員"
   },
   "next_date": "2027-05-29",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "12:00",
    "half": null
@@ -1635,7 +1635,7 @@
    "other": null
   },
   "next_date": "2027-09-26",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": "09:00",
    "half": null
@@ -1696,7 +1696,7 @@
    "other": null
   },
   "next_date": "2027-10-24",
-  "date_status": "estimated",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -1737,5 +1737,296 @@
   },
   "articles": [],
   "notes": "後段橋多、潟湖長堤易有風"
+ },
+ {
+  "id": "manchester",
+  "name_zh": "曼徹斯特馬拉松",
+  "name_en": "adidas Manchester Marathon",
+  "country": "英國",
+  "city": "曼徹斯特",
+  "region": "歐洲",
+  "lat": 53.48,
+  "lon": -2.24,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-04-18",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.manchestermarathon.co.uk/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "官網標榜平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "WA 2027 標籤賽事；日期依 WA 行事曆；往年日期待補（暫無氣溫）"
+ },
+ {
+  "id": "utrecht",
+  "name_zh": "烏特勒支馬拉松",
+  "name_en": "Utrecht Marathon",
+  "country": "荷蘭",
+  "city": "烏特勒支",
+  "region": "歐洲",
+  "lat": 52.09,
+  "lon": 5.12,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-06-23",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": "https://utrechtmarathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "荷蘭平地；難度為依賽道概況的估計，尚無可靠爬升數據",
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "WA 2027 標籤賽事；WA 行事曆列 2027-06-23（週三），日期可疑，待官網確認；往年日期待補（暫無氣溫）"
+ },
+ {
+  "id": "cologne",
+  "name_zh": "科隆馬拉松",
+  "name_en": "Generali Köln Marathon",
+  "country": "德國",
+  "city": "科隆",
+  "region": "歐洲",
+  "lat": 50.94,
+  "lon": 6.96,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-10-03",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-10-04"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": "https://generali-koeln-marathon.de/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "萊茵河畔市區，平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "WA 標籤賽事；日期依 WA 行事曆"
+ },
+ {
+  "id": "bucharest",
+  "name_zh": "布加勒斯特馬拉松",
+  "name_en": "Raiffeisen Bank Bucharest Marathon",
+  "country": "羅馬尼亞",
+  "city": "布加勒斯特",
+  "region": "歐洲",
+  "lat": 44.43,
+  "lon": 26.1,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-10-10",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-10-11"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": "https://bucharest-marathon.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "城市多圈",
+   "desc": "市區大道，大致平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "WA 2027 標籤賽事（兼羅馬尼亞全國錦標賽）；日期依 WA 行事曆"
+ },
+ {
+  "id": "porto",
+  "name_zh": "波多馬拉松",
+  "name_en": "EDP Porto Marathon",
+  "country": "葡萄牙",
+  "city": "波多",
+  "region": "歐洲",
+  "lat": 41.15,
+  "lon": -8.61,
+  "distances": [
+   "full"
+  ],
+  "labels": {
+   "wa": "Label",
+   "aims": false,
+   "wmm": false,
+   "other": null,
+   "national": null
+  },
+  "next_date": "2027-11-07",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": null
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": "https://www.maratonadoporto.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": 4,
+   "type": "濱海與河岸折返",
+   "desc": "沿海岸與斗羅河岸，大致平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "WA 標籤賽事；日期依 WA 行事曆"
  }
 ]
