@@ -630,7 +630,7 @@
   ],
   "labels": {
    "wa": null,
-   "aims": true,
+   "aims": false,
    "wmm": false,
    "other": "新賽事（2026 起）",
    "national": null
@@ -691,9 +691,9 @@
   ],
   "labels": {
    "wa": null,
-   "aims": true,
+   "aims": false,
    "wmm": false,
-   "other": null,
+   "other": "精選：溫泉目的地",
    "national": null
   },
   "next_date": "2026-12-12",
@@ -822,9 +822,9 @@
   ],
   "labels": {
    "wa": null,
-   "aims": false,
+   "aims": true,
    "wmm": false,
-   "other": "山區賽",
+   "other": "山區賽；AIMS 準會員（Associate member）",
    "national": null
   },
   "next_date": "2027-11-07",
@@ -1385,7 +1385,7 @@
    "wa": null,
    "aims": false,
    "wmm": false,
-   "other": "協會列表標示 AIMS/IAAF 丈量員丈量",
+   "other": "精選：宜蘭旅遊目的地（全馬＋半馬限額 2,500）",
    "national": null
   },
   "next_date": "2027-04-10",
@@ -1617,5 +1617,930 @@
   },
   "articles": [],
   "notes": "山區坡道多、交通不便，建議前一晚住水庫附近；田協已列 2027-12-12 第 44 屆"
+ },
+ {
+  "id": "cal_starlight",
+  "name_zh": "華航馬拉松－星光夜跑",
+  "name_en": "China Airlines Marathon – The Starry Night Run",
+  "country": "台灣",
+  "city": "臺北市",
+  "region": "台灣",
+  "lat": 25.07,
+  "lon": 121.53,
+  "distances": [
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "AIMS 會員；夜跑半馬",
+   "national": null
+  },
+  "next_date": "2027-10-30",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": "17:00"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2024-10-12",
+   "2025-10-11",
+   "2026-10-31"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": null
+  },
+  "website": "https://irunner.biji.co/CIMarathon2026",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "河濱夜跑",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "傍晚起跑的半馬；2027 日期依 AIMS 行事曆"
+ },
+ {
+  "id": "ns_run",
+  "name_zh": "NS RUN 南山人壽半程馬拉松",
+  "name_en": "NS Run",
+  "country": "台灣",
+  "city": "臺北市",
+  "region": "台灣",
+  "lat": 25.04,
+  "lon": 121.51,
+  "distances": [
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "AIMS 準會員（Associate member）",
+   "national": null
+  },
+  "next_date": "2027-11-14",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": "05:30"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-22"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：半馬 3,000"
+  },
+  "website": "https://nanshanrun.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "城市路跑",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "總統府前起跑；2027 日期依路跑協會全國賽會列表"
+ },
+ {
+  "id": "ts_women",
+  "name_zh": "台新新光女子路跑（TS Women Run）",
+  "name_en": "TS Women Run",
+  "country": "台灣",
+  "city": "臺北市",
+  "region": "台灣",
+  "lat": 25.04,
+  "lon": 121.51,
+  "distances": [
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "AIMS 會員；限女性參加",
+   "national": null
+  },
+  "next_date": "2027-04-11",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": null,
+   "half": "05:30"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2025-04-13",
+   "2026-04-12"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2027 屆限額：半馬 6,000"
+  },
+  "website": "https://www.womenruntpe.com/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "城市路跑",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "限女性；2027 起點改為凱達格蘭大道"
+ },
+ {
+  "id": "xinwu",
+  "name_zh": "新屋魚米之鄉馬拉松（半馬）",
+  "name_en": "XinWu Half Marathon",
+  "country": "台灣",
+  "city": "桃園市新屋區",
+  "region": "台灣",
+  "lat": 24.97,
+  "lon": 121.07,
+  "distances": [
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": true,
+   "wmm": false,
+   "other": "AIMS 會員",
+   "national": null
+  },
+  "next_date": "2027-10-03",
+  "date_status": "estimated",
+  "start_time": {
+   "full": null,
+   "half": "06:00"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-09-17",
+   "2024-10-06",
+   "2025-09-28",
+   "2026-10-04"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：半馬 3,500"
+  },
+  "website": "https://lohasnet.tw/XinWuMarathon2026/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "鄉間平路",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "最長組別為半馬；2027 日期為推估"
+ },
+ {
+  "id": "penghu",
+  "name_zh": "菊島澎湖跨海馬拉松",
+  "name_en": "Penghu Cross-Sea Marathon",
+  "country": "台灣",
+  "city": "澎湖縣西嶼鄉",
+  "region": "台灣",
+  "lat": 23.58,
+  "lon": 119.5,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：離島目的地",
+   "national": null
+  },
+  "next_date": "2027-11-07",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:30",
+   "half": "06:30"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-05",
+   "2024-11-03",
+   "2025-11-02",
+   "2026-11-01"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：全馬 1,200、半馬 1,500"
+  },
+  "website": "https://bao-ming.com/eb/content/6984",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "跨海大橋、濱海",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "澎湖國家風景區管理處主辦；歷年在 11 月第一個週日，2027 日期為推估；東北季風強"
+ },
+ {
+  "id": "matsu",
+  "name_zh": "馬祖馬拉松",
+  "name_en": "Matsu Marathon",
+  "country": "台灣",
+  "city": "連江縣南竿鄉",
+  "region": "台灣",
+  "lat": 26.16,
+  "lon": 119.94,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：離島目的地",
+   "national": null
+  },
+  "next_date": "2027-11-06",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:40",
+   "half": "06:40"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-04",
+   "2024-11-02",
+   "2025-11-02",
+   "2026-11-07"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：全馬 200、半馬 500"
+  },
+  "website": "https://bao-ming.com/eb/content/7137",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "島嶼丘陵",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "連江縣政府主辦；名額少、坡多；2027 日期為推估"
+ },
+ {
+  "id": "green_island",
+  "name_zh": "火燒島馬拉松（綠島）",
+  "name_en": "Green Island Marathon",
+  "country": "台灣",
+  "city": "臺東縣綠島鄉",
+  "region": "台灣",
+  "lat": 22.66,
+  "lon": 121.49,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：離島目的地",
+   "national": null
+  },
+  "next_date": "2027-10-03",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "05:30",
+   "half": "05:30"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2024-10-06",
+   "2025-10-19",
+   "2026-10-04"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：全馬 300、半馬 500"
+  },
+  "website": "https://bao-ming.com/eb/content/7076",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "環島公路",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "綠島鄉公所主辦；2027 日期為推估"
+ },
+ {
+  "id": "alishan",
+  "name_zh": "阿里山雲端馬拉松",
+  "name_en": "Alishan Marathon",
+  "country": "台灣",
+  "city": "嘉義縣阿里山鄉",
+  "region": "台灣",
+  "lat": 23.51,
+  "lon": 120.8,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：山區目的地",
+   "national": null
+  },
+  "next_date": "2027-04-25",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "05:30",
+   "half": "05:30"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2024-04-21",
+   "2025-04-27",
+   "2026-04-26"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：全馬 800、半馬 800"
+  },
+  "website": "http://eventpal.com.tw/url/AlishanRun",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "高海拔山路",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "海拔約 2,000 公尺以上，不適合 PB；2027 日期為推估"
+ },
+ {
+  "id": "fubei",
+  "name_zh": "府北馬拉松",
+  "name_en": "Fubei Marathon",
+  "country": "台灣",
+  "city": "臺南市新營區",
+  "region": "台灣",
+  "lat": 23.31,
+  "lon": 120.31,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：規模（全馬＋半馬限額 7,000）",
+   "national": null
+  },
+  "next_date": "2027-10-10",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": "06:00"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-10-11"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：全馬 3,000、半馬 4,000"
+  },
+  "website": "https://bao-ming.com/eb/content/6963",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "平原",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "協會列表上 2026 為首次出現；2027 日期為推估"
+ },
+ {
+  "id": "lukang",
+  "name_zh": "鹿港馬拉松",
+  "name_en": "Lukang Marathon",
+  "country": "台灣",
+  "city": "彰化縣鹿港鎮",
+  "region": "台灣",
+  "lat": 24.06,
+  "lon": 120.43,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：規模（全馬＋半馬限額 5,000）",
+   "national": null
+  },
+  "next_date": "2027-11-21",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:15",
+   "half": "06:15"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-19",
+   "2024-11-17",
+   "2025-11-16",
+   "2026-11-15"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：全馬 2,500、半馬 2,500"
+  },
+  "website": "https://lohasnet.tw/Lukang2026/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "平原",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "歷年在 11 月第三個週日，2027 日期為推估"
+ },
+ {
+  "id": "luoyusong",
+  "name_zh": "桃園落羽松秘境馬拉松",
+  "name_en": "Taoyuan Bald Cypress Marathon",
+  "country": "台灣",
+  "city": "桃園市中壢區",
+  "region": "台灣",
+  "lat": 24.93,
+  "lon": 121.24,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：規模（全馬＋半馬限額 3,800）",
+   "national": null
+  },
+  "next_date": "2027-11-28",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": "06:00"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2025-11-23",
+   "2026-11-22"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：全馬 1,300、半馬 2,500"
+  },
+  "website": "https://www.ctrun.com.tw/Activity?EventMain_ID=318",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "2025 名為大溪落羽松秘境馬拉松；2027 日期為推估"
+ },
+ {
+  "id": "dongshi",
+  "name_zh": "東石全國馬拉松",
+  "name_en": "Dongshi Marathon",
+  "country": "台灣",
+  "city": "嘉義縣東石鄉",
+  "region": "台灣",
+  "lat": 23.45,
+  "lon": 120.14,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：規模（全馬＋半馬限額 3,500）",
+   "national": null
+  },
+  "next_date": "2027-11-20",
+  "date_status": "estimated",
+  "start_time": {
+   "full": "06:00",
+   "half": "06:00"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2026-11-21"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：全馬 2,000、半馬 1,500"
+  },
+  "website": "https://bao-ming.com/eb/content/6898",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "濱海平路",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "協會列表上 2026 為首次出現；週六舉行；2027 日期為推估"
+ },
+ {
+  "id": "shengang",
+  "name_zh": "神岡馬（神豐國際同濟會全國公益馬拉松）",
+  "name_en": "Shengang Marathon",
+  "country": "台灣",
+  "city": "臺中市神岡區",
+  "region": "台灣",
+  "lat": 24.26,
+  "lon": 120.66,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：規模（全馬＋半馬限額 3,500）；臺中",
+   "national": null
+  },
+  "next_date": "2027-03-28",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:00",
+   "half": "06:00"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-26",
+   "2024-03-24",
+   "2025-03-23",
+   "2026-03-22"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2027 屆限額：全馬 1,500、半馬 2,000"
+  },
+  "website": "https://lohasnet.tw/Shengang-marathon2027/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "2027 起點為神岡國小"
+ },
+ {
+  "id": "chenxi",
+  "name_zh": "晨曦麥香馬拉松",
+  "name_en": "Chenxi Maixiang Marathon",
+  "country": "台灣",
+  "city": "臺中市大雅區",
+  "region": "台灣",
+  "lat": 24.23,
+  "lon": 120.65,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：臺中在地賽事（全馬＋半馬限額 3,000）",
+   "national": null
+  },
+  "next_date": "2027-02-21",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:00",
+   "half": "06:00"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-03-12",
+   "2024-02-25",
+   "2025-02-23",
+   "2026-03-01"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2027 屆限額：全馬 1,500、半馬 1,500"
+  },
+  "website": "https://lohasnet.tw/MaiXiang2027/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": null,
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "大雅小麥產區；規模略低於門檻，因臺中優先而收錄"
+ },
+ {
+  "id": "banqiao",
+  "name_zh": "板橋馬拉松路跑賽",
+  "name_en": "Banqiao Marathon",
+  "country": "台灣",
+  "city": "新北市板橋區",
+  "region": "台灣",
+  "lat": 24.99,
+  "lon": 121.44,
+  "distances": [
+   "full",
+   "half"
+  ],
+  "labels": {
+   "wa": null,
+   "aims": false,
+   "wmm": false,
+   "other": "精選：雙北在地賽事（全馬＋半馬限額 3,000）",
+   "national": null
+  },
+  "next_date": "2027-11-14",
+  "date_status": "confirmed",
+  "start_time": {
+   "full": "06:15",
+   "half": "06:15"
+  },
+  "cutoff": {
+   "full": null,
+   "half": null
+  },
+  "past_dates": [
+   "2023-11-26",
+   "2024-11-10",
+   "2025-11-09",
+   "2026-11-08"
+  ],
+  "registration": {
+   "open": null,
+   "close": null,
+   "method": null,
+   "fee": null,
+   "note": "2026 屆限額：全馬 1,500、半馬 1,500"
+  },
+  "website": "https://lohasnet.tw/Banqiao2026/",
+  "course": {
+   "elevation_gain_m": null,
+   "elevation_range_m": null,
+   "flat_score": null,
+   "type": "河濱自行車道",
+   "desc": null,
+   "records": null
+  },
+  "travel": {
+   "airport": null,
+   "direct_from_tpe": null,
+   "flight_hours": null,
+   "airlines": null,
+   "transport": null,
+   "est_flight_twd": null
+  },
+  "articles": [],
+  "notes": "規模略低於門檻，因雙北優先而收錄；2027 日期依路跑協會全國賽會列表"
  }
 ]

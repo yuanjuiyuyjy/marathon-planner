@@ -3878,9 +3878,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4,
+   "type": "濱海城市",
+   "desc": "安塔利亞濱海市區，大致平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -3943,9 +3943,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "濱海折返",
+   "desc": "沿海岸折返，平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -4007,9 +4007,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4,
+   "type": "點對點",
+   "desc": "佩拉到塞薩洛尼基，整體緩下坡；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -4322,9 +4322,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "城市兩圈",
+   "desc": "全馬跑兩圈，主辦說明無明顯起伏；第三方賽道資料，各來源數字不一",
    "records": null
   },
   "travel": {
@@ -4387,9 +4387,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4,
+   "type": "城市多圈",
+   "desc": "市區繞圈，大致平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -4451,9 +4451,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4,
+   "type": "濱海城市",
+   "desc": "哈尼亞市區與海岸，大致平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -4513,11 +4513,11 @@
   },
   "website": null,
   "course": {
-   "elevation_gain_m": null,
+   "elevation_gain_m": 130,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "2023 起改為單一大圈的平坦賽道；爬升約 130 公尺（第三方賽道資料，各來源數字不一）",
    "records": null
   },
   "travel": {
@@ -4580,9 +4580,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "平坦快速賽道，高低差約 20 公尺；第三方賽道資料，各來源數字不一",
    "records": null
   },
   "travel": {
@@ -4644,9 +4644,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "湖畔折返",
+   "desc": "沿蘇黎世湖到 Meilen 折返，大致平坦；爬升估計 100–170 公尺（第三方賽道資料，各來源數字不一）",
    "records": null
   },
   "travel": {
@@ -4764,9 +4764,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 3.5,
+   "type": "城市",
+   "desc": "市區緩起伏；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -4826,11 +4826,11 @@
   },
   "website": null,
   "course": {
-   "elevation_gain_m": null,
+   "elevation_gain_m": 280,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 3,
+   "type": "城市單圈",
+   "desc": "有明顯起伏；爬升約 280–400 公尺（第三方賽道資料，各來源數字不一）",
    "records": null
   },
   "travel": {
@@ -4954,9 +4954,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4,
+   "type": "城市單圈",
+   "desc": "市區與維斯瓦河畔，大致平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -5018,9 +5018,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "濱海多圈",
+   "desc": "沿海岸繞圈，平坦，風是主要變數；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -5077,9 +5077,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "濱海城市",
+   "desc": "亞得里亞海岸，平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -5142,9 +5142,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 2.5,
+   "type": "城市",
+   "desc": "卑爾根地形多丘陵，起伏明顯；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -5333,9 +5333,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4,
+   "type": "城市",
+   "desc": "河畔市區，大致平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -5393,9 +5393,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "濱海城市",
+   "desc": "阿威羅潟湖與海岸，平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -5520,9 +5520,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4,
+   "type": "城市",
+   "desc": "市區與河岸，大致平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -5647,11 +5647,11 @@
   },
   "website": null,
   "course": {
-   "elevation_gain_m": null,
+   "elevation_gain_m": 170,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 3,
+   "type": "城市單圈",
+   "desc": "有起伏，後段約 27–32 公里有爬坡；爬升估計 130–250 公尺（第三方賽道資料，各來源數字不一）",
    "records": null
   },
   "travel": {
@@ -5904,9 +5904,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 3.5,
+   "type": "城市公園步道",
+   "desc": "多為公園與自行車步道，連續小起伏與地下道；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -5969,9 +5969,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 3.5,
+   "type": "城市",
+   "desc": "市區與海岸步道，有小起伏；主賽事為半馬；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -6034,9 +6034,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 5,
+   "type": "單圈",
+   "desc": "荷蘭圩田地形，極平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -6227,11 +6227,11 @@
   },
   "website": null,
   "course": {
-   "elevation_gain_m": null,
+   "elevation_gain_m": 160,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 3.5,
+   "type": "點對點",
+   "desc": "自郊區鄉間跑回日內瓦市區，整體略下坡，前段有兩處爬坡；爬升約 140–160 公尺（第三方賽道資料，各來源數字不一）",
    "records": null
   },
   "travel": {
@@ -6545,9 +6545,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "鄉間",
+   "desc": "拉登齊鄉間平原，平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -6605,9 +6605,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "城市單圈",
+   "desc": "市區平坦，主要起伏是跨道加瓦河的橋；歷年路線有變動",
    "records": null
   },
   "travel": {
@@ -6670,9 +6670,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4.5,
+   "type": "城市兩圈",
+   "desc": "市區與薩爾察赫河畔跑兩圈，平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
@@ -6734,9 +6734,9 @@
   "course": {
    "elevation_gain_m": null,
    "elevation_range_m": null,
-   "flat_score": null,
-   "type": null,
-   "desc": null,
+   "flat_score": 4,
+   "type": "城市兩圈",
+   "desc": "沿美茵河與市區跑兩圈，大致平坦；難度為依賽道概況的估計，尚無可靠爬升數據",
    "records": null
   },
   "travel": {
