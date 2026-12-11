@@ -1135,7 +1135,7 @@
    "wmm": false,
    "other": null
   },
-  "next_date": "2027-10-10",
+  "next_date": "2027-10-09",
   "date_status": "estimated",
   "start_time": {
    "full": "08:00",
@@ -1176,7 +1176,7 @@
    "est_flight_twd": "30,000–50,000（來回經濟艙，估計）"
   },
   "articles": [],
-  "notes": "沿海可能有風"
+  "notes": "沿海可能有風；全馬在週六、半馬在週日（2026 為 10/10、10/11）。2027 官網尚未公告，AIMS 行事曆列 10/9（週六）"
  },
  {
   "id": "dublin",
@@ -1798,7 +1798,7 @@
  {
   "id": "utrecht",
   "name_zh": "烏特勒支馬拉松",
-  "name_en": "Utrecht Marathon",
+  "name_en": "HiPRO Utrecht Marathon",
   "country": "荷蘭",
   "city": "烏特勒支",
   "region": "歐洲",
@@ -1814,8 +1814,8 @@
    "other": null,
    "national": null
   },
-  "next_date": "2027-06-23",
-  "date_status": "estimated",
+  "next_date": "2027-05-23",
+  "date_status": "confirmed",
   "start_time": {
    "full": null,
    "half": null
@@ -1824,7 +1824,9 @@
    "full": null,
    "half": null
   },
-  "past_dates": [],
+  "past_dates": [
+   "2026-05-31"
+  ],
   "registration": {
    "open": null,
    "close": null,
@@ -1850,7 +1852,7 @@
    "est_flight_twd": null
   },
   "articles": [],
-  "notes": "WA 2027 標籤賽事；WA 行事曆列 2027-06-23（週三），日期可疑，待官網確認；往年日期待補（暫無氣溫）"
+  "notes": "WA 2027 標籤賽事；官網公告 2027-05-23（週日）。WA 行事曆誤列為 6/23"
  },
  {
   "id": "cologne",
